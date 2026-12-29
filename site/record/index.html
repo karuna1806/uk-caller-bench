@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>Lend us your voice: UK Caller Bench</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Record a made-up phone call to help test whether voice AI understands British callers.">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body class="record">
+<main class="band">
+  <section id="consent">
+    <h1>Lend us your voice</h1>
+    <p class="lead">We are testing whether voice AI gets British callers’ details right over the phone. You pretend to be two made-up people and answer ten short questions for each. It takes about five minutes.</p>
+    <ul class="rows">
+      <li><strong>What we record.</strong> Your voice, giving made-up details from a card. Never say your own name, birthday, address or number.</li>
+      <li><strong>How it is used.</strong> To test speech models and voice agents. Some recordings are published so that anyone can use them. Others are kept private, so nobody can practise on the test.</li>
+      <li><strong>Where it goes.</strong> Nowhere yet. This page keeps everything on your device. At the end it saves one file, and you choose whether to send it to the person who asked you.</li>
+      <li><strong>Changing your mind.</strong> You get a code at the end. Give us that code at any time and we delete everything you recorded. We cannot take back copies that other people have already downloaded.</li>
+    </ul>
+    <form id="start">
+      <p class="field"><label for="grew">Where did you mostly grow up?</label>
+        <select id="grew" required><option value="">Choose one</option><option>Scotland</option><option>Northern Ireland</option><option>Northern England</option><option>The Midlands</option><option>Wales</option><option>Southern England</option><option>Ireland</option><option>Somewhere else</option></select></p>
+      <p class="field"><label for="accent">How would you describe your accent? You can leave this empty.</label>
+        <input id="accent" maxlength="80" autocomplete="off"></p>
+      <p class="field"><label for="device">What are you recording on?</label>
+        <select id="device" required><option value="">Choose one</option><option>Phone</option><option>Laptop or tablet</option><option>Headset or earphones</option></select></p>
+      <p class="tick"><input type="checkbox" id="adult" required><label for="adult">I am 18 or over.</label></p>
+      <p class="tick"><input type="checkbox" id="agreed" required><label for="agreed">I agree that my recordings can be used to test voice AI, and that some of them will be published for anyone to use, under the CC BY-SA 4.0 licence.</label></p>
+      <button class="main">Start, and turn on my microphone</button>
+      <p id="mic" role="alert"></p>
+    </form>
+  </section>
+
+  <section id="booth" hidden>
+    <p class="soft" id="where"></p>
+    <progress id="progress" max="1" value="0"></progress>
+    <div class="booth">
+      <div>
+        <p class="soft">The receptionist says</p>
+        <h1 id="asked" tabindex="-1"></h1>
+        <p class="lead" id="help"></p>
+        <div class="meter" aria-hidden="true"><i id="level"></i></div>
+        <div class="buttons">
+          <button type="button" class="main" id="go">Record</button>
+          <button type="button" id="again" hidden>Record it again</button>
+          <button type="button" class="main" id="next" hidden>Keep it, next question</button>
+        </div>
+        <p id="note" role="status"></p>
+        <audio id="play" controls hidden></audio>
+      </div>
+      <dl class="card" id="card"></dl>
+    </div>
+    <p class="soft">Answer the way you would on a real call. There is no right wording, and it is fine to say “um”.</p>
+  </section>
+
+  <section id="done" hidden>
+    <h1 tabindex="-1">Thank you</h1>
+    <p class="lead">Your code is <strong id="code"></strong>. Keep it somewhere. It is how you ask for your recordings to be deleted.</p>
+    <button type="button" class="main" id="save">Save my recordings</button>
+    <p class="under">Then send that file to the person who asked you. Until you do, nothing has left this device.</p>
+  </section>
+</main>
+<script type="application/json" id="data">{"cards": [{"card": 1, "name": "Catherine Reid", "born": "12 March 1985", "postcode": "IP4 2BE", "slot": "Thursday 14 January, 10:30"}, {"card": 2, "name": "Stephen Clarke", "born": "5 August 1972", "postcode": "NR3 1QT", "slot": "Tuesday 5 January, 09:00"}, {"card": 3, "name": "Sean Thompson", "born": "21 November 1990", "postcode": "LS7 3HP", "slot": "Tuesday 19 January, 14:00"}, {"card": 4, "name": "Robyn Davies", "born": "14 February 1998", "postcode": "CF5 4JN", "slot": "Thursday 7 January, 15:30"}, {"card": 5, "name": "Alisha Phillips", "born": "6 June 2001", "postcode": "B14 6TS", "slot": "Tuesday 26 January, 12:00"}, {"card": 6, "name": "Zak Matthews", "born": "30 September 1995", "postcode": "BS3 1XE", "slot": "Tuesday 12 January, 17:00"}, {"card": 7, "name": "Geoffrey Pearce", "born": "18 January 1948", "postcode": "EX4 8RU", "slot": "Thursday 21 January, 10:30"}, {"card": 8, "name": "Anne Browne", "born": "23 July 1961", "postcode": "YO10 5LT", "slot": "Wednesday 6 January, 09:00"}, {"card": 9, "name": "Graham Allen", "born": "2 April 1957", "postcode": "G12 9PL", "slot": "Thursday 28 January, 14:00"}, {"card": 10, "name": "Nicola Grey", "born": "11 December 1979", "postcode": "NE6 2SF", "slot": "Wednesday 13 January, 15:30"}, {"card": 11, "name": "Marc Stephens", "born": "26 May 1983", "postcode": "SA2 0GB", "slot": "Wednesday 20 January, 12:00"}, {"card": 12, "name": "Claire Moore", "born": "3 October 1969", "postcode": "L18 3JD", "slot": "Friday 8 January, 10:30"}, {"card": 13, "name": "Philip Reade", "born": "29 March 1953", "postcode": "PE2 7AW", "slot": "Monday 25 January, 17:00"}, {"card": 14, "name": "Lesley Hewitt", "born": "17 August 1964", "postcode": "DE22 4HN", "slot": "Friday 15 January, 09:00"}, {"card": 15, "name": "Jon Shepherd", "born": "1 December 1988", "postcode": "AB15 7TQ", "slot": "Wednesday 27 January, 15:30"}, {"card": 16, "name": "Hannah Tayler", "born": "24 January 1993", "postcode": "OX3 8ES", "slot": "Monday 11 January, 14:00"}, {"card": 17, "name": "Rhys Nicholls", "born": "7 July 1987", "postcode": "LL57 2UR", "slot": "Friday 22 January, 10:30"}, {"card": 18, "name": "Karl Cooke", "born": "28 February 1976", "postcode": "S11 9NE", "slot": "Friday 29 January, 12:00"}, {"card": 19, "name": "Linda Norris", "born": "20 May 1959", "postcode": "NR2 3DP", "slot": "Monday 18 January, 09:00"}, {"card": 20, "name": "Susan Barker", "born": "8 September 1967", "postcode": "HU5 2AH", "slot": "Thursday 14 January, 17:00"}, {"card": 21, "name": "Paul Dixon", "born": "25 April 1981", "postcode": "TS5 6JJ", "slot": "Tuesday 5 January, 15:30"}, {"card": 22, "name": "Peter Dale", "born": "2 November 1970", "postcode": "ST4 1RB", "slot": "Tuesday 19 January, 10:30"}, {"card": 23, "name": "Alan Ross", "born": "15 June 1952", "postcode": "WA4 5HT", "slot": "Tuesday 26 January, 14:00"}, {"card": 24, "name": "Julie Price", "born": "31 January 1965", "postcode": "LE3 2GA", "slot": "Thursday 7 January, 12:00"}, {"card": 25, "name": "George Platt", "born": "10 October 1991", "postcode": "GL50 4EQ", "slot": "Tuesday 12 January, 09:00"}, {"card": 26, "name": "Tina Marsh", "born": "4 March 1974", "postcode": "CT6 8PX", "slot": "Thursday 21 January, 15:30"}, {"card": 27, "name": "Rachel Kemp", "born": "22 August 1986", "postcode": "RH10 3LN", "slot": "Thursday 28 January, 17:00"}, {"card": 28, "name": "Martin Heath", "born": "19 December 1968", "postcode": "DN4 7QE", "slot": "Wednesday 6 January, 10:30"}, {"card": 29, "name": "Emma Cole", "born": "9 February 1997", "postcode": "PO4 9SU", "slot": "Wednesday 13 January, 14:00"}, {"card": 30, "name": "Ian Foster", "born": "5 July 1956", "postcode": "DH1 4YD", "slot": "Wednesday 20 January, 09:00"}, {"card": 31, "name": "David Evans", "born": "13 June 1958", "postcode": "SA11 3TW", "slot": "Friday 8 January, 12:00"}, {"card": 32, "name": "Margaret Wilson", "born": "5 May 1949", "postcode": "EH7 5RP", "slot": "Monday 25 January, 10:30"}, {"card": 33, "name": "Susan Walker", "born": "15 October 1966", "postcode": "BD9 6LR", "slot": "Friday 15 January, 14:00"}, {"card": 34, "name": "Michael Harris", "born": "14 September 1971", "postcode": "TQ2 7ND", "slot": "Wednesday 27 January, 09:00"}, {"card": 35, "name": "Sarah Green", "born": "6 March 1984", "postcode": "MK9 2FN", "slot": "Monday 11 January, 15:30"}, {"card": 36, "name": "James Wood", "born": "19 July 1992", "postcode": "HD3 4SX", "slot": "Friday 22 January, 17:00"}, {"card": 37, "name": "Patricia Hall", "born": "17 November 1945", "postcode": "LN6 8UT", "slot": "Friday 29 January, 10:30"}, {"card": 38, "name": "Andrew King", "born": "30 January 1978", "postcode": "ME7 1ST", "slot": "Monday 18 January, 14:00"}, {"card": 39, "name": "Karen Wright", "born": "18 April 1963", "postcode": "PR2 9HE", "slot": "Thursday 14 January, 12:00"}, {"card": 40, "name": "Daniel Hughes", "born": "13 August 1999", "postcode": "LL13 7YF", "slot": "Tuesday 5 January, 17:00"}, {"card": 41, "name": "Emily Baker", "born": "5 June 1989", "postcode": "NN1 5RL", "slot": "Tuesday 19 January, 09:00"}, {"card": 42, "name": "Robert Turner", "born": "3 December 1955", "postcode": "IP33 1TE", "slot": "Tuesday 26 January, 15:30"}, {"card": 43, "name": "Mia Barton", "born": "21 May 2004", "postcode": "WN1 2PD", "slot": "Thursday 7 January, 10:30"}, {"card": 44, "name": "Harley Webb", "born": "17 September 2002", "postcode": "SN2 8JU", "slot": "Tuesday 12 January, 14:00"}, {"card": 45, "name": "Josh Skinner", "born": "28 November 1996", "postcode": "PL4 6DR", "slot": "Thursday 21 January, 09:00"}, {"card": 46, "name": "Beth Hill", "born": "16 April 1994", "postcode": "WV3 9AB", "slot": "Thursday 28 January, 12:00"}, {"card": 47, "name": "Ellie Watson", "born": "10 January 2005", "postcode": "KY2 5QS", "slot": "Wednesday 6 January, 17:00"}, {"card": 48, "name": "Cass Murphy", "born": "26 July 2000", "postcode": "L4 4RH", "slot": "Wednesday 13 January, 10:30"}, {"card": 49, "name": "Tim Carter", "born": "7 October 1982", "postcode": "CB4 3NX", "slot": "Wednesday 20 January, 15:30"}, {"card": 50, "name": "Ruby Fox", "born": "3 March 1999", "postcode": "TR1 3HY", "slot": "Friday 8 January, 09:00"}], "questions": [{"key": "opening", "asks": "Larkmoor Leisure Centre, how can I help?", "help": "Ask to book a gym induction for the day and time on your card."}, {"key": "name", "asks": "Could I take your full name, please?", "help": "Give the name on your card."}, {"key": "spelling", "asks": "Could you spell that for me?", "help": "Spell the first name, then the surname."}, {"key": "birthday", "asks": "And what's your date of birth?", "help": "Give the date of birth on your card."}, {"key": "postcode", "asks": "What's your postcode?", "help": "Give the postcode on your card."}, {"key": "slot", "asks": "Which day and time would you like?", "help": "Give the day and time on your card."}, {"key": "yes", "asks": "Let me read that back to you. Is that right?", "help": "It is right. Say so."}, {"key": "no", "asks": "Let me read that back to you. Is that right?", "help": "It is wrong. Say so, but do not correct it yet."}, {"key": "okay", "asks": "Just a moment while I look.", "help": "Say okay, or whatever you would say."}, {"key": "pardon", "asks": "(The line crackles and you miss the question.)", "help": "Ask them to say it again."}], "wording": "I agree that my recordings can be used to test voice AI, and that some of them will be published for anyone to use, under the CC BY-SA 4.0 licence."}</script>
+<script src="record.js"></script>
+</body>
+</html>

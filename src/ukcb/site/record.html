@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>Lend us your voice: UK Caller Bench</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Record a made-up phone call to help test whether voice AI understands British callers.">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body class="record">
+<main class="band">
+  <section id="consent">
+    <h1>Lend us your voice</h1>
+    <p class="lead">We are testing whether voice AI gets British callers’ details right over the phone. You pretend to be two made-up people and answer ten short questions for each. It takes about five minutes.</p>
+    <ul class="rows">
+      <li><strong>What we record.</strong> Your voice, giving made-up details from a card. Never say your own name, birthday, address or number.</li>
+      <li><strong>How it is used.</strong> To test speech models and voice agents. Some recordings are published so that anyone can use them. Others are kept private, so nobody can practise on the test.</li>
+      <li><strong>Where it goes.</strong> Nowhere yet. This page keeps everything on your device. At the end it saves one file, and you choose whether to send it to the person who asked you.</li>
+      <li><strong>Changing your mind.</strong> You get a code at the end. Give us that code at any time and we delete everything you recorded. We cannot take back copies that other people have already downloaded.</li>
+    </ul>
+    <form id="start">
+      <p class="field"><label for="grew">Where did you mostly grow up?</label>
+        <select id="grew" required><option value="">Choose one</option>{% for place in places %}<option>{{ place }}</option>{% endfor %}</select></p>
+      <p class="field"><label for="accent">How would you describe your accent? You can leave this empty.</label>
+        <input id="accent" maxlength="80" autocomplete="off"></p>
+      <p class="field"><label for="device">What are you recording on?</label>
+        <select id="device" required><option value="">Choose one</option><option>Phone</option><option>Laptop or tablet</option><option>Headset or earphones</option></select></p>
+      <p class="tick"><input type="checkbox" id="adult" required><label for="adult">I am 18 or over.</label></p>
+      <p class="tick"><input type="checkbox" id="agreed" required><label for="agreed">{{ wording }}</label></p>
+      <button class="main">Start, and turn on my microphone</button>
+      <p id="mic" role="alert"></p>
+    </form>
+  </section>
+
+  <section id="booth" hidden>
+    <p class="soft" id="where"></p>
+    <progress id="progress" max="1" value="0"></progress>
+    <div class="booth">
+      <div>
+        <p class="soft">The receptionist says</p>
+        <h1 id="asked" tabindex="-1"></h1>
+        <p class="lead" id="help"></p>
+        <div class="meter" aria-hidden="true"><i id="level"></i></div>
+        <div class="buttons">
+          <button type="button" class="main" id="go">Record</button>
+          <button type="button" id="again" hidden>Record it again</button>
+          <button type="button" class="main" id="next" hidden>Keep it, next question</button>
+        </div>
+        <p id="note" role="status"></p>
+        <audio id="play" controls hidden></audio>
+      </div>
+      <dl class="card" id="card"></dl>
+    </div>
+    <p class="soft">Answer the way you would on a real call. There is no right wording, and it is fine to say “um”.</p>
+  </section>
+
+  <section id="done" hidden>
+    <h1 tabindex="-1">Thank you</h1>
+    <p class="lead">Your code is <strong id="code"></strong>. Keep it somewhere. It is how you ask for your recordings to be deleted.</p>
+    <button type="button" class="main" id="save">Save my recordings</button>
+    <p class="under">Then send that file to the person who asked you. Until you do, nothing has left this device.</p>
+  </section>
+</main>
+<script type="application/json" id="data">{{ data|safe }}</script>
+<script src="record.js"></script>
+</body>
+</html>

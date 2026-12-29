@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>UK Caller Bench: does voice AI get British callers’ details right?</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A public test of whether voice AI gets British callers' names, places and dates right over the phone, and a voice agent built to cope when it does not.">
+<meta property="og:title" content="UK Caller Bench">
+<meta property="og:description" content="When a British caller gives their details over the phone, does voice AI get them right?">
+<meta property="og:image" content="{{ url }}card.png">
+{% if url %}<link rel="canonical" href="{{ url }}">
+{% endif %}
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%23ffe600'/%3E%3Cpath d='M4 4l8 8M12 4l-8 8' stroke='%23111' stroke-width='2.5'/%3E%3C/svg%3E">
+<link rel="preload" href="hanken-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+{% macro mark(code, text) %}{% if code == 2 %}<mark>{{ text or "nothing" }}</mark>{% else %}{{ text }}{% endif %}{% endmacro %}
+{% set marks = ["right", "same sound, other spelling", "misheard"] %}
+
+<div class="band top">
+  <nav aria-label="Sections">
+    <a class="home" href="#top" id="top">UK Caller Bench</a>
+    <a href="#example">One recording</a>
+    <a href="#results">Results</a>
+    {% if agent %}<a href="#agent">The agent</a>{% endif %}
+    <a href="#system">How it works</a>
+    <a href="#limits">Limits</a>
+    <a href="#run">Run it</a>
+  </nav>
+
+  <div class="hero">
+    <div>
+      <h1>When a British caller gives their details over the phone, does voice AI get them right?</h1>
+      <p class="lead">Write one name wrongly and you can book the wrong person. This project measures how often speech models do that, then builds a voice agent that has to cope with it.</p>
+      <p class="soft">Everything here runs on one laptop, with no paid services. The first results come from {{ speakers }} speakers, which is enough to test the tool and too few to judge an accent.</p>
+    </div>
+
+    <figure class="test" id="test">
+      <header>
+        <h2>Can you hear better than the models?</h2>
+        <p id="count">Recording 1 of {{ tests|length }}</p>
+      </header>
+      <div class="listen">
+        <button type="button" class="main" id="test-play">Play</button>
+        <div class="pic"><img id="test-pic" src="sound/{{ tests[0].clip }}-phone.png" alt=""><b class="head"></b></div>
+      </div>
+      <p class="line" id="line">“{{ tests[0].before }}<span class="gap">?</span>{{ tests[0].after }}”</p>
+      <form>
+        <label for="guess">Type the missing name or place</label>
+        <input id="guess" autocomplete="off" autocapitalize="words" autocorrect="off" spellcheck="false">
+        <button>Check</button>
+      </form>
+      <div class="answers" id="answers" aria-live="polite"></div>
+    </figure>
+  </div>
+</div>
+
+<section class="band grey" id="example">
+  <h2>Over the phone, {{ example.want }} became Delicia</h2>
+  <p>A real recording from a public set: “{{ example.said }}”. Low sounds are at the bottom and high sounds at the top. The yellow band is “{{ example.want }}”.</p>
+  <div class="two">
+    {% for line, title in [("clean", "Clean audio"), ("phone", "Phone audio")] %}
+    <figure>
+      <div class="sound-head"><h3>{{ title }}</h3><button type="button" data-sound="audio/{{ example.clip }}-{{ line }}.mp3">Play</button></div>
+      <div class="pic big">
+        <i class="spot" style="left:{{ (band[0] * 100)|round(1) }}%;width:{{ ((band[1] - band[0]) * 100)|round(1) }}%"></i>
+        <img src="sound/{{ example.clip }}-{{ line }}.png" alt="Sound picture of the {{ line }} recording, with {{ "energy up to 8,000 hertz" if line == "clean" else "almost nothing above 3,400 hertz" }}">
+        <hr>{% if line == "phone" %}<span class="gone">The phone line removes nearly all of this</span>{% endif %}<span class="hertz">3,400 Hz</span><b class="head"></b>
+      </div>
+    </figure>
+    {% endfor %}
+  </div>
+  <table class="under">
+    <thead><tr><th>Speech model</th><th>Heard on clean audio</th><th>Heard on phone audio</th></tr></thead>
+    <tbody>
+    {% for run in runs %}
+      <tr><th>{{ run.name }}</th>{% set heard = example.heard[loop.index0] %}{% for line in ("clean", "phone") %}<td>{{ mark(*heard[line]) }}<small>{{ marks[heard[line][0]]|capitalize }}</small></td>{% endfor %}</tr>
+    {% endfor %}
+    </tbody>
+  </table>
+  <p class="under">On clean audio Whisper had the right sound. Over the phone it wrote “delicia”, and the D probably comes from the end of “and”. Nothing in the answer shows that it was unsure. It wrote a name that fits, and that is the most dangerous habit a booking agent can have.</p>
+</section>
+
+<section class="band" id="results">
+  <h2>{{ findings.headline }}</h2>
+  <p>{{ findings.story }}</p>
+  <p class="under soft">{{ how_many }} speech models heard the same {{ clips }} recordings, once clean and once through a simulated phone line. Between them the recordings hold {{ details|length }} names, places and dates to get right.</p>
+  <div class="scores">
+  <table>
+    <thead><tr><th>Speech model</th><th>Audio</th><th class="n">Right</th><th class="n">Same sound,<br>other spelling</th><th class="n">Misheard</th><th class="n">Right,<br>95% range</th></tr></thead>
+    <tbody>
+    {% for run in runs %}{% for line in ("clean", "phone") %}{% set d = run.summary.details[line]["all"] %}
+      <tr><th>{{ run.name if line == "clean" }}</th><td>{{ line|capitalize }}</td><td class="n">{{ d.right }}<span class="of"> of {{ d.total }}</span></td><td class="n">{{ d.same_sound }}</td><td class="n">{{ d.wrong }}</td><td class="n">{{ (d.range_95[0] * 100)|round|int }} to {{ (d.range_95[1] * 100)|round|int }}%</td></tr>
+    {% endfor %}{% endfor %}
+    </tbody>
+  </table>
+  </div>
+  <div class="pair">
+    <p><strong>Why not just count wrong words?</strong> {{ findings.word_line }}</p>
+    <p><strong>Why no winner?</strong> The models are listed by name. This project never ranks a group with fewer than 10 speakers, and these recordings have {{ speakers }}.</p>
+  </div>
+
+  <div>
+  <ul class="key">
+    <li><i></i>Right</li><li><i class="same"></i>Same sound, other spelling</li><li><i class="wrong"></i>Misheard</li>
+  </ul>
+  <p>Each square is one detail, in the same place on every sheet. Press one to hear the recording and see what the model wrote.</p>
+  <div class="sheets under">
+    {% for run in runs %}{% for line in ("clean", "phone") %}{% set d = run.summary.details[line]["all"] %}
+    <div>
+      <h3>{{ run.name }}, {{ line }} audio <span>{{ d.right }} right, {{ d.same_sound }} same sound, {{ d.wrong }} misheard</span></h3>
+      <div class="cells" data-model="{{ runs.index(run) }}" data-line="{{ line }}" role="group" aria-label="{{ run.name }}, {{ line }} audio, one square per detail"></div>
+    </div>
+    {% endfor %}{% endfor %}
+  </div>
+  <div class="reader" id="reader" aria-live="polite"><p>Point at a square, or press it to listen.</p></div>
+  </div>
+</section>
+
+<section class="band black" id="calls">
+  <h2>Two facts decide every call</h2>
+  <p>A mishearing only matters if it reaches the diary. So the second test is a whole call to a voice agent, and plain code compares what the diary shows with what the caller was told. No AI judge is involved.</p>
+  <div class="outcomes">
+    <div class="h">The diary shows</div><div class="h">Told “you’re booked”</div><div class="h">Not told that</div>
+    <div class="q">The right person and slot</div><div><b>Right booking</b>Good</div><div><b>Mixed message</b>They may book twice</div>
+    <div class="q">Nothing</div><div><b>False success</b>Nobody notices until the day</div><div><b>Honest failure</b>They can try again</div>
+    <div class="q">The wrong person or slot</div><div class="w"><b>Wrong booking</b>The worst: it affects two people</div><div class="w"><b>Wrong booking</b>The worst: it affects two people</div>
+  </div>
+  <div class="pair">
+    <p><strong>Everyone in the diary has a near twin.</strong> Catherine Reid was born on 12 March 1985 and Katherine Reed on 13 March 1985. Without pairs like that, a wrong booking could hardly happen and the test would be too easy.</p>
+    <p><strong>Code says the last sentence.</strong> The language model asks for “booked” or “not booked” and a fixed sentence is read out. So there is never any doubt about what the caller was told.</p>
+  </div>
+</section>
+
+{% if agent %}
+<section class="band" id="agent">
+  <h2>{{ agent.headline }}</h2>
+  <p>A speech model will always mishear somebody, so this test breaks the hearing on purpose. In every call one detail, the name or the birthday, is always written down as the twin’s, however often the agent asks. Every row is the same 50 callers. Each version keeps all the rules above it and adds one.</p>
+  <p class="under soft">{% if agent.brain %}{{ agent.brain }} runs every call.{% else %}Plain rules play the language model’s part here, so this shows what each rule is worth and not how well a model follows it.{% endif %} No voice is used either, so none of this is a score for real calls.</p>
+  <ul class="key">
+    <li><i></i>Right booking</li><li><i class="nobody"></i>Nobody booked, and they know it</li><li><i class="wrong"></i>Wrong person booked</li>{% if agent.versions|sum(attribute="mixed") %}<li><i class="same"></i>Mixed message</li>{% endif %}{% if agent.versions|sum(attribute="false") %}<li><i class="false"></i>False success</li>{% endif %}
+
+  </ul>
+  <p>Press any square to read that call, word for word.</p>
+  <div class="field under" id="field">
+    <div class="lane kinds" aria-hidden="true">{% for k in agent.kinds %}<span style="--n:{{ k.count }}">{{ k.name }}</span>{% endfor %}</div>
+    {% for v in agent.versions %}
+    <div class="version">
+      <h3>{{ v.number }}. {{ v.change }}</h3>
+      <p class="count">{{ v.right }} right, {{ v.failed }} nobody booked, {{ v.wrong }} wrong{% if v.mixed %}, {{ v.mixed }} mixed message{% endif %}{% if v.false %}, {{ v.false }} false success{% endif %}</p>
+      <div class="lane" data-version="{{ loop.index0 }}" role="group" aria-label="Version {{ v.number }}, one square per caller"></div>
+      <p class="why">{{ v.why }}</p>
+    </div>
+    {% endfor %}
+  </div>
+  <div class="versions" id="call">
+    <div>
+      <h3 id="caller-title"></h3>
+      <p class="soft" id="caller-wants"></p>
+      <div class="buttons"><button type="button" id="caller-before">Previous caller</button><button type="button" id="caller-after">Next caller</button></div>
+      <div role="tablist" aria-label="Versions of the agent" aria-orientation="vertical">
+        {% for v in agent.versions %}
+        <button type="button" role="tab" id="tab-{{ loop.index0 }}" aria-controls="call-panel" aria-selected="false" tabindex="-1">{{ v.number }}. {{ v.change }}<small></small></button>
+        {% endfor %}
+      </div>
+    </div>
+    <div role="tabpanel" id="call-panel" aria-label="The call, word for word">
+      <div class="diary" id="diary"></div>
+      <ol class="talk" id="talk"></ol>
+    </div>
+  </div>
+  {% set m = agent.missing %}
+  <div id="missing">
+    <h3>Now take one rule away</h3>
+    <p>The same callers ring the last version with every mix of misheard details, {{ "{:,}".format(m.all) }} calls to each agent. Only the read-back keeps the wrong person out of the diary. And it only works on somebody who listens. If the caller says yes to everything, it protects nobody.</p>
+    <table>
+      <thead><tr><th>Taken away</th><th class="n">Right,<br>one detail misheard</th><th class="n">Right,<br>two misheard</th><th class="n">Wrong person booked</th><th class="n">Wrong person,<br>if they always say yes</th></tr></thead>
+      <tbody>
+      {% for r in m.rows.values() %}
+        <tr><th>{{ r.name }}</th><td class="n">{{ r.one }}<span class="of"> of {{ m.one }}</span></td><td class="n">{{ r.two }}<span class="of"> of {{ m.two }}</span></td><td class="n">{% if r.wrong %}<b>{{ r.wrong }}</b>{% else %}0{% endif %}<span class="of"> of {{ "{:,}".format(m.all) }}</span></td><td class="n">{% if r.says_yes %}<b>{{ r.says_yes }}</b>{% else %}0{% endif %}<span class="of"> of {{ m.one }}</span></td></tr>
+      {% endfor %}
+      </tbody>
+    </table>
+    <div class="pair">
+      <p><strong>So searching by sound did help?</strong> Not when one detail is misheard, because the other two find the caller. When two are, every booking that was saved needed it.</p>
+      <p><strong>Why keep the date of birth?</strong> Without it, one detail and a yes are enough, so more calls survive two mistakes. But single mistakes are far more common, and there it saves {{ m.rows.nothing.one - m.rows.birthday.one }} bookings.</p>
+    </div>
+  </div>
+</section>
+{% endif %}
+
+<section class="band grey" id="system">
+  <h2>How the pieces fit together</h2>
+  <p>One test for the ears, one for the whole call, and one folder that keeps every answer. Any number on this page can be traced back to a recording you can play or a call you can read.</p>
+  <figure>
+  {% include "drawing.svg" %}
+  <figcaption>Step 1 finds which details get misheard. Step 2 finds whether a mishearing turns into a wrong booking. A good agent recovers between the two. A bad one books the wrong person and sounds confident.</figcaption>
+  </figure>
+</section>
+
+<section class="band" id="limits">
+  <h2>What this cannot show yet</h2>
+  <ul class="rows">
+    <li><strong>Anything about accents.</strong> {{ speakers_word }} speakers test the tool. The full public set has 120, and the labels for all of it are ready.</li>
+    <li><strong>How real callers sound.</strong> These people are reading aloud, which is easier to hear than someone talking. New recordings will ask people to speak naturally.</li>
+    <li><strong>How well the agent does with real voices.</strong> The 50 calls above are typed, not spoken. Spoken calls have only been rehearsed with computer voices, and rehearsals are never scored here.</li>
+    <li><strong>How often callers do not listen.</strong> The agent’s last check is to read the details back and wait for a yes. That check is worth as much as the caller’s attention, and only real calls can show how much that is.</li>
+    <li><strong>Callers unlike these.</strong> The rules were written while reading these 50 calls. They also hold for 300 random callers, but those were made from the same kinds of trap.</li>
+    <li><strong>A real phone network.</strong> The line is simulated: narrow band, A-law, 8 bits. A real call still has to confirm it.</li>
+    <li><strong>A fair score for a model that has met the test.</strong> Public recordings end up in training data. Each model gets a check for signs of that: {{ seen_line }} New recordings will settle it.</li>
+    <li><strong>A final list of fair spellings.</strong> The split between “same sound” and “misheard” comes from a short list, written after reading the answers. A second person still has to check it. The count of right answers does not depend on it.</li>
+  </ul>
+</section>
+
+<section class="band grey" id="run">
+  <h2>Run it yourself</h2>
+  <p>You need Python 3.12 and <a href="https://docs.astral.sh/uv/">uv</a>. The first part needs no model and no recordings. It makes the {{ calls_made }} calls above again, on any computer.</p>
+<pre><code>uv sync --extra agent
+uv run ukcb call --run mine --ears one-wrong --brain stand-in    <i># every caller, every version</i>
+uv run ukcb changes mine                                         <i># before and after</i></code></pre>
+  <p class="under">The second part tests a speech model. It downloads 1.7 GB: the first recordings and Whisper.</p>
+<pre><code>uv sync --all-extras
+uv run ukcb fetch midlands_english_female whisper-large-v3-turbo
+uv run ukcb hear midlands_english_female --run mine-heard        <i># clean, then phone</i>
+uv run ukcb score mine-heard                                     <i># every detail marked</i></code></pre>
+  <footer>
+    <p>Recordings and sentences: <a href="https://www.openslr.org/83/">SLR83</a> by Google, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. The phone copies and sound pictures are adapted from them and shared under the same licence. The code is under the MIT licence. Lettering: <a href="OFL.txt">Hanken Grotesk</a>.</p>
+    <p>The people in the diary are made up. No customer data, client names or company code are used anywhere in this project.</p>
+  </footer>
+</section>
+
+<script type="application/json" id="data">{{ data|safe }}</script>
+<script src="calls.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

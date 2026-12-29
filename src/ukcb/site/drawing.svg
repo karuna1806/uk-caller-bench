@@ -1,0 +1,170 @@
+<svg class="drawing wide" viewBox="0 0 1144 626" role="img" aria-label="Recordings feed two tests. Step 1 passes them through a phone line and a speech model, then marks each detail. Step 2 plays recorded answers to an agent that books in a fake diary, and a judge compares who was booked with who should be. Both write to one run folder, which feeds step 3 changes and the step 4 leaderboard.">
+<defs>
+<marker id="aw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+<path d="M0 0L10 5L0 10z" style="fill:currentColor;stroke:none"/></marker>
+<marker id="yw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+<path d="M0 0L10 5L0 10z" style="fill:#111;stroke:none"/></marker></defs>
+
+<rect class="p1" x="220" y="44" width="640" height="176"/>
+<rect class="p2" x="220" y="296" width="640" height="256"/>
+
+<g>
+<rect x="24" y="104" width="140" height="84"/>
+<text class="t" x="94.0" y="134">Recordings</text>
+<text x="94.0" y="152">real people,</text>
+<text x="94.0" y="169">known words</text>
+<path d="M164 146H220"/>
+<text x="192" y="137">sound</text>
+<path d="M94 104V26H759V44"/>
+<text x="426" y="17">what was really said, for checking</text>
+<path d="M94 188V414H244" marker-end="url(#aw)"/>
+<text class="l" x="103" y="296">recorded</text>
+<text class="l" x="103" y="313">answers</text>
+<path d="M539 220V346" marker-end="url(#aw)"/>
+<text class="l" x="550" y="263">the best one becomes the ears</text>
+<text class="t l" x="240" y="324">Step 2: test the whole call</text>
+<text class="l" x="446" y="324">built</text>
+<rect x="244" y="372" width="140" height="84"/>
+<text class="t" x="314.0" y="402">Caller</text>
+<text x="314.0" y="420">real voice clips,</text>
+<text x="314.0" y="437">phone sound</text>
+<path d="M384 414H464" marker-end="url(#aw)" marker-start="url(#aw)"/>
+<text x="424" y="404">live call</text>
+<rect x="464" y="346" width="170" height="146"/>
+<text class="t" x="549" y="367">Agent</text>
+<rect x="474" y="378" width="150" height="30"/>
+<text x="549.0" y="397.5">ears: speech model</text>
+<rect x="474" y="414" width="150" height="30"/>
+<text x="549.0" y="433.5">brain: language model</text>
+<rect x="474" y="450" width="150" height="30"/>
+<text x="549.0" y="469.5">voice: text to speech</text>
+<path d="M634 375H704" marker-end="url(#aw)"/>
+<text x="669" y="365">books</text>
+<rect x="704" y="346" width="130" height="58"/>
+<text class="t" x="769.0" y="371.5">Fake diary</text>
+<text x="769.0" y="389.5">with near twins</text>
+<path d="M769 404V450" marker-end="url(#aw)"/>
+<text class="e" x="759" y="432">who was booked</text>
+<rect x="704" y="450" width="130" height="58"/>
+<text class="t" x="769.0" y="475.5">Judge</text>
+<text x="769.0" y="493.5">plain code, no AI</text>
+<path d="M314 456V526H769V508" marker-end="url(#aw)"/>
+<text x="541" y="544">who should be booked</text>
+<path d="M834 479H930" marker-end="url(#aw)"/>
+<text x="895" y="469">outcome</text>
+<path d="M860 146H930" marker-end="url(#aw)"/>
+<text x="895" y="137">marks</text>
+<rect x="930" y="104" width="176" height="404"/>
+<text class="t" x="1018.0" y="285.5">Run folder</text>
+<text x="1018.0" y="303.5">every answer is kept,</text>
+<text x="1018.0" y="320.5">so any number traces</text>
+<text x="1018.0" y="337.5">back to one recording</text>
+<path d="M980 508V594H549V552" marker-end="url(#aw)"/>
+<text x="764" y="584">Step 3: change one thing, run the same calls again</text>
+<path d="M1062 508V560" marker-end="url(#aw)"/>
+<rect x="1000" y="560" width="124" height="56"/>
+<text class="t" x="1062.0" y="584.5">Leaderboard</text>
+<text x="1062.0" y="602.5">step 4</text></g>
+
+<g class="y">
+<text class="t l" x="240" y="74">Step 1: test the ears</text>
+<text class="l" x="402" y="74">built</text>
+<path d="M220 146H244" marker-end="url(#yw)"/>
+<rect x="244" y="104" width="150" height="84"/>
+<text class="t" x="319.0" y="134">Phone line</text>
+<text x="319.0" y="152">narrow band,</text>
+<text x="319.0" y="169">A-law</text>
+<path d="M394 146H464" marker-end="url(#yw)"/>
+<text x="429" y="137">2 copies</text>
+<rect x="464" y="104" width="150" height="84"/>
+<text class="t" x="539.0" y="142.5">Speech model</text>
+<text x="539.0" y="160.5">sound to text</text>
+<path d="M614 146H684" marker-end="url(#yw)"/>
+<text x="649" y="137">text</text>
+<rect x="684" y="104" width="150" height="84"/>
+<text class="t" x="759.0" y="134">Marking</text>
+<text x="759.0" y="152">right, same sound</text>
+<text x="759.0" y="169">or misheard</text>
+<path d="M759 44V104" marker-end="url(#yw)"/>
+<path d="M834 146H860"/>
+<path d="M539 188V220"/></g>
+</svg>
+<svg class="drawing tall" viewBox="0 0 404 1010" role="img" aria-label="Recordings feed two tests. Step 1 passes them through a phone line and a speech model, then marks each detail. Step 2 plays recorded answers to an agent that books in a fake diary, and a judge compares who was booked with who should be. Both write to one run folder, which feeds step 3 changes and the step 4 leaderboard.">
+<defs>
+<marker id="at" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+<path d="M0 0L10 5L0 10z" style="fill:currentColor;stroke:none"/></marker>
+<marker id="yt" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+<path d="M0 0L10 5L0 10z" style="fill:#111;stroke:none"/></marker></defs>
+
+<rect class="p1" x="20" y="84" width="376" height="268"/>
+<rect class="p2" x="20" y="392" width="376" height="442"/>
+
+<g>
+<rect x="150" y="8" width="220" height="52"/>
+<text class="t" x="260.0" y="30.5">Recordings</text>
+<text x="260.0" y="48.5">real people, known words</text>
+<path d="M260 60V84"/>
+<path d="M388 352V537H370" marker-end="url(#at)"/>
+<text class="e" x="380" y="377">the best one becomes the ears</text>
+<path d="M20 311H8V890H150" marker-end="url(#at)"/>
+<text class="t l" x="34" y="417">Step 2: test the whole call</text>
+<text class="l" x="258" y="417">built</text>
+<rect x="150" y="436" width="220" height="54"/>
+<text class="t" x="260.0" y="459.5">Caller</text>
+<text x="260.0" y="477.5">recorded answers, phone sound</text>
+<path d="M260 490V520" marker-end="url(#at)" marker-start="url(#at)"/>
+<text class="e" x="250" y="510">live call</text>
+<rect x="150" y="520" width="220" height="154"/>
+<text class="t" x="260" y="541">Agent</text>
+<rect x="162" y="550" width="196" height="28"/>
+<text x="260.0" y="568.5">ears: speech model</text>
+<rect x="162" y="582" width="196" height="28"/>
+<text x="260.0" y="600.5">brain: language model</text>
+<rect x="162" y="614" width="196" height="28"/>
+<text x="260.0" y="632.5">voice: text to speech</text>
+<text x="260" y="662">step 3 changes one thing here</text>
+<path d="M260 674V702" marker-end="url(#at)"/>
+<text class="e" x="250" y="693">books</text>
+<rect x="150" y="702" width="220" height="46"/>
+<text class="t" x="260.0" y="721.5">Fake diary</text>
+<text x="260.0" y="739.5">with near twins</text>
+<path d="M260 748V776" marker-end="url(#at)"/>
+<text class="e" x="250" y="767">who was booked</text>
+<rect x="150" y="776" width="220" height="46"/>
+<text class="t" x="260.0" y="795.5">Judge</text>
+<text x="260.0" y="813.5">plain code, no AI</text>
+<path d="M150 463H56V799H150" marker-end="url(#at)"/>
+<text class="l" x="64" y="600">who should</text>
+<text class="l" x="64" y="617">be booked</text>
+<path d="M260 822V862" marker-end="url(#at)"/>
+<text class="e" x="250" y="852">one outcome</text>
+<rect x="150" y="862" width="220" height="54"/>
+<text class="t" x="260.0" y="885.5">Run folder</text>
+<text x="260.0" y="903.5">every answer is kept</text>
+<path d="M370 889H384V657H370" marker-end="url(#at)"/>
+<path d="M260 916V948" marker-end="url(#at)"/>
+<rect x="150" y="948" width="220" height="52"/>
+<text class="t" x="260.0" y="970.5">Leaderboard</text>
+<text x="260.0" y="988.5">step 4</text></g>
+
+<g class="y">
+<text class="t l" x="34" y="109">Step 1: test the ears</text>
+<text class="l" x="210" y="109">built</text>
+<path d="M260 84V126" marker-end="url(#yt)"/>
+<rect x="150" y="126" width="220" height="50"/>
+<text class="t" x="260.0" y="147.5">Phone line</text>
+<text x="260.0" y="165.5">narrow band, A-law</text>
+<path d="M260 176V206" marker-end="url(#yt)"/>
+<text class="e" x="250" y="196">2 copies</text>
+<rect x="150" y="206" width="220" height="50"/>
+<text class="t" x="260.0" y="227.5">Speech model</text>
+<text x="260.0" y="245.5">sound to text</text>
+<path d="M260 256V286" marker-end="url(#yt)"/>
+<text class="e" x="250" y="276">text</text>
+<rect x="150" y="286" width="220" height="52"/>
+<text class="t" x="260.0" y="308.5">Marking</text>
+<text x="260.0" y="326.5">against what was really said</text>
+<path d="M370 231H388V352"/>
+<path d="M150 311H20"/>
+<text x="84" y="303">marks</text></g>
+</svg>

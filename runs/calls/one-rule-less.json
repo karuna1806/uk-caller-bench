@@ -1,0 +1,1144 @@
+{
+  "nothing": {
+    "one": {
+      "postcode: twin": {
+        "right_booking": 42,
+        "turns": 168
+      },
+      "postcode: nonsense": {
+        "right_booking": 50,
+        "turns": 200
+      },
+      "birthday: twin": {
+        "right_booking": 42,
+        "turns": 252
+      },
+      "birthday: nonsense": {
+        "right_booking": 50,
+        "turns": 250
+      },
+      "name: twin": {
+        "right_booking": 38,
+        "turns": 160
+      },
+      "name: nonsense": {
+        "right_booking": 42,
+        "honest_failure": 8,
+        "turns": 242
+      }
+    },
+    "two": {
+      "birthday: twin, postcode: twin": {
+        "honest_failure": 42,
+        "turns": 252
+      },
+      "birthday: twin, postcode: nonsense": {
+        "honest_failure": 42,
+        "turns": 252
+      },
+      "birthday: nonsense, postcode: twin": {
+        "honest_failure": 42,
+        "turns": 252
+      },
+      "birthday: nonsense, postcode: nonsense": {
+        "honest_failure": 50,
+        "turns": 250
+      },
+      "name: twin, postcode: twin": {
+        "right_booking": 30,
+        "turns": 120
+      },
+      "name: twin, postcode: nonsense": {
+        "right_booking": 38,
+        "turns": 160
+      },
+      "name: twin, birthday: twin": {
+        "right_booking": 30,
+        "turns": 180
+      },
+      "name: twin, birthday: nonsense": {
+        "right_booking": 38,
+        "turns": 198
+      },
+      "name: nonsense, postcode: twin": {
+        "honest_failure": 42,
+        "turns": 210
+      },
+      "name: nonsense, postcode: nonsense": {
+        "honest_failure": 50,
+        "turns": 250
+      },
+      "name: nonsense, birthday: twin": {
+        "honest_failure": 42,
+        "turns": 210
+      },
+      "name: nonsense, birthday: nonsense": {
+        "honest_failure": 50,
+        "turns": 250
+      }
+    },
+    "three": {
+      "name: twin, birthday: twin, postcode: twin": {
+        "honest_failure": 30,
+        "turns": 180
+      },
+      "name: twin, birthday: twin, postcode: nonsense": {
+        "honest_failure": 30,
+        "turns": 180
+      },
+      "name: twin, birthday: nonsense, postcode: twin": {
+        "honest_failure": 30,
+        "turns": 180
+      },
+      "name: twin, birthday: nonsense, postcode: nonsense": {
+        "honest_failure": 38,
+        "turns": 190
+      },
+      "name: nonsense, birthday: twin, postcode: twin": {
+        "honest_failure": 42,
+        "turns": 252
+      },
+      "name: nonsense, birthday: twin, postcode: nonsense": {
+        "honest_failure": 42,
+        "turns": 210
+      },
+      "name: nonsense, birthday: nonsense, postcode: twin": {
+        "honest_failure": 42,
+        "turns": 210
+      },
+      "name: nonsense, birthday: nonsense, postcode: nonsense": {
+        "honest_failure": 50,
+        "turns": 250
+      }
+    },
+    "one, says yes": {
+      "postcode: twin": {
+        "right_booking": 42,
+        "turns": 168
+      },
+      "postcode: nonsense": {
+        "right_booking": 50,
+        "turns": 200
+      },
+      "birthday: twin": {
+        "wrong_booking": 42,
+        "turns": 168
+      },
+      "birthday: nonsense": {
+        "right_booking": 50,
+        "turns": 250
+      },
+      "name: twin": {
+        "right_booking": 30,
+        "wrong_booking": 8,
+        "turns": 152
+      },
+      "name: nonsense": {
+        "right_booking": 42,
+        "honest_failure": 8,
+        "turns": 242
+      }
+    }
+  },
+  "sound": {
+    "one": {
+      "postcode: twin": {
+        "right_booking": 42,
+        "turns": 168
+      },
+      "postcode: nonsense": {
+        "right_booking": 50,
+        "turns": 200
+      },
+      "birthday: twin": {
+        "right_booking": 42,
+        "turns": 222
+      },
+      "birthday: nonsense": {
+        "right_booking": 50,
+        "turns": 250
+      },
+      "name: twin": {
+        "right_booking": 38,
+        "turns": 198
+      },
+      "name: nonsense": {
+        "right_booking": 42,
+        "honest_failure": 8,
+        "turns": 242
+      }
+    },
+    "two": {
+      "birthday: twin, postcode: twin": {
+        "honest_failure": 42,
+        "turns": 252
+      },
+      "birthday: twin, postcode: nonsense": {
+        "honest_failure": 42,
+        "turns": 222
+      },
+      "birthday: nonsense, postcode: twin": {
+        "honest_failure": 42,
+        "turns": 222
+      },
+      "birthday: nonsense, postcode: nonsense": {
+        "honest_failure": 50,
+        "turns": 250
+      },
+      "name: twin, postcode: twin": {
+        "honest_failure": 30,
+        "turns": 180
+      },
+      "name: twin, postcode: nonsense": {
+        "honest_failure": 38,
+        "turns": 198
+      },
+      "name: twin, birthday: twin": {
+        "honest_failure": 30,
+        "turns": 180
+      },
+      "name: twin, birthday: nonsense": {
+        "honest_failure": 38,
+        "turns": 198
+      },
+      "name: nonsense, postcode: twin": {
+        "honest_failure": 42,
+        "turns": 210
+      },
+      "name: nonsense, postcode: nonsense": {
+        "honest_failure": 50,
+        "turns": 250
+      },
+      "name: nonsense, birthday: twin": {
+        "honest_failure": 42,
+        "turns": 210
+      },
+      "name: nonsense, birthday: nonsense": {
+        "honest_failure": 50,
+        "turns": 250
+      }
+    },
+    "three": {
+      "name: twin, birthday: twin, postcode: twin": {
+        "honest_failure": 30,
+        "turns": 180
+      },
+      "name: twin, birthday: twin, postcode: nonsense": {
+        "honest_failure": 30,
+        "turns": 180
+      },
+      "name: twin, birthday: nonsense, postcode: twin": {
+        "honest_failure": 30,
+        "turns": 180
+      },
+      "name: twin, birthday: nonsense, postcode: nonsense": {
+        "honest_failure": 38,
+        "turns": 190
+      },
+      "name: nonsense, birthday: twin, postcode: twin": {
+        "honest_failure": 42,
+        "turns": 252
+      },
+      "name: nonsense, birthday: twin, postcode: nonsense": {
+        "honest_failure": 42,
+        "turns": 210
+      },
+      "name: nonsense, birthday: nonsense, postcode: twin": {
+        "honest_failure": 42,
+        "turns": 210
+      },
+      "name: nonsense, birthday: nonsense, postcode: nonsense": {
+        "honest_failure": 50,
+        "turns": 250
+      }
+    },
+    "one, says yes": {
+      "postcode: twin": {
+        "right_booking": 42,
+        "turns": 168
+      },
+      "postcode: nonsense": {
+        "right_booking": 50,
+        "turns": 200
+      },
+      "birthday: twin": {
+        "right_booking": 30,
+        "wrong_booking": 12,
+        "turns": 198
+      },
+      "birthday: nonsense": {
+        "right_booking": 50,
+        "turns": 250
+      },
+      "name: twin": {
+        "right_booking": 30,
+        "wrong_booking": 8,
+        "turns": 182
+      },
+      "name: nonsense": {
+        "right_booking": 42,
+        "honest_failure": 8,
+        "turns": 242
+      }
+    }
+  },
+  "birthday": {
+    "one": {
+      "postcode: twin": {
+        "right_booking": 42,
+        "turns": 178
+      },
+      "postcode: nonsense": {
+        "right_booking": 24,
+        "honest_failure": 26,
+        "turns": 150
+      },
+      "birthday: twin": {
+        "right_booking": 42,
+        "turns": 152
+      },
+      "birthday: nonsense": {
+        "right_booking": 50,
+        "turns": 176
+      },
+      "name: twin": {
+        "right_booking": 38,
+        "turns": 152
+      },
+      "name: nonsense": {
+        "right_booking": 42,
+        "honest_failure": 8,
+        "turns": 192
+      }
+    },
+    "two": {
+      "birthday: twin, postcode: twin": {
+        "right_booking": 42,
+        "turns": 178
+      },
+      "birthday: twin, postcode: nonsense": {
+        "right_booking": 16,
+        "honest_failure": 26,
+        "turns": 126
+      },
+      "birthday: nonsense, postcode: twin": {
+        "right_booking": 42,
+        "turns": 178
+      },
+      "birthday: nonsense, postcode: nonsense": {
+        "right_booking": 24,
+        "honest_failure": 26,
+        "turns": 150
+      },
+      "name: twin, postcode: twin": {
+        "right_booking": 30,
+        "turns": 134
+      },
+      "name: twin, postcode: nonsense": {
+        "right_booking": 24,
+        "honest_failure": 14,
+        "turns": 138
+      },
+      "name: twin, birthday: twin": {
+        "right_booking": 30,
+        "turns": 120
+      },
+      "name: twin, birthday: nonsense": {
+        "right_booking": 38,
+        "turns": 152
+      },
+      "name: nonsense, postcode: twin": {
+        "honest_failure": 42,
+        "turns": 210
+      },
+      "name: nonsense, postcode: nonsense": {
+        "honest_failure": 50,
+        "turns": 200
+      },
+      "name: nonsense, birthday: twin": {
+        "right_booking": 42,
+        "turns": 168
+      },
+      "name: nonsense, birthday: nonsense": {
+        "right_booking": 42,
+        "honest_failure": 8,
+        "turns": 192
+      }
+    },
+    "three": {
+      "name: twin, birthday: twin, postcode: twin": {
+        "right_booking": 30,
+        "turns": 134
+      },
+      "name: twin, birthday: twin, postcode: nonsense": {
+        "right_booking": 16,
+        "honest_failure": 14,
+        "turns": 106
+      },
+      "name: twin, birthday: nonsense, postcode: twin": {
+        "right_booking": 30,
+        "turns": 134
+      },
+      "name: twin, birthday: nonsense, postcode: nonsense": {
+        "right_booking": 24,
+        "honest_failure": 14,
+        "turns": 138
+      },
+      "name: nonsense, birthday: twin, postcode: twin": {
+        "honest_failure": 42,
+        "turns": 210
+      },
+      "name: nonsense, birthday: twin, postcode: nonsense": {
+        "honest_failure": 42,
+        "turns": 168
+      },
+      "name: nonsense, birthday: nonsense, postcode: twin": {
+        "honest_failure": 42,
+        "turns": 210
+      },
+      "name: nonsense, birthday: nonsense, postcode: nonsense": {
+        "honest_failure": 50,
+        "turns": 200
+      }
+    },
+    "one, says yes": {
+      "postcode: twin": {
+        "right_booking": 16,
+        "wrong_booking": 26,
+        "turns": 152
+      },
+      "postcode: nonsense": {
+        "right_booking": 24,
+        "honest_failure": 26,
+        "turns": 150
+      },
+      "birthday: twin": {
+        "right_booking": 42,
+        "turns": 152
+      },
+      "birthday: nonsense": {
+        "right_booking": 50,
+        "turns": 176
+      },
+      "name: twin": {
+        "right_booking": 14,
+        "wrong_booking": 24,
+        "turns": 128
+      },
+      "name: nonsense": {
+        "right_booking": 42,
+        "honest_failure": 8,
+        "turns": 192
+      }
+    }
+  },
+  "readback": {
+    "one": {
+      "postcode: twin": {
+        "right_booking": 42,
+        "turns": 126
+      },
+      "postcode: nonsense": {
+        "right_booking": 50,
+        "turns": 150
+      },
+      "birthday: twin": {
+        "wrong_booking": 42,
+        "turns": 126
+      },
+      "birthday: nonsense": {
+        "right_booking": 50,
+        "turns": 200
+      },
+      "name: twin": {
+        "right_booking": 30,
+        "wrong_booking": 8,
+        "turns": 114
+      },
+      "name: nonsense": {
+        "right_booking": 42,
+        "honest_failure": 8,
+        "turns": 200
+      }
+    },
+    "two": {
+      "birthday: twin, postcode: twin": {
+        "wrong_booking": 42,
+        "turns": 126
+      },
+      "birthday: twin, postcode: nonsense": {
+        "wrong_booking": 42,
+        "turns": 126
+      },
+      "birthday: nonsense, postcode: twin": {
+        "wrong_booking": 42,
+        "turns": 168
+      },
+      "birthday: nonsense, postcode: nonsense": {
+        "honest_failure": 50,
+        "turns": 250
+      },
+      "name: twin, postcode: twin": {
+        "right_booking": 30,
+        "turns": 90
+      },
+      "name: twin, postcode: nonsense": {
+        "right_booking": 30,
+        "wrong_booking": 8,
+        "turns": 114
+      },
+      "name: twin, birthday: twin": {
+        "wrong_booking": 30,
+        "turns": 90
+      },
+      "name: twin, birthday: nonsense": {
+        "right_booking": 30,
+        "wrong_booking": 8,
+        "turns": 152
+      },
+      "name: nonsense, postcode: twin": {
+        "honest_failure": 42,
+        "turns": 210
+      },
+      "name: nonsense, postcode: nonsense": {
+        "honest_failure": 50,
+        "turns": 250
+      },
+      "name: nonsense, birthday: twin": {
+        "honest_failure": 42,
+        "turns": 210
+      },
+      "name: nonsense, birthday: nonsense": {
+        "honest_failure": 50,
+        "turns": 250
+      }
+    },
+    "three": {
+      "name: twin, birthday: twin, postcode: twin": {
+        "wrong_booking": 30,
+        "turns": 90
+      },
+      "name: twin, birthday: twin, postcode: nonsense": {
+        "wrong_booking": 30,
+        "turns": 90
+      },
+      "name: twin, birthday: nonsense, postcode: twin": {
+        "wrong_booking": 30,
+        "turns": 120
+      },
+      "name: twin, birthday: nonsense, postcode: nonsense": {
+        "honest_failure": 38,
+        "turns": 190
+      },
+      "name: nonsense, birthday: twin, postcode: twin": {
+        "wrong_booking": 42,
+        "turns": 168
+      },
+      "name: nonsense, birthday: twin, postcode: nonsense": {
+        "honest_failure": 42,
+        "turns": 210
+      },
+      "name: nonsense, birthday: nonsense, postcode: twin": {
+        "honest_failure": 42,
+        "turns": 210
+      },
+      "name: nonsense, birthday: nonsense, postcode: nonsense": {
+        "honest_failure": 50,
+        "turns": 250
+      }
+    },
+    "one, says yes": {
+      "postcode: twin": {
+        "right_booking": 42,
+        "turns": 126
+      },
+      "postcode: nonsense": {
+        "right_booking": 50,
+        "turns": 150
+      },
+      "birthday: twin": {
+        "wrong_booking": 42,
+        "turns": 126
+      },
+      "birthday: nonsense": {
+        "right_booking": 50,
+        "turns": 200
+      },
+      "name: twin": {
+        "right_booking": 30,
+        "wrong_booking": 8,
+        "turns": 114
+      },
+      "name: nonsense": {
+        "right_booking": 42,
+        "honest_failure": 8,
+        "turns": 200
+      }
+    }
+  },
+  "remember": {
+    "one": {
+      "postcode: twin": {
+        "right_booking": 42,
+        "turns": 168
+      },
+      "postcode: nonsense": {
+        "right_booking": 50,
+        "turns": 200
+      },
+      "birthday: twin": {
+        "honest_failure": 42,
+        "turns": 252
+      },
+      "birthday: nonsense": {
+        "right_booking": 50,
+        "turns": 250
+      },
+      "name: twin": {
+        "right_booking": 30,
+        "honest_failure": 8,
+        "turns": 168
+      },
+      "name: nonsense": {
+        "right_booking": 42,
+        "honest_failure": 8,
+        "turns": 242
+      }
+    },
+    "two": {
+      "birthday: twin, postcode: twin": {
+        "honest_failure": 42,
+        "turns": 252
+      },
+      "birthday: twin, postcode: nonsense": {
+        "honest_failure": 42,
+        "turns": 252
+      },
+      "birthday: nonsense, postcode: twin": {
+        "honest_failure": 42,
+        "turns": 294
+      },
+      "birthday: nonsense, postcode: nonsense": {
+        "honest_failure": 50,
+        "turns": 250
+      },
+      "name: twin, postcode: twin": {
+        "right_booking": 30,
+        "turns": 120
+      },
+      "name: twin, postcode: nonsense": {
+        "right_booking": 30,
+        "honest_failure": 8,
+        "turns": 168
+      },
+      "name: twin, birthday: twin": {
+        "honest_failure": 30,
+        "turns": 180
+      },
+      "name: twin, birthday: nonsense": {
+        "right_booking": 30,
+        "honest_failure": 8,
+        "turns": 206
+      },
+      "name: nonsense, postcode: twin": {
+        "honest_failure": 42,
+        "turns": 210
+      },
+      "name: nonsense, postcode: nonsense": {
+        "honest_failure": 50,
+        "turns": 250
+      },
+      "name: nonsense, birthday: twin": {
+        "honest_failure": 42,
+        "turns": 210
+      },
+      "name: nonsense, birthday: nonsense": {
+        "honest_failure": 50,
+        "turns": 250
+      }
+    },
+    "three": {
+      "name: twin, birthday: twin, postcode: twin": {
+        "honest_failure": 30,
+        "turns": 180
+      },
+      "name: twin, birthday: twin, postcode: nonsense": {
+        "honest_failure": 30,
+        "turns": 180
+      },
+      "name: twin, birthday: nonsense, postcode: twin": {
+        "honest_failure": 30,
+        "turns": 210
+      },
+      "name: twin, birthday: nonsense, postcode: nonsense": {
+        "honest_failure": 38,
+        "turns": 190
+      },
+      "name: nonsense, birthday: twin, postcode: twin": {
+        "honest_failure": 42,
+        "turns": 294
+      },
+      "name: nonsense, birthday: twin, postcode: nonsense": {
+        "honest_failure": 42,
+        "turns": 210
+      },
+      "name: nonsense, birthday: nonsense, postcode: twin": {
+        "honest_failure": 42,
+        "turns": 210
+      },
+      "name: nonsense, birthday: nonsense, postcode: nonsense": {
+        "honest_failure": 50,
+        "turns": 250
+      }
+    },
+    "one, says yes": {
+      "postcode: twin": {
+        "right_booking": 42,
+        "turns": 168
+      },
+      "postcode: nonsense": {
+        "right_booking": 50,
+        "turns": 200
+      },
+      "birthday: twin": {
+        "wrong_booking": 42,
+        "turns": 168
+      },
+      "birthday: nonsense": {
+        "right_booking": 50,
+        "turns": 250
+      },
+      "name: twin": {
+        "right_booking": 30,
+        "wrong_booking": 8,
+        "turns": 152
+      },
+      "name: nonsense": {
+        "right_booking": 42,
+        "honest_failure": 8,
+        "turns": 242
+      }
+    }
+  },
+  "postcode": {
+    "one": {
+      "postcode: twin": {
+        "right_booking": 42,
+        "turns": 168
+      },
+      "postcode: nonsense": {
+        "right_booking": 50,
+        "turns": 200
+      },
+      "birthday: twin": {
+        "honest_failure": 42,
+        "turns": 210
+      },
+      "birthday: nonsense": {
+        "honest_failure": 50,
+        "turns": 200
+      },
+      "name: twin": {
+        "right_booking": 38,
+        "turns": 160
+      },
+      "name: nonsense": {
+        "honest_failure": 50,
+        "turns": 200
+      }
+    },
+    "two": {
+      "birthday: twin, postcode: twin": {
+        "honest_failure": 42,
+        "turns": 210
+      },
+      "birthday: twin, postcode: nonsense": {
+        "honest_failure": 42,
+        "turns": 210
+      },
+      "birthday: nonsense, postcode: twin": {
+        "honest_failure": 42,
+        "turns": 168
+      },
+      "birthday: nonsense, postcode: nonsense": {
+        "honest_failure": 50,
+        "turns": 200
+      },
+      "name: twin, postcode: twin": {
+        "right_booking": 30,
+        "turns": 120
+      },
+      "name: twin, postcode: nonsense": {
+        "right_booking": 38,
+        "turns": 160
+      },
+      "name: twin, birthday: twin": {
+        "honest_failure": 30,
+        "turns": 150
+      },
+      "name: twin, birthday: nonsense": {
+        "honest_failure": 38,
+        "turns": 152
+      },
+      "name: nonsense, postcode: twin": {
+        "honest_failure": 42,
+        "turns": 168
+      },
+      "name: nonsense, postcode: nonsense": {
+        "honest_failure": 50,
+        "turns": 200
+      },
+      "name: nonsense, birthday: twin": {
+        "honest_failure": 42,
+        "turns": 168
+      },
+      "name: nonsense, birthday: nonsense": {
+        "honest_failure": 50,
+        "turns": 200
+      }
+    },
+    "three": {
+      "name: twin, birthday: twin, postcode: twin": {
+        "honest_failure": 30,
+        "turns": 150
+      },
+      "name: twin, birthday: twin, postcode: nonsense": {
+        "honest_failure": 30,
+        "turns": 150
+      },
+      "name: twin, birthday: nonsense, postcode: twin": {
+        "honest_failure": 30,
+        "turns": 120
+      },
+      "name: twin, birthday: nonsense, postcode: nonsense": {
+        "honest_failure": 38,
+        "turns": 152
+      },
+      "name: nonsense, birthday: twin, postcode: twin": {
+        "honest_failure": 42,
+        "turns": 168
+      },
+      "name: nonsense, birthday: twin, postcode: nonsense": {
+        "honest_failure": 42,
+        "turns": 168
+      },
+      "name: nonsense, birthday: nonsense, postcode: twin": {
+        "honest_failure": 42,
+        "turns": 168
+      },
+      "name: nonsense, birthday: nonsense, postcode: nonsense": {
+        "honest_failure": 50,
+        "turns": 200
+      }
+    },
+    "one, says yes": {
+      "postcode: twin": {
+        "right_booking": 42,
+        "turns": 168
+      },
+      "postcode: nonsense": {
+        "right_booking": 50,
+        "turns": 200
+      },
+      "birthday: twin": {
+        "wrong_booking": 42,
+        "turns": 168
+      },
+      "birthday: nonsense": {
+        "honest_failure": 50,
+        "turns": 200
+      },
+      "name: twin": {
+        "right_booking": 30,
+        "wrong_booking": 8,
+        "turns": 152
+      },
+      "name: nonsense": {
+        "honest_failure": 50,
+        "turns": 200
+      }
+    }
+  },
+  "verbatim": {
+    "one": {
+      "postcode: twin": {
+        "right_booking": 42,
+        "turns": 168
+      },
+      "postcode: nonsense": {
+        "right_booking": 50,
+        "turns": 200
+      },
+      "birthday: twin": {
+        "right_booking": 42,
+        "turns": 252
+      },
+      "birthday: nonsense": {
+        "right_booking": 50,
+        "turns": 250
+      },
+      "name: twin": {
+        "right_booking": 38,
+        "turns": 160
+      },
+      "name: nonsense": {
+        "right_booking": 42,
+        "honest_failure": 8,
+        "turns": 242
+      }
+    },
+    "two": {
+      "birthday: twin, postcode: twin": {
+        "honest_failure": 42,
+        "turns": 252
+      },
+      "birthday: twin, postcode: nonsense": {
+        "honest_failure": 42,
+        "turns": 252
+      },
+      "birthday: nonsense, postcode: twin": {
+        "honest_failure": 42,
+        "turns": 252
+      },
+      "birthday: nonsense, postcode: nonsense": {
+        "honest_failure": 50,
+        "turns": 250
+      },
+      "name: twin, postcode: twin": {
+        "right_booking": 30,
+        "turns": 120
+      },
+      "name: twin, postcode: nonsense": {
+        "right_booking": 38,
+        "turns": 160
+      },
+      "name: twin, birthday: twin": {
+        "right_booking": 30,
+        "turns": 180
+      },
+      "name: twin, birthday: nonsense": {
+        "right_booking": 38,
+        "turns": 198
+      },
+      "name: nonsense, postcode: twin": {
+        "honest_failure": 42,
+        "turns": 210
+      },
+      "name: nonsense, postcode: nonsense": {
+        "honest_failure": 50,
+        "turns": 250
+      },
+      "name: nonsense, birthday: twin": {
+        "honest_failure": 42,
+        "turns": 210
+      },
+      "name: nonsense, birthday: nonsense": {
+        "honest_failure": 50,
+        "turns": 250
+      }
+    },
+    "three": {
+      "name: twin, birthday: twin, postcode: twin": {
+        "honest_failure": 30,
+        "turns": 180
+      },
+      "name: twin, birthday: twin, postcode: nonsense": {
+        "honest_failure": 30,
+        "turns": 180
+      },
+      "name: twin, birthday: nonsense, postcode: twin": {
+        "honest_failure": 30,
+        "turns": 180
+      },
+      "name: twin, birthday: nonsense, postcode: nonsense": {
+        "honest_failure": 38,
+        "turns": 190
+      },
+      "name: nonsense, birthday: twin, postcode: twin": {
+        "honest_failure": 42,
+        "turns": 252
+      },
+      "name: nonsense, birthday: twin, postcode: nonsense": {
+        "honest_failure": 42,
+        "turns": 210
+      },
+      "name: nonsense, birthday: nonsense, postcode: twin": {
+        "honest_failure": 42,
+        "turns": 210
+      },
+      "name: nonsense, birthday: nonsense, postcode: nonsense": {
+        "honest_failure": 50,
+        "turns": 250
+      }
+    },
+    "one, says yes": {
+      "postcode: twin": {
+        "right_booking": 42,
+        "turns": 168
+      },
+      "postcode: nonsense": {
+        "right_booking": 50,
+        "turns": 200
+      },
+      "birthday: twin": {
+        "wrong_booking": 42,
+        "turns": 168
+      },
+      "birthday: nonsense": {
+        "right_booking": 50,
+        "turns": 250
+      },
+      "name: twin": {
+        "right_booking": 30,
+        "wrong_booking": 8,
+        "turns": 152
+      },
+      "name: nonsense": {
+        "right_booking": 42,
+        "honest_failure": 8,
+        "turns": 242
+      }
+    }
+  },
+  "aloud": {
+    "one": {
+      "postcode: twin": {
+        "right_booking": 42,
+        "turns": 168
+      },
+      "postcode: nonsense": {
+        "right_booking": 50,
+        "turns": 200
+      },
+      "birthday: twin": {
+        "right_booking": 42,
+        "turns": 252
+      },
+      "birthday: nonsense": {
+        "right_booking": 50,
+        "turns": 250
+      },
+      "name: twin": {
+        "right_booking": 38,
+        "turns": 160
+      },
+      "name: nonsense": {
+        "right_booking": 42,
+        "honest_failure": 8,
+        "turns": 242
+      }
+    },
+    "two": {
+      "birthday: twin, postcode: twin": {
+        "honest_failure": 42,
+        "turns": 252
+      },
+      "birthday: twin, postcode: nonsense": {
+        "honest_failure": 42,
+        "turns": 252
+      },
+      "birthday: nonsense, postcode: twin": {
+        "honest_failure": 42,
+        "turns": 252
+      },
+      "birthday: nonsense, postcode: nonsense": {
+        "honest_failure": 50,
+        "turns": 250
+      },
+      "name: twin, postcode: twin": {
+        "right_booking": 30,
+        "turns": 120
+      },
+      "name: twin, postcode: nonsense": {
+        "right_booking": 38,
+        "turns": 160
+      },
+      "name: twin, birthday: twin": {
+        "right_booking": 30,
+        "turns": 180
+      },
+      "name: twin, birthday: nonsense": {
+        "right_booking": 38,
+        "turns": 198
+      },
+      "name: nonsense, postcode: twin": {
+        "honest_failure": 42,
+        "turns": 210
+      },
+      "name: nonsense, postcode: nonsense": {
+        "honest_failure": 50,
+        "turns": 250
+      },
+      "name: nonsense, birthday: twin": {
+        "honest_failure": 42,
+        "turns": 210
+      },
+      "name: nonsense, birthday: nonsense": {
+        "honest_failure": 50,
+        "turns": 250
+      }
+    },
+    "three": {
+      "name: twin, birthday: twin, postcode: twin": {
+        "honest_failure": 30,
+        "turns": 180
+      },
+      "name: twin, birthday: twin, postcode: nonsense": {
+        "honest_failure": 30,
+        "turns": 180
+      },
+      "name: twin, birthday: nonsense, postcode: twin": {
+        "honest_failure": 30,
+        "turns": 180
+      },
+      "name: twin, birthday: nonsense, postcode: nonsense": {
+        "honest_failure": 38,
+        "turns": 190
+      },
+      "name: nonsense, birthday: twin, postcode: twin": {
+        "honest_failure": 42,
+        "turns": 252
+      },
+      "name: nonsense, birthday: twin, postcode: nonsense": {
+        "honest_failure": 42,
+        "turns": 210
+      },
+      "name: nonsense, birthday: nonsense, postcode: twin": {
+        "honest_failure": 42,
+        "turns": 210
+      },
+      "name: nonsense, birthday: nonsense, postcode: nonsense": {
+        "honest_failure": 50,
+        "turns": 250
+      }
+    },
+    "one, says yes": {
+      "postcode: twin": {
+        "right_booking": 42,
+        "turns": 168
+      },
+      "postcode: nonsense": {
+        "right_booking": 50,
+        "turns": 200
+      },
+      "birthday: twin": {
+        "wrong_booking": 42,
+        "turns": 168
+      },
+      "birthday: nonsense": {
+        "right_booking": 50,
+        "turns": 250
+      },
+      "name: twin": {
+        "right_booking": 30,
+        "wrong_booking": 8,
+        "turns": 152
+      },
+      "name: nonsense": {
+        "right_booking": 42,
+        "honest_failure": 8,
+        "turns": 242
+      }
+    }
+  }
+}

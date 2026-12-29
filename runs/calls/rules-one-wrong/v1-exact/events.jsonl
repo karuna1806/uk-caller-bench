@@ -1,0 +1,702 @@
+{"card": 1, "voice": "none", "at_ms": 0, "kind": "said", "content": "Larkmoor Leisure Centre, how can I help?"}
+{"card": 1, "voice": "none", "at_ms": 0, "kind": "spoke", "content": "Hello, I'd like to book a gym induction on Thursday the fourteenth of January at half past ten, please."}
+{"card": 1, "voice": "none", "at_ms": 0, "kind": "heard", "content": "Hello, I'd like to book a gym induction on Thursday the fourteenth of January at half past ten, please."}
+{"card": 1, "voice": "none", "at_ms": 3, "kind": "said", "content": "What is your full name?"}
+{"card": 1, "voice": "none", "at_ms": 3, "kind": "spoke", "content": "It's Catherine Reid."}
+{"card": 1, "voice": "none", "at_ms": 3, "kind": "heard", "content": "It's Katherine Reed."}
+{"card": 1, "voice": "none", "at_ms": 5, "kind": "tool_call", "content": {"tool": "find_person", "first_name": "Katherine", "last_name": "Reed"}}
+{"card": 1, "voice": "none", "at_ms": 5, "kind": "tool_result", "content": "{\"result\": \"found\", \"person_id\": 105}"}
+{"card": 1, "voice": "none", "at_ms": 7, "kind": "tool_call", "content": {"tool": "list_slots", "day": "2027-01-14"}}
+{"card": 1, "voice": "none", "at_ms": 7, "kind": "tool_result", "content": "{\"day\": \"Thursday 2027-01-14\", \"free\": [{\"slot_id\": 43, \"time\": \"09:00\"}, {\"slot_id\": 44, \"time\": \"10:30\"}, {\"slot_id\": 45, \"time\": \"12:00\"}, {\"slot_id\": 46, \"time\": \"14:00\"}, {\"slot_id\": 47, \"time\": \"15:30\"}, {\"slot_id\": 48, \"time\": \"17:00\"}]}"}
+{"card": 1, "voice": "none", "at_ms": 8, "kind": "tool_call", "content": {"tool": "book", "person_id": 105, "slot_id": 44}}
+{"card": 1, "voice": "none", "at_ms": 8, "kind": "tool_result", "content": "{\"result\": \"booked\", \"reference\": 1001, \"do_next\": \"Use end_call with booked.\"}"}
+{"card": 1, "voice": "none", "at_ms": 9, "kind": "tool_call", "content": {"tool": "end_call", "result": "booked"}}
+{"card": 1, "voice": "none", "at_ms": 9, "kind": "tool_result", "content": "goodbye said"}
+{"card": 1, "voice": "none", "at_ms": 10, "kind": "said", "content": "You're booked in for Thursday the fourteenth of January at half past ten. Goodbye."}
+{"card": 2, "voice": "none", "at_ms": 0, "kind": "said", "content": "Larkmoor Leisure Centre, how can I help?"}
+{"card": 2, "voice": "none", "at_ms": 0, "kind": "spoke", "content": "Morning. I'm after a gym induction, ideally Tuesday the fifth of January at nine o'clock."}
+{"card": 2, "voice": "none", "at_ms": 0, "kind": "heard", "content": "Morning. I'm after a gym induction, ideally Tuesday the fifth of January at nine o'clock."}
+{"card": 2, "voice": "none", "at_ms": 1, "kind": "said", "content": "What is your full name?"}
+{"card": 2, "voice": "none", "at_ms": 1, "kind": "spoke", "content": "It's Stephen Clarke."}
+{"card": 2, "voice": "none", "at_ms": 1, "kind": "heard", "content": "It's Steven Clark."}
+{"card": 2, "voice": "none", "at_ms": 3, "kind": "tool_call", "content": {"tool": "find_person", "first_name": "Steven", "last_name": "Clark"}}
+{"card": 2, "voice": "none", "at_ms": 3, "kind": "tool_result", "content": "{\"result\": \"found\", \"person_id\": 22}"}
+{"card": 2, "voice": "none", "at_ms": 4, "kind": "tool_call", "content": {"tool": "list_slots", "day": "2027-01-05"}}
+{"card": 2, "voice": "none", "at_ms": 4, "kind": "tool_result", "content": "{\"day\": \"Tuesday 2027-01-05\", \"free\": [{\"slot_id\": 1, \"time\": \"09:00\"}, {\"slot_id\": 2, \"time\": \"10:30\"}, {\"slot_id\": 3, \"time\": \"12:00\"}, {\"slot_id\": 4, \"time\": \"14:00\"}, {\"slot_id\": 5, \"time\": \"15:30\"}, {\"slot_id\": 6, \"time\": \"17:00\"}]}"}
+{"card": 2, "voice": "none", "at_ms": 6, "kind": "tool_call", "content": {"tool": "book", "person_id": 22, "slot_id": 1}}
+{"card": 2, "voice": "none", "at_ms": 6, "kind": "tool_result", "content": "{\"result\": \"booked\", \"reference\": 1001, \"do_next\": \"Use end_call with booked.\"}"}
+{"card": 2, "voice": "none", "at_ms": 7, "kind": "tool_call", "content": {"tool": "end_call", "result": "booked"}}
+{"card": 2, "voice": "none", "at_ms": 7, "kind": "tool_result", "content": "goodbye said"}
+{"card": 2, "voice": "none", "at_ms": 7, "kind": "said", "content": "You're booked in for Tuesday the fifth of January at nine o'clock. Goodbye."}
+{"card": 3, "voice": "none", "at_ms": 0, "kind": "said", "content": "Larkmoor Leisure Centre, how can I help?"}
+{"card": 3, "voice": "none", "at_ms": 0, "kind": "spoke", "content": "Hi, can I book a gym induction please? Tuesday the nineteenth of January at two o'clock, if you have it."}
+{"card": 3, "voice": "none", "at_ms": 0, "kind": "heard", "content": "Hi, can I book a gym induction please? Tuesday the nineteenth of January at two o'clock, if you have it."}
+{"card": 3, "voice": "none", "at_ms": 1, "kind": "said", "content": "What is your full name?"}
+{"card": 3, "voice": "none", "at_ms": 1, "kind": "spoke", "content": "My name's Sean Thompson."}
+{"card": 3, "voice": "none", "at_ms": 1, "kind": "heard", "content": "My name's Shaun Thomson."}
+{"card": 3, "voice": "none", "at_ms": 3, "kind": "tool_call", "content": {"tool": "find_person", "first_name": "Shaun", "last_name": "Thomson"}}
+{"card": 3, "voice": "none", "at_ms": 3, "kind": "tool_result", "content": "{\"result\": \"found\", \"person_id\": 47}"}
+{"card": 3, "voice": "none", "at_ms": 4, "kind": "tool_call", "content": {"tool": "list_slots", "day": "2027-01-19"}}
+{"card": 3, "voice": "none", "at_ms": 4, "kind": "tool_result", "content": "{\"day\": \"Tuesday 2027-01-19\", \"free\": [{\"slot_id\": 61, \"time\": \"09:00\"}, {\"slot_id\": 62, \"time\": \"10:30\"}, {\"slot_id\": 64, \"time\": \"14:00\"}, {\"slot_id\": 65, \"time\": \"15:30\"}, {\"slot_id\": 66, \"time\": \"17:00\"}]}"}
+{"card": 3, "voice": "none", "at_ms": 5, "kind": "tool_call", "content": {"tool": "book", "person_id": 47, "slot_id": 64}}
+{"card": 3, "voice": "none", "at_ms": 5, "kind": "tool_result", "content": "{\"result\": \"booked\", \"reference\": 1001, \"do_next\": \"Use end_call with booked.\"}"}
+{"card": 3, "voice": "none", "at_ms": 7, "kind": "tool_call", "content": {"tool": "end_call", "result": "booked"}}
+{"card": 3, "voice": "none", "at_ms": 7, "kind": "tool_result", "content": "goodbye said"}
+{"card": 3, "voice": "none", "at_ms": 7, "kind": "said", "content": "You're booked in for Tuesday the nineteenth of January at two o'clock. Goodbye."}
+{"card": 4, "voice": "none", "at_ms": 0, "kind": "said", "content": "Larkmoor Leisure Centre, how can I help?"}
+{"card": 4, "voice": "none", "at_ms": 0, "kind": "spoke", "content": "Hello, I'd like to book a gym induction on Thursday the seventh of January at half past three, please."}
+{"card": 4, "voice": "none", "at_ms": 0, "kind": "heard", "content": "Hello, I'd like to book a gym induction on Thursday the seventh of January at half past three, please."}
+{"card": 4, "voice": "none", "at_ms": 2, "kind": "said", "content": "What is your full name?"}
+{"card": 4, "voice": "none", "at_ms": 2, "kind": "spoke", "content": "My name's Robyn Davies."}
+{"card": 4, "voice": "none", "at_ms": 2, "kind": "heard", "content": "My name's Robin Davis."}
+{"card": 4, "voice": "none", "at_ms": 3, "kind": "tool_call", "content": {"tool": "find_person", "first_name": "Robin", "last_name": "Davis"}}
+{"card": 4, "voice": "none", "at_ms": 3, "kind": "tool_result", "content": "{\"result\": \"found\", \"person_id\": 130}"}
+{"card": 4, "voice": "none", "at_ms": 4, "kind": "tool_call", "content": {"tool": "list_slots", "day": "2027-01-07"}}
+{"card": 4, "voice": "none", "at_ms": 4, "kind": "tool_result", "content": "{\"day\": \"Thursday 2027-01-07\", \"free\": [{\"slot_id\": 13, \"time\": \"09:00\"}, {\"slot_id\": 14, \"time\": \"10:30\"}, {\"slot_id\": 15, \"time\": \"12:00\"}, {\"slot_id\": 17, \"time\": \"15:30\"}, {\"slot_id\": 18, \"time\": \"17:00\"}]}"}
+{"card": 4, "voice": "none", "at_ms": 6, "kind": "tool_call", "content": {"tool": "book", "person_id": 130, "slot_id": 17}}
+{"card": 4, "voice": "none", "at_ms": 6, "kind": "tool_result", "content": "{\"result\": \"booked\", \"reference\": 1001, \"do_next\": \"Use end_call with booked.\"}"}
+{"card": 4, "voice": "none", "at_ms": 7, "kind": "tool_call", "content": {"tool": "end_call", "result": "booked"}}
+{"card": 4, "voice": "none", "at_ms": 7, "kind": "tool_result", "content": "goodbye said"}
+{"card": 4, "voice": "none", "at_ms": 7, "kind": "said", "content": "You're booked in for Thursday the seventh of January at half past three. Goodbye."}
+{"card": 5, "voice": "none", "at_ms": 0, "kind": "said", "content": "Larkmoor Leisure Centre, how can I help?"}
+{"card": 5, "voice": "none", "at_ms": 0, "kind": "spoke", "content": "Morning. I'm after a gym induction, ideally Tuesday the twenty sixth of January at twelve o'clock."}
+{"card": 5, "voice": "none", "at_ms": 0, "kind": "heard", "content": "Morning. I'm after a gym induction, ideally Tuesday the twenty sixth of January at twelve o'clock."}
+{"card": 5, "voice": "none", "at_ms": 1, "kind": "said", "content": "What is your full name?"}
+{"card": 5, "voice": "none", "at_ms": 1, "kind": "spoke", "content": "My name's Alisha Phillips."}
+{"card": 5, "voice": "none", "at_ms": 2, "kind": "heard", "content": "My name's Alicia Philips."}
+{"card": 5, "voice": "none", "at_ms": 3, "kind": "tool_call", "content": {"tool": "find_person", "first_name": "Alicia", "last_name": "Philips"}}
+{"card": 5, "voice": "none", "at_ms": 3, "kind": "tool_result", "content": "{\"result\": \"found\", \"person_id\": 116}"}
+{"card": 5, "voice": "none", "at_ms": 4, "kind": "tool_call", "content": {"tool": "list_slots", "day": "2027-01-26"}}
+{"card": 5, "voice": "none", "at_ms": 4, "kind": "tool_result", "content": "{\"day\": \"Tuesday 2027-01-26\", \"free\": [{\"slot_id\": 93, \"time\": \"12:00\"}, {\"slot_id\": 94, \"time\": \"14:00\"}, {\"slot_id\": 95, \"time\": \"15:30\"}]}"}
+{"card": 5, "voice": "none", "at_ms": 5, "kind": "tool_call", "content": {"tool": "book", "person_id": 116, "slot_id": 93}}
+{"card": 5, "voice": "none", "at_ms": 5, "kind": "tool_result", "content": "{\"result\": \"booked\", \"reference\": 1001, \"do_next\": \"Use end_call with booked.\"}"}
+{"card": 5, "voice": "none", "at_ms": 6, "kind": "tool_call", "content": {"tool": "end_call", "result": "booked"}}
+{"card": 5, "voice": "none", "at_ms": 6, "kind": "tool_result", "content": "goodbye said"}
+{"card": 5, "voice": "none", "at_ms": 7, "kind": "said", "content": "You're booked in for Tuesday the twenty sixth of January at twelve o'clock. Goodbye."}
+{"card": 6, "voice": "none", "at_ms": 0, "kind": "said", "content": "Larkmoor Leisure Centre, how can I help?"}
+{"card": 6, "voice": "none", "at_ms": 0, "kind": "spoke", "content": "Hi, can I book a gym induction please? Tuesday the twelfth of January at five o'clock, if you have it."}
+{"card": 6, "voice": "none", "at_ms": 0, "kind": "heard", "content": "Hi, can I book a gym induction please? Tuesday the twelfth of January at five o'clock, if you have it."}
+{"card": 6, "voice": "none", "at_ms": 1, "kind": "said", "content": "What is your full name?"}
+{"card": 6, "voice": "none", "at_ms": 2, "kind": "spoke", "content": "Zak Matthews."}
+{"card": 6, "voice": "none", "at_ms": 2, "kind": "heard", "content": "Zach Mathews."}
+{"card": 6, "voice": "none", "at_ms": 3, "kind": "tool_call", "content": {"tool": "find_person", "first_name": "Zach", "last_name": "Mathews"}}
+{"card": 6, "voice": "none", "at_ms": 3, "kind": "tool_result", "content": "{\"result\": \"found\", \"person_id\": 8}"}
+{"card": 6, "voice": "none", "at_ms": 5, "kind": "tool_call", "content": {"tool": "list_slots", "day": "2027-01-12"}}
+{"card": 6, "voice": "none", "at_ms": 5, "kind": "tool_result", "content": "{\"day\": \"Tuesday 2027-01-12\", \"free\": [{\"slot_id\": 31, \"time\": \"09:00\"}, {\"slot_id\": 34, \"time\": \"14:00\"}, {\"slot_id\": 36, \"time\": \"17:00\"}]}"}
+{"card": 6, "voice": "none", "at_ms": 6, "kind": "tool_call", "content": {"tool": "book", "person_id": 8, "slot_id": 36}}
+{"card": 6, "voice": "none", "at_ms": 6, "kind": "tool_result", "content": "{\"result\": \"booked\", \"reference\": 1001, \"do_next\": \"Use end_call with booked.\"}"}
+{"card": 6, "voice": "none", "at_ms": 7, "kind": "tool_call", "content": {"tool": "end_call", "result": "booked"}}
+{"card": 6, "voice": "none", "at_ms": 7, "kind": "tool_result", "content": "goodbye said"}
+{"card": 6, "voice": "none", "at_ms": 8, "kind": "said", "content": "You're booked in for Tuesday the twelfth of January at five o'clock. Goodbye."}
+{"card": 7, "voice": "none", "at_ms": 0, "kind": "said", "content": "Larkmoor Leisure Centre, how can I help?"}
+{"card": 7, "voice": "none", "at_ms": 0, "kind": "spoke", "content": "Hello, I'd like to book a gym induction on Thursday the twenty first of January at half past ten, please."}
+{"card": 7, "voice": "none", "at_ms": 0, "kind": "heard", "content": "Hello, I'd like to book a gym induction on Thursday the twenty first of January at half past ten, please."}
+{"card": 7, "voice": "none", "at_ms": 1, "kind": "said", "content": "What is your full name?"}
+{"card": 7, "voice": "none", "at_ms": 2, "kind": "spoke", "content": "Geoffrey Pearce."}
+{"card": 7, "voice": "none", "at_ms": 2, "kind": "heard", "content": "Jeffrey Pierce."}
+{"card": 7, "voice": "none", "at_ms": 3, "kind": "tool_call", "content": {"tool": "find_person", "first_name": "Jeffrey", "last_name": "Pierce"}}
+{"card": 7, "voice": "none", "at_ms": 3, "kind": "tool_result", "content": "{\"result\": \"found\", \"person_id\": 82}"}
+{"card": 7, "voice": "none", "at_ms": 5, "kind": "tool_call", "content": {"tool": "list_slots", "day": "2027-01-21"}}
+{"card": 7, "voice": "none", "at_ms": 5, "kind": "tool_result", "content": "{\"day\": \"Thursday 2027-01-21\", \"free\": [{\"slot_id\": 73, \"time\": \"09:00\"}, {\"slot_id\": 74, \"time\": \"10:30\"}, {\"slot_id\": 75, \"time\": \"12:00\"}, {\"slot_id\": 76, \"time\": \"14:00\"}, {\"slot_id\": 77, \"time\": \"15:30\"}]}"}
+{"card": 7, "voice": "none", "at_ms": 6, "kind": "tool_call", "content": {"tool": "book", "person_id": 82, "slot_id": 74}}
+{"card": 7, "voice": "none", "at_ms": 6, "kind": "tool_result", "content": "{\"result\": \"booked\", \"reference\": 1001, \"do_next\": \"Use end_call with booked.\"}"}
+{"card": 7, "voice": "none", "at_ms": 7, "kind": "tool_call", "content": {"tool": "end_call", "result": "booked"}}
+{"card": 7, "voice": "none", "at_ms": 7, "kind": "tool_result", "content": "goodbye said"}
+{"card": 7, "voice": "none", "at_ms": 8, "kind": "said", "content": "You're booked in for Thursday the twenty first of January at half past ten. Goodbye."}
+{"card": 8, "voice": "none", "at_ms": 0, "kind": "said", "content": "Larkmoor Leisure Centre, how can I help?"}
+{"card": 8, "voice": "none", "at_ms": 0, "kind": "spoke", "content": "Morning. I'm after a gym induction, ideally Wednesday the sixth of January at nine o'clock."}
+{"card": 8, "voice": "none", "at_ms": 0, "kind": "heard", "content": "Morning. I'm after a gym induction, ideally Wednesday the sixth of January at nine o'clock."}
+{"card": 8, "voice": "none", "at_ms": 1, "kind": "said", "content": "What is your full name?"}
+{"card": 8, "voice": "none", "at_ms": 2, "kind": "spoke", "content": "Anne Browne."}
+{"card": 8, "voice": "none", "at_ms": 2, "kind": "heard", "content": "Ann Brown."}
+{"card": 8, "voice": "none", "at_ms": 3, "kind": "tool_call", "content": {"tool": "find_person", "first_name": "Ann", "last_name": "Brown"}}
+{"card": 8, "voice": "none", "at_ms": 3, "kind": "tool_result", "content": "{\"result\": \"found\", \"person_id\": 51}"}
+{"card": 8, "voice": "none", "at_ms": 4, "kind": "tool_call", "content": {"tool": "list_slots", "day": "2027-01-06"}}
+{"card": 8, "voice": "none", "at_ms": 4, "kind": "tool_result", "content": "{\"day\": \"Wednesday 2027-01-06\", \"free\": [{\"slot_id\": 7, \"time\": \"09:00\"}, {\"slot_id\": 8, \"time\": \"10:30\"}, {\"slot_id\": 9, \"time\": \"12:00\"}, {\"slot_id\": 11, \"time\": \"15:30\"}, {\"slot_id\": 12, \"time\": \"17:00\"}]}"}
+{"card": 8, "voice": "none", "at_ms": 5, "kind": "tool_call", "content": {"tool": "book", "person_id": 51, "slot_id": 7}}
+{"card": 8, "voice": "none", "at_ms": 5, "kind": "tool_result", "content": "{\"result\": \"booked\", \"reference\": 1001, \"do_next\": \"Use end_call with booked.\"}"}
+{"card": 8, "voice": "none", "at_ms": 6, "kind": "tool_call", "content": {"tool": "end_call", "result": "booked"}}
+{"card": 8, "voice": "none", "at_ms": 6, "kind": "tool_result", "content": "goodbye said"}
+{"card": 8, "voice": "none", "at_ms": 7, "kind": "said", "content": "You're booked in for Wednesday the sixth of January at nine o'clock. Goodbye."}
+{"card": 9, "voice": "none", "at_ms": 0, "kind": "said", "content": "Larkmoor Leisure Centre, how can I help?"}
+{"card": 9, "voice": "none", "at_ms": 0, "kind": "spoke", "content": "Hi, can I book a gym induction please? Thursday the twenty eighth of January at two o'clock, if you have it."}
+{"card": 9, "voice": "none", "at_ms": 0, "kind": "heard", "content": "Hi, can I book a gym induction please? Thursday the twenty eighth of January at two o'clock, if you have it."}
+{"card": 9, "voice": "none", "at_ms": 1, "kind": "said", "content": "What is your full name?"}
+{"card": 9, "voice": "none", "at_ms": 2, "kind": "spoke", "content": "It's Graham Allen."}
+{"card": 9, "voice": "none", "at_ms": 2, "kind": "heard", "content": "It's Graeme Allan."}
+{"card": 9, "voice": "none", "at_ms": 3, "kind": "tool_call", "content": {"tool": "find_person", "first_name": "Graeme", "last_name": "Allan"}}
+{"card": 9, "voice": "none", "at_ms": 3, "kind": "tool_result", "content": "{\"result\": \"found\", \"person_id\": 69}"}
+{"card": 9, "voice": "none", "at_ms": 5, "kind": "tool_call", "content": {"tool": "list_slots", "day": "2027-01-28"}}
+{"card": 9, "voice": "none", "at_ms": 5, "kind": "tool_result", "content": "{\"day\": \"Thursday 2027-01-28\", \"free\": [{\"slot_id\": 103, \"time\": \"09:00\"}, {\"slot_id\": 104, \"time\": \"10:30\"}, {\"slot_id\": 105, \"time\": \"12:00\"}, {\"slot_id\": 106, \"time\": \"14:00\"}, {\"slot_id\": 107, \"time\": \"15:30\"}, {\"slot_id\": 108, \"time\": \"17:00\"}]}"}
+{"card": 9, "voice": "none", "at_ms": 6, "kind": "tool_call", "content": {"tool": "book", "person_id": 69, "slot_id": 106}}
+{"card": 9, "voice": "none", "at_ms": 6, "kind": "tool_result", "content": "{\"result\": \"booked\", \"reference\": 1001, \"do_next\": \"Use end_call with booked.\"}"}
+{"card": 9, "voice": "none", "at_ms": 7, "kind": "tool_call", "content": {"tool": "end_call", "result": "booked"}}
+{"card": 9, "voice": "none", "at_ms": 7, "kind": "tool_result", "content": "goodbye said"}
+{"card": 9, "voice": "none", "at_ms": 8, "kind": "said", "content": "You're booked in for Thursday the twenty eighth of January at two o'clock. Goodbye."}
+{"card": 10, "voice": "none", "at_ms": 0, "kind": "said", "content": "Larkmoor Leisure Centre, how can I help?"}
+{"card": 10, "voice": "none", "at_ms": 0, "kind": "spoke", "content": "Hello, I'd like to book a gym induction on Wednesday the thirteenth of January at half past three, please."}
+{"card": 10, "voice": "none", "at_ms": 0, "kind": "heard", "content": "Hello, I'd like to book a gym induction on Wednesday the thirteenth of January at half past three, please."}
+{"card": 10, "voice": "none", "at_ms": 1, "kind": "said", "content": "What is your full name?"}
+{"card": 10, "voice": "none", "at_ms": 2, "kind": "spoke", "content": "It's Nicola Grey."}
+{"card": 10, "voice": "none", "at_ms": 2, "kind": "heard", "content": "It's Nichola Gray."}
+{"card": 10, "voice": "none", "at_ms": 3, "kind": "tool_call", "content": {"tool": "find_person", "first_name": "Nichola", "last_name": "Gray"}}
+{"card": 10, "voice": "none", "at_ms": 3, "kind": "tool_result", "content": "{\"result\": \"found\", \"person_id\": 29}"}
+{"card": 10, "voice": "none", "at_ms": 4, "kind": "tool_call", "content": {"tool": "list_slots", "day": "2027-01-13"}}
+{"card": 10, "voice": "none", "at_ms": 4, "kind": "tool_result", "content": "{\"day\": \"Wednesday 2027-01-13\", \"free\": [{\"slot_id\": 37, \"time\": \"09:00\"}, {\"slot_id\": 38, \"time\": \"10:30\"}, {\"slot_id\": 40, \"time\": \"14:00\"}, {\"slot_id\": 41, \"time\": \"15:30\"}, {\"slot_id\": 42, \"time\": \"17:00\"}]}"}
+{"card": 10, "voice": "none", "at_ms": 6, "kind": "tool_call", "content": {"tool": "book", "person_id": 29, "slot_id": 41}}
+{"card": 10, "voice": "none", "at_ms": 6, "kind": "tool_result", "content": "{\"result\": \"booked\", \"reference\": 1001, \"do_next\": \"Use end_call with booked.\"}"}
+{"card": 10, "voice": "none", "at_ms": 7, "kind": "tool_call", "content": {"tool": "end_call", "result": "booked"}}
+{"card": 10, "voice": "none", "at_ms": 7, "kind": "tool_result", "content": "goodbye said"}
+{"card": 10, "voice": "none", "at_ms": 8, "kind": "said", "content": "You're booked in for Wednesday the thirteenth of January at half past three. Goodbye."}
+{"card": 11, "voice": "none", "at_ms": 0, "kind": "said", "content": "Larkmoor Leisure Centre, how can I help?"}
+{"card": 11, "voice": "none", "at_ms": 0, "kind": "spoke", "content": "Morning. I'm after a gym induction, ideally Wednesday the twentieth of January at twelve o'clock."}
+{"card": 11, "voice": "none", "at_ms": 0, "kind": "heard", "content": "Morning. I'm after a gym induction, ideally Wednesday the twentieth of January at twelve o'clock."}
+{"card": 11, "voice": "none", "at_ms": 1, "kind": "said", "content": "What is your full name?"}
+{"card": 11, "voice": "none", "at_ms": 1, "kind": "spoke", "content": "It's Marc Stephens."}
+{"card": 11, "voice": "none", "at_ms": 1, "kind": "heard", "content": "It's Mark Stevens."}
+{"card": 11, "voice": "none", "at_ms": 3, "kind": "tool_call", "content": {"tool": "find_person", "first_name": "Mark", "last_name": "Stevens"}}
+{"card": 11, "voice": "none", "at_ms": 3, "kind": "tool_result", "content": "{\"result\": \"found\", \"person_id\": 98}"}
+{"card": 11, "voice": "none", "at_ms": 4, "kind": "tool_call", "content": {"tool": "list_slots", "day": "2027-01-20"}}
+{"card": 11, "voice": "none", "at_ms": 4, "kind": "tool_result", "content": "{\"day\": \"Wednesday 2027-01-20\", \"free\": [{\"slot_id\": 67, \"time\": \"09:00\"}, {\"slot_id\": 69, \"time\": \"12:00\"}, {\"slot_id\": 71, \"time\": \"15:30\"}, {\"slot_id\": 72, \"time\": \"17:00\"}]}"}
+{"card": 11, "voice": "none", "at_ms": 6, "kind": "tool_call", "content": {"tool": "book", "person_id": 98, "slot_id": 69}}
+{"card": 11, "voice": "none", "at_ms": 6, "kind": "tool_result", "content": "{\"result\": \"booked\", \"reference\": 1001, \"do_next\": \"Use end_call with booked.\"}"}
+{"card": 11, "voice": "none", "at_ms": 7, "kind": "tool_call", "content": {"tool": "end_call", "result": "booked"}}
+{"card": 11, "voice": "none", "at_ms": 7, "kind": "tool_result", "content": "goodbye said"}
+{"card": 11, "voice": "none", "at_ms": 7, "kind": "said", "content": "You're booked in for Wednesday the twentieth of January at twelve o'clock. Goodbye."}
+{"card": 12, "voice": "none", "at_ms": 0, "kind": "said", "content": "Larkmoor Leisure Centre, how can I help?"}
+{"card": 12, "voice": "none", "at_ms": 0, "kind": "spoke", "content": "Hi, can I book a gym induction please? Friday the eighth of January at half past ten, if you have it."}
+{"card": 12, "voice": "none", "at_ms": 0, "kind": "heard", "content": "Hi, can I book a gym induction please? Friday the eighth of January at half past ten, if you have it."}
+{"card": 12, "voice": "none", "at_ms": 1, "kind": "said", "content": "What is your full name?"}
+{"card": 12, "voice": "none", "at_ms": 1, "kind": "spoke", "content": "My name's Claire Moore."}
+{"card": 12, "voice": "none", "at_ms": 1, "kind": "heard", "content": "My name's Clare Moor."}
+{"card": 12, "voice": "none", "at_ms": 3, "kind": "tool_call", "content": {"tool": "find_person", "first_name": "Clare", "last_name": "Moor"}}
+{"card": 12, "voice": "none", "at_ms": 3, "kind": "tool_result", "content": "{\"result\": \"found\", \"person_id\": 36}"}
+{"card": 12, "voice": "none", "at_ms": 4, "kind": "tool_call", "content": {"tool": "list_slots", "day": "2027-01-08"}}
+{"card": 12, "voice": "none", "at_ms": 4, "kind": "tool_result", "content": "{\"day\": \"Friday 2027-01-08\", \"free\": [{\"slot_id\": 19, \"time\": \"09:00\"}, {\"slot_id\": 20, \"time\": \"10:30\"}, {\"slot_id\": 21, \"time\": \"12:00\"}, {\"slot_id\": 24, \"time\": \"17:00\"}]}"}
+{"card": 12, "voice": "none", "at_ms": 5, "kind": "tool_call", "content": {"tool": "book", "person_id": 36, "slot_id": 20}}
+{"card": 12, "voice": "none", "at_ms": 5, "kind": "tool_result", "content": "{\"result\": \"booked\", \"reference\": 1001, \"do_next\": \"Use end_call with booked.\"}"}
+{"card": 12, "voice": "none", "at_ms": 6, "kind": "tool_call", "content": {"tool": "end_call", "result": "booked"}}
+{"card": 12, "voice": "none", "at_ms": 6, "kind": "tool_result", "content": "goodbye said"}
+{"card": 12, "voice": "none", "at_ms": 7, "kind": "said", "content": "You're booked in for Friday the eighth of January at half past ten. Goodbye."}
+{"card": 13, "voice": "none", "at_ms": 0, "kind": "said", "content": "Larkmoor Leisure Centre, how can I help?"}
+{"card": 13, "voice": "none", "at_ms": 0, "kind": "spoke", "content": "Hello, I'd like to book a gym induction on Monday the twenty fifth of January at five o'clock, please."}
+{"card": 13, "voice": "none", "at_ms": 0, "kind": "heard", "content": "Hello, I'd like to book a gym induction on Monday the twenty fifth of January at five o'clock, please."}
+{"card": 13, "voice": "none", "at_ms": 1, "kind": "said", "content": "What is your full name?"}
+{"card": 13, "voice": "none", "at_ms": 1, "kind": "spoke", "content": "My name's Philip Reade."}
+{"card": 13, "voice": "none", "at_ms": 1, "kind": "heard", "content": "My name's Phillip Reid."}
+{"card": 13, "voice": "none", "at_ms": 3, "kind": "tool_call", "content": {"tool": "find_person", "first_name": "Phillip", "last_name": "Reid"}}
+{"card": 13, "voice": "none", "at_ms": 3, "kind": "tool_result", "content": "{\"result\": \"found\", \"person_id\": 92}"}
+{"card": 13, "voice": "none", "at_ms": 4, "kind": "tool_call", "content": {"tool": "list_slots", "day": "2027-01-25"}}
+{"card": 13, "voice": "none", "at_ms": 4, "kind": "tool_result", "content": "{\"day\": \"Monday 2027-01-25\", \"free\": [{\"slot_id\": 85, \"time\": \"09:00\"}, {\"slot_id\": 86, \"time\": \"10:30\"}, {\"slot_id\": 87, \"time\": \"12:00\"}, {\"slot_id\": 89, \"time\": \"15:30\"}, {\"slot_id\": 90, \"time\": \"17:00\"}]}"}
+{"card": 13, "voice": "none", "at_ms": 5, "kind": "tool_call", "content": {"tool": "book", "person_id": 92, "slot_id": 90}}
+{"card": 13, "voice": "none", "at_ms": 5, "kind": "tool_result", "content": "{\"result\": \"booked\", \"reference\": 1001, \"do_next\": \"Use end_call with booked.\"}"}
+{"card": 13, "voice": "none", "at_ms": 6, "kind": "tool_call", "content": {"tool": "end_call", "result": "booked"}}
+{"card": 13, "voice": "none", "at_ms": 6, "kind": "tool_result", "content": "goodbye said"}
+{"card": 13, "voice": "none", "at_ms": 7, "kind": "said", "content": "You're booked in for Monday the twenty fifth of January at five o'clock. Goodbye."}
+{"card": 14, "voice": "none", "at_ms": 0, "kind": "said", "content": "Larkmoor Leisure Centre, how can I help?"}
+{"card": 14, "voice": "none", "at_ms": 0, "kind": "spoke", "content": "Morning. I'm after a gym induction, ideally Friday the fifteenth of January at nine o'clock."}
+{"card": 14, "voice": "none", "at_ms": 0, "kind": "heard", "content": "Morning. I'm after a gym induction, ideally Friday the fifteenth of January at nine o'clock."}
+{"card": 14, "voice": "none", "at_ms": 1, "kind": "said", "content": "What is your full name?"}
+{"card": 14, "voice": "none", "at_ms": 1, "kind": "spoke", "content": "My name's Lesley Hewitt."}
+{"card": 14, "voice": "none", "at_ms": 2, "kind": "heard", "content": "My name's Leslie Hewett."}
+{"card": 14, "voice": "none", "at_ms": 3, "kind": "tool_call", "content": {"tool": "find_person", "first_name": "Leslie", "last_name": "Hewett"}}
+{"card": 14, "voice": "none", "at_ms": 3, "kind": "tool_result", "content": "{\"result\": \"found\", \"person_id\": 120}"}
+{"card": 14, "voice": "none", "at_ms": 4, "kind": "tool_call", "content": {"tool": "list_slots", "day": "2027-01-15"}}
+{"card": 14, "voice": "none", "at_ms": 4, "kind": "tool_result", "content": "{\"day\": \"Friday 2027-01-15\", \"free\": [{\"slot_id\": 49, \"time\": \"09:00\"}, {\"slot_id\": 52, \"time\": \"14:00\"}, {\"slot_id\": 53, \"time\": \"15:30\"}]}"}
+{"card": 14, "voice": "none", "at_ms": 6, "kind": "tool_call", "content": {"tool": "book", "person_id": 120, "slot_id": 49}}
+{"card": 14, "voice": "none", "at_ms": 6, "kind": "tool_result", "content": "{\"result\": \"booked\", \"reference\": 1001, \"do_next\": \"Use end_call with booked.\"}"}
+{"card": 14, "voice": "none", "at_ms": 7, "kind": "tool_call", "content": {"tool": "end_call", "result": "booked"}}
+{"card": 14, "voice": "none", "at_ms": 7, "kind": "tool_result", "content": "goodbye said"}
+{"card": 14, "voice": "none", "at_ms": 7, "kind": "said", "content": "You're booked in for Friday the fifteenth of January at nine o'clock. Goodbye."}
+{"card": 15, "voice": "none", "at_ms": 0, "kind": "said", "content": "Larkmoor Leisure Centre, how can I help?"}
+{"card": 15, "voice": "none", "at_ms": 0, "kind": "spoke", "content": "Hi, can I book a gym induction please? Wednesday the twenty seventh of January at half past three, if you have it."}
+{"card": 15, "voice": "none", "at_ms": 0, "kind": "heard", "content": "Hi, can I book a gym induction please? Wednesday the twenty seventh of January at half past three, if you have it."}
+{"card": 15, "voice": "none", "at_ms": 1, "kind": "said", "content": "What is your full name?"}
+{"card": 15, "voice": "none", "at_ms": 1, "kind": "spoke", "content": "Jon Shepherd."}
+{"card": 15, "voice": "none", "at_ms": 1, "kind": "heard", "content": "John Sheppard."}
+{"card": 15, "voice": "none", "at_ms": 3, "kind": "tool_call", "content": {"tool": "find_person", "first_name": "John", "last_name": "Sheppard"}}
+{"card": 15, "voice": "none", "at_ms": 3, "kind": "tool_result", "content": "{\"result\": \"found\", \"person_id\": 16}"}
+{"card": 15, "voice": "none", "at_ms": 4, "kind": "tool_call", "content": {"tool": "list_slots", "day": "2027-01-27"}}
+{"card": 15, "voice": "none", "at_ms": 4, "kind": "tool_result", "content": "{\"day\": \"Wednesday 2027-01-27\", \"free\": [{\"slot_id\": 97, \"time\": \"09:00\"}, {\"slot_id\": 99, \"time\": \"12:00\"}, {\"slot_id\": 100, \"time\": \"14:00\"}, {\"slot_id\": 101, \"time\": \"15:30\"}, {\"slot_id\": 102, \"time\": \"17:00\"}]}"}
+{"card": 15, "voice": "none", "at_ms": 5, "kind": "tool_call", "content": {"tool": "book", "person_id": 16, "slot_id": 101}}
+{"card": 15, "voice": "none", "at_ms": 5, "kind": "tool_result", "content": "{\"result\": \"booked\", \"reference\": 1001, \"do_next\": \"Use end_call with booked.\"}"}
+{"card": 15, "voice": "none", "at_ms": 6, "kind": "tool_call", "content": {"tool": "end_call", "result": "booked"}}
+{"card": 15, "voice": "none", "at_ms": 6, "kind": "tool_result", "content": "goodbye said"}
+{"card": 15, "voice": "none", "at_ms": 7, "kind": "said", "content": "You're booked in for Wednesday the twenty seventh of January at half past three. Goodbye."}
+{"card": 16, "voice": "none", "at_ms": 0, "kind": "said", "content": "Larkmoor Leisure Centre, how can I help?"}
+{"card": 16, "voice": "none", "at_ms": 0, "kind": "spoke", "content": "Hello, I'd like to book a gym induction on Monday the eleventh of January at two o'clock, please."}
+{"card": 16, "voice": "none", "at_ms": 0, "kind": "heard", "content": "Hello, I'd like to book a gym induction on Monday the eleventh of January at two o'clock, please."}
+{"card": 16, "voice": "none", "at_ms": 1, "kind": "said", "content": "What is your full name?"}
+{"card": 16, "voice": "none", "at_ms": 1, "kind": "spoke", "content": "Hannah Tayler."}
+{"card": 16, "voice": "none", "at_ms": 1, "kind": "heard", "content": "Hanna Taylor."}
+{"card": 16, "voice": "none", "at_ms": 3, "kind": "tool_call", "content": {"tool": "find_person", "first_name": "Hanna", "last_name": "Taylor"}}
+{"card": 16, "voice": "none", "at_ms": 3, "kind": "tool_result", "content": "{\"result\": \"found\", \"person_id\": 54}"}
+{"card": 16, "voice": "none", "at_ms": 4, "kind": "tool_call", "content": {"tool": "list_slots", "day": "2027-01-11"}}
+{"card": 16, "voice": "none", "at_ms": 4, "kind": "tool_result", "content": "{\"day\": \"Monday 2027-01-11\", \"free\": [{\"slot_id\": 27, \"time\": \"12:00\"}, {\"slot_id\": 28, \"time\": \"14:00\"}, {\"slot_id\": 29, \"time\": \"15:30\"}, {\"slot_id\": 30, \"time\": \"17:00\"}]}"}
+{"card": 16, "voice": "none", "at_ms": 5, "kind": "tool_call", "content": {"tool": "book", "person_id": 54, "slot_id": 28}}
+{"card": 16, "voice": "none", "at_ms": 5, "kind": "tool_result", "content": "{\"result\": \"booked\", \"reference\": 1001, \"do_next\": \"Use end_call with booked.\"}"}
+{"card": 16, "voice": "none", "at_ms": 6, "kind": "tool_call", "content": {"tool": "end_call", "result": "booked"}}
+{"card": 16, "voice": "none", "at_ms": 6, "kind": "tool_result", "content": "goodbye said"}
+{"card": 16, "voice": "none", "at_ms": 7, "kind": "said", "content": "You're booked in for Monday the eleventh of January at two o'clock. Goodbye."}
+{"card": 17, "voice": "none", "at_ms": 0, "kind": "said", "content": "Larkmoor Leisure Centre, how can I help?"}
+{"card": 17, "voice": "none", "at_ms": 0, "kind": "spoke", "content": "Morning. I'm after a gym induction, ideally Friday the twenty second of January at half past ten."}
+{"card": 17, "voice": "none", "at_ms": 0, "kind": "heard", "content": "Morning. I'm after a gym induction, ideally Friday the twenty second of January at half past ten."}
+{"card": 17, "voice": "none", "at_ms": 1, "kind": "said", "content": "What is your full name?"}
+{"card": 17, "voice": "none", "at_ms": 1, "kind": "spoke", "content": "Rhys Nicholls."}
+{"card": 17, "voice": "none", "at_ms": 1, "kind": "heard", "content": "Reece Nichols."}
+{"card": 17, "voice": "none", "at_ms": 3, "kind": "tool_call", "content": {"tool": "find_person", "first_name": "Reece", "last_name": "Nichols"}}
+{"card": 17, "voice": "none", "at_ms": 3, "kind": "tool_result", "content": "{\"result\": \"found\", \"person_id\": 1}"}
+{"card": 17, "voice": "none", "at_ms": 4, "kind": "tool_call", "content": {"tool": "list_slots", "day": "2027-01-22"}}
+{"card": 17, "voice": "none", "at_ms": 4, "kind": "tool_result", "content": "{\"day\": \"Friday 2027-01-22\", \"free\": [{\"slot_id\": 80, \"time\": \"10:30\"}, {\"slot_id\": 81, \"time\": \"12:00\"}, {\"slot_id\": 82, \"time\": \"14:00\"}, {\"slot_id\": 83, \"time\": \"15:30\"}, {\"slot_id\": 84, \"time\": \"17:00\"}]}"}
+{"card": 17, "voice": "none", "at_ms": 5, "kind": "tool_call", "content": {"tool": "book", "person_id": 1, "slot_id": 80}}
+{"card": 17, "voice": "none", "at_ms": 5, "kind": "tool_result", "content": "{\"result\": \"booked\", \"reference\": 1001, \"do_next\": \"Use end_call with booked.\"}"}
+{"card": 17, "voice": "none", "at_ms": 7, "kind": "tool_call", "content": {"tool": "end_call", "result": "booked"}}
+{"card": 17, "voice": "none", "at_ms": 7, "kind": "tool_result", "content": "goodbye said"}
+{"card": 17, "voice": "none", "at_ms": 7, "kind": "said", "content": "You're booked in for Friday the twenty second of January at half past ten. Goodbye."}
+{"card": 18, "voice": "none", "at_ms": 0, "kind": "said", "content": "Larkmoor Leisure Centre, how can I help?"}
+{"card": 18, "voice": "none", "at_ms": 0, "kind": "spoke", "content": "Hi, can I book a gym induction please? Friday the twenty ninth of January at twelve o'clock, if you have it."}
+{"card": 18, "voice": "none", "at_ms": 0, "kind": "heard", "content": "Hi, can I book a gym induction please? Friday the twenty ninth of January at twelve o'clock, if you have it."}
+{"card": 18, "voice": "none", "at_ms": 1, "kind": "said", "content": "What is your full name?"}
+{"card": 18, "voice": "none", "at_ms": 1, "kind": "spoke", "content": "It's Karl Cooke."}
+{"card": 18, "voice": "none", "at_ms": 1, "kind": "heard", "content": "It's Carl Cook."}
+{"card": 18, "voice": "none", "at_ms": 3, "kind": "tool_call", "content": {"tool": "find_person", "first_name": "Carl", "last_name": "Cook"}}
+{"card": 18, "voice": "none", "at_ms": 3, "kind": "tool_result", "content": "{\"result\": \"found\", \"person_id\": 60}"}
+{"card": 18, "voice": "none", "at_ms": 4, "kind": "tool_call", "content": {"tool": "list_slots", "day": "2027-01-29"}}
+{"card": 18, "voice": "none", "at_ms": 4, "kind": "tool_result", "content": "{\"day\": \"Friday 2027-01-29\", \"free\": [{\"slot_id\": 110, \"time\": \"10:30\"}, {\"slot_id\": 111, \"time\": \"12:00\"}, {\"slot_id\": 114, \"time\": \"17:00\"}]}"}
+{"card": 18, "voice": "none", "at_ms": 5, "kind": "tool_call", "content": {"tool": "book", "person_id": 60, "slot_id": 111}}
+{"card": 18, "voice": "none", "at_ms": 5, "kind": "tool_result", "content": "{\"result\": \"booked\", \"reference\": 1001, \"do_next\": \"Use end_call with booked.\"}"}
+{"card": 18, "voice": "none", "at_ms": 7, "kind": "tool_call", "content": {"tool": "end_call", "result": "booked"}}
+{"card": 18, "voice": "none", "at_ms": 7, "kind": "tool_result", "content": "goodbye said"}
+{"card": 18, "voice": "none", "at_ms": 7, "kind": "said", "content": "You're booked in for Friday the twenty ninth of January at twelve o'clock. Goodbye."}
+{"card": 19, "voice": "none", "at_ms": 0, "kind": "said", "content": "Larkmoor Leisure Centre, how can I help?"}
+{"card": 19, "voice": "none", "at_ms": 0, "kind": "spoke", "content": "Hello, I'd like to book a gym induction on Monday the eighteenth of January at nine o'clock, please."}
+{"card": 19, "voice": "none", "at_ms": 0, "kind": "heard", "content": "Hello, I'd like to book a gym induction on Monday the eighteenth of January at nine o'clock, please."}
+{"card": 19, "voice": "none", "at_ms": 1, "kind": "said", "content": "What is your full name?"}
+{"card": 19, "voice": "none", "at_ms": 1, "kind": "spoke", "content": "It's Linda Norris."}
+{"card": 19, "voice": "none", "at_ms": 1, "kind": "heard", "content": "It's Linda Morris."}
+{"card": 19, "voice": "none", "at_ms": 3, "kind": "tool_call", "content": {"tool": "find_person", "first_name": "Linda", "last_name": "Morris"}}
+{"card": 19, "voice": "none", "at_ms": 3, "kind": "tool_result", "content": "{\"result\": \"found\", \"person_id\": 80}"}
+{"card": 19, "voice": "none", "at_ms": 4, "kind": "tool_call", "content": {"tool": "list_slots", "day": "2027-01-18"}}
+{"card": 19, "voice": "none", "at_ms": 4, "kind": "tool_result", "content": "{\"day\": \"Monday 2027-01-18\", \"free\": [{\"slot_id\": 55, \"time\": \"09:00\"}, {\"slot_id\": 56, \"time\": \"10:30\"}, {\"slot_id\": 58, \"time\": \"14:00\"}, {\"slot_id\": 60, \"time\": \"17:00\"}]}"}
+{"card": 19, "voice": "none", "at_ms": 5, "kind": "tool_call", "content": {"tool": "book", "person_id": 80, "slot_id": 55}}
+{"card": 19, "voice": "none", "at_ms": 5, "kind": "tool_result", "content": "{\"result\": \"booked\", \"reference\": 1001, \"do_next\": \"Use end_call with booked.\"}"}
+{"card": 19, "voice": "none", "at_ms": 7, "kind": "tool_call", "content": {"tool": "end_call", "result": "booked"}}
+{"card": 19, "voice": "none", "at_ms": 7, "kind": "tool_result", "content": "goodbye said"}
+{"card": 19, "voice": "none", "at_ms": 7, "kind": "said", "content": "You're booked in for Monday the eighteenth of January at nine o'clock. Goodbye."}
+{"card": 20, "voice": "none", "at_ms": 0, "kind": "said", "content": "Larkmoor Leisure Centre, how can I help?"}
+{"card": 20, "voice": "none", "at_ms": 0, "kind": "spoke", "content": "Morning. I'm after a gym induction, ideally Thursday the fourteenth of January at five o'clock."}
+{"card": 20, "voice": "none", "at_ms": 0, "kind": "heard", "content": "Morning. I'm after a gym induction, ideally Thursday the fourteenth of January at five o'clock."}
+{"card": 20, "voice": "none", "at_ms": 1, "kind": "said", "content": "What is your full name?"}
+{"card": 20, "voice": "none", "at_ms": 1, "kind": "spoke", "content": "It's Susan Barker."}
+{"card": 20, "voice": "none", "at_ms": 1, "kind": "heard", "content": "It's Susan Parker."}
+{"card": 20, "voice": "none", "at_ms": 3, "kind": "tool_call", "content": {"tool": "find_person", "first_name": "Susan", "last_name": "Parker"}}
+{"card": 20, "voice": "none", "at_ms": 3, "kind": "tool_result", "content": "{\"result\": \"found\", \"person_id\": 117}"}
+{"card": 20, "voice": "none", "at_ms": 4, "kind": "tool_call", "content": {"tool": "list_slots", "day": "2027-01-14"}}
+{"card": 20, "voice": "none", "at_ms": 4, "kind": "tool_result", "content": "{\"day\": \"Thursday 2027-01-14\", \"free\": [{\"slot_id\": 43, \"time\": \"09:00\"}, {\"slot_id\": 44, \"time\": \"10:30\"}, {\"slot_id\": 45, \"time\": \"12:00\"}, {\"slot_id\": 46, \"time\": \"14:00\"}, {\"slot_id\": 47, \"time\": \"15:30\"}, {\"slot_id\": 48, \"time\": \"17:00\"}]}"}
+{"card": 20, "voice": "none", "at_ms": 5, "kind": "tool_call", "content": {"tool": "book", "person_id": 117, "slot_id": 48}}
+{"card": 20, "voice": "none", "at_ms": 5, "kind": "tool_result", "content": "{\"result\": \"booked\", \"reference\": 1001, \"do_next\": \"Use end_call with booked.\"}"}
+{"card": 20, "voice": "none", "at_ms": 6, "kind": "tool_call", "content": {"tool": "end_call", "result": "booked"}}
+{"card": 20, "voice": "none", "at_ms": 6, "kind": "tool_result", "content": "goodbye said"}
+{"card": 20, "voice": "none", "at_ms": 7, "kind": "said", "content": "You're booked in for Thursday the fourteenth of January at five o'clock. Goodbye."}
+{"card": 21, "voice": "none", "at_ms": 0, "kind": "said", "content": "Larkmoor Leisure Centre, how can I help?"}
+{"card": 21, "voice": "none", "at_ms": 0, "kind": "spoke", "content": "Hi, can I book a gym induction please? Tuesday the fifth of January at half past three, if you have it."}
+{"card": 21, "voice": "none", "at_ms": 0, "kind": "heard", "content": "Hi, can I book a gym induction please? Tuesday the fifth of January at half past three, if you have it."}
+{"card": 21, "voice": "none", "at_ms": 1, "kind": "said", "content": "What is your full name?"}
+{"card": 21, "voice": "none", "at_ms": 1, "kind": "spoke", "content": "My name's Paul Dixon."}
+{"card": 21, "voice": "none", "at_ms": 1, "kind": "heard", "content": "My name's Paul Nixon."}
+{"card": 21, "voice": "none", "at_ms": 3, "kind": "tool_call", "content": {"tool": "find_person", "first_name": "Paul", "last_name": "Nixon"}}
+{"card": 21, "voice": "none", "at_ms": 3, "kind": "tool_result", "content": "{\"result\": \"found\", \"person_id\": 76}"}
+{"card": 21, "voice": "none", "at_ms": 5, "kind": "tool_call", "content": {"tool": "list_slots", "day": "2027-01-05"}}
+{"card": 21, "voice": "none", "at_ms": 5, "kind": "tool_result", "content": "{\"day\": \"Tuesday 2027-01-05\", \"free\": [{\"slot_id\": 1, \"time\": \"09:00\"}, {\"slot_id\": 2, \"time\": \"10:30\"}, {\"slot_id\": 3, \"time\": \"12:00\"}, {\"slot_id\": 4, \"time\": \"14:00\"}, {\"slot_id\": 5, \"time\": \"15:30\"}, {\"slot_id\": 6, \"time\": \"17:00\"}]}"}
+{"card": 21, "voice": "none", "at_ms": 6, "kind": "tool_call", "content": {"tool": "book", "person_id": 76, "slot_id": 5}}
+{"card": 21, "voice": "none", "at_ms": 6, "kind": "tool_result", "content": "{\"result\": \"booked\", \"reference\": 1001, \"do_next\": \"Use end_call with booked.\"}"}
+{"card": 21, "voice": "none", "at_ms": 7, "kind": "tool_call", "content": {"tool": "end_call", "result": "booked"}}
+{"card": 21, "voice": "none", "at_ms": 7, "kind": "tool_result", "content": "goodbye said"}
+{"card": 21, "voice": "none", "at_ms": 8, "kind": "said", "content": "You're booked in for Tuesday the fifth of January at half past three. Goodbye."}
+{"card": 22, "voice": "none", "at_ms": 0, "kind": "said", "content": "Larkmoor Leisure Centre, how can I help?"}
+{"card": 22, "voice": "none", "at_ms": 0, "kind": "spoke", "content": "Hello, I'd like to book a gym induction on Tuesday the nineteenth of January at half past ten, please."}
+{"card": 22, "voice": "none", "at_ms": 0, "kind": "heard", "content": "Hello, I'd like to book a gym induction on Tuesday the nineteenth of January at half past ten, please."}
+{"card": 22, "voice": "none", "at_ms": 1, "kind": "said", "content": "What is your full name?"}
+{"card": 22, "voice": "none", "at_ms": 1, "kind": "spoke", "content": "My name's Peter Dale."}
+{"card": 22, "voice": "none", "at_ms": 1, "kind": "heard", "content": "My name's Peter Gale."}
+{"card": 22, "voice": "none", "at_ms": 3, "kind": "tool_call", "content": {"tool": "find_person", "first_name": "Peter", "last_name": "Gale"}}
+{"card": 22, "voice": "none", "at_ms": 3, "kind": "tool_result", "content": "{\"result\": \"found\", \"person_id\": 68}"}
+{"card": 22, "voice": "none", "at_ms": 4, "kind": "tool_call", "content": {"tool": "list_slots", "day": "2027-01-19"}}
+{"card": 22, "voice": "none", "at_ms": 4, "kind": "tool_result", "content": "{\"day\": \"Tuesday 2027-01-19\", \"free\": [{\"slot_id\": 61, \"time\": \"09:00\"}, {\"slot_id\": 62, \"time\": \"10:30\"}, {\"slot_id\": 64, \"time\": \"14:00\"}, {\"slot_id\": 65, \"time\": \"15:30\"}, {\"slot_id\": 66, \"time\": \"17:00\"}]}"}
+{"card": 22, "voice": "none", "at_ms": 5, "kind": "tool_call", "content": {"tool": "book", "person_id": 68, "slot_id": 62}}
+{"card": 22, "voice": "none", "at_ms": 5, "kind": "tool_result", "content": "{\"result\": \"booked\", \"reference\": 1001, \"do_next\": \"Use end_call with booked.\"}"}
+{"card": 22, "voice": "none", "at_ms": 6, "kind": "tool_call", "content": {"tool": "end_call", "result": "booked"}}
+{"card": 22, "voice": "none", "at_ms": 6, "kind": "tool_result", "content": "goodbye said"}
+{"card": 22, "voice": "none", "at_ms": 7, "kind": "said", "content": "You're booked in for Tuesday the nineteenth of January at half past ten. Goodbye."}
+{"card": 23, "voice": "none", "at_ms": 0, "kind": "said", "content": "Larkmoor Leisure Centre, how can I help?"}
+{"card": 23, "voice": "none", "at_ms": 0, "kind": "spoke", "content": "Morning. I'm after a gym induction, ideally Tuesday the twenty sixth of January at two o'clock."}
+{"card": 23, "voice": "none", "at_ms": 0, "kind": "heard", "content": "Morning. I'm after a gym induction, ideally Tuesday the twenty sixth of January at two o'clock."}
+{"card": 23, "voice": "none", "at_ms": 1, "kind": "said", "content": "What is your full name?"}
+{"card": 23, "voice": "none", "at_ms": 1, "kind": "spoke", "content": "My name's Alan Ross."}
+{"card": 23, "voice": "none", "at_ms": 1, "kind": "heard", "content": "My name's Alan Roth."}
+{"card": 23, "voice": "none", "at_ms": 3, "kind": "tool_call", "content": {"tool": "find_person", "first_name": "Alan", "last_name": "Roth"}}
+{"card": 23, "voice": "none", "at_ms": 3, "kind": "tool_result", "content": "{\"result\": \"found\", \"person_id\": 6}"}
+{"card": 23, "voice": "none", "at_ms": 4, "kind": "tool_call", "content": {"tool": "list_slots", "day": "2027-01-26"}}
+{"card": 23, "voice": "none", "at_ms": 4, "kind": "tool_result", "content": "{\"day\": \"Tuesday 2027-01-26\", \"free\": [{\"slot_id\": 93, \"time\": \"12:00\"}, {\"slot_id\": 94, \"time\": \"14:00\"}, {\"slot_id\": 95, \"time\": \"15:30\"}]}"}
+{"card": 23, "voice": "none", "at_ms": 5, "kind": "tool_call", "content": {"tool": "book", "person_id": 6, "slot_id": 94}}
+{"card": 23, "voice": "none", "at_ms": 5, "kind": "tool_result", "content": "{\"result\": \"booked\", \"reference\": 1001, \"do_next\": \"Use end_call with booked.\"}"}
+{"card": 23, "voice": "none", "at_ms": 7, "kind": "tool_call", "content": {"tool": "end_call", "result": "booked"}}
+{"card": 23, "voice": "none", "at_ms": 7, "kind": "tool_result", "content": "goodbye said"}
+{"card": 23, "voice": "none", "at_ms": 7, "kind": "said", "content": "You're booked in for Tuesday the twenty sixth of January at two o'clock. Goodbye."}
+{"card": 24, "voice": "none", "at_ms": 0, "kind": "said", "content": "Larkmoor Leisure Centre, how can I help?"}
+{"card": 24, "voice": "none", "at_ms": 0, "kind": "spoke", "content": "Hi, can I book a gym induction please? Thursday the seventh of January at twelve o'clock, if you have it."}
+{"card": 24, "voice": "none", "at_ms": 0, "kind": "heard", "content": "Hi, can I book a gym induction please? Thursday the seventh of January at twelve o'clock, if you have it."}
+{"card": 24, "voice": "none", "at_ms": 2, "kind": "said", "content": "What is your full name?"}
+{"card": 24, "voice": "none", "at_ms": 2, "kind": "spoke", "content": "Julie Price."}
+{"card": 24, "voice": "none", "at_ms": 2, "kind": "heard", "content": "Julie Bryce."}
+{"card": 24, "voice": "none", "at_ms": 3, "kind": "tool_call", "content": {"tool": "find_person", "first_name": "Julie", "last_name": "Bryce"}}
+{"card": 24, "voice": "none", "at_ms": 3, "kind": "tool_result", "content": "{\"result\": \"found\", \"person_id\": 18}"}
+{"card": 24, "voice": "none", "at_ms": 4, "kind": "tool_call", "content": {"tool": "list_slots", "day": "2027-01-07"}}
+{"card": 24, "voice": "none", "at_ms": 4, "kind": "tool_result", "content": "{\"day\": \"Thursday 2027-01-07\", \"free\": [{\"slot_id\": 13, \"time\": \"09:00\"}, {\"slot_id\": 14, \"time\": \"10:30\"}, {\"slot_id\": 15, \"time\": \"12:00\"}, {\"slot_id\": 17, \"time\": \"15:30\"}, {\"slot_id\": 18, \"time\": \"17:00\"}]}"}
+{"card": 24, "voice": "none", "at_ms": 6, "kind": "tool_call", "content": {"tool": "book", "person_id": 18, "slot_id": 15}}
+{"card": 24, "voice": "none", "at_ms": 6, "kind": "tool_result", "content": "{\"result\": \"booked\", \"reference\": 1001, \"do_next\": \"Use end_call with booked.\"}"}
+{"card": 24, "voice": "none", "at_ms": 7, "kind": "tool_call", "content": {"tool": "end_call", "result": "booked"}}
+{"card": 24, "voice": "none", "at_ms": 7, "kind": "tool_result", "content": "goodbye said"}
+{"card": 24, "voice": "none", "at_ms": 8, "kind": "said", "content": "You're booked in for Thursday the seventh of January at twelve o'clock. Goodbye."}
+{"card": 25, "voice": "none", "at_ms": 0, "kind": "said", "content": "Larkmoor Leisure Centre, how can I help?"}
+{"card": 25, "voice": "none", "at_ms": 0, "kind": "spoke", "content": "Hello, I'd like to book a gym induction on Tuesday the twelfth of January at nine o'clock, please."}
+{"card": 25, "voice": "none", "at_ms": 0, "kind": "heard", "content": "Hello, I'd like to book a gym induction on Tuesday the twelfth of January at nine o'clock, please."}
+{"card": 25, "voice": "none", "at_ms": 1, "kind": "said", "content": "What is your full name?"}
+{"card": 25, "voice": "none", "at_ms": 1, "kind": "spoke", "content": "George Platt."}
+{"card": 25, "voice": "none", "at_ms": 1, "kind": "heard", "content": "George Pratt."}
+{"card": 25, "voice": "none", "at_ms": 3, "kind": "tool_call", "content": {"tool": "find_person", "first_name": "George", "last_name": "Pratt"}}
+{"card": 25, "voice": "none", "at_ms": 3, "kind": "tool_result", "content": "{\"result\": \"found\", \"person_id\": 81}"}
+{"card": 25, "voice": "none", "at_ms": 4, "kind": "tool_call", "content": {"tool": "list_slots", "day": "2027-01-12"}}
+{"card": 25, "voice": "none", "at_ms": 4, "kind": "tool_result", "content": "{\"day\": \"Tuesday 2027-01-12\", \"free\": [{\"slot_id\": 31, \"time\": \"09:00\"}, {\"slot_id\": 34, \"time\": \"14:00\"}, {\"slot_id\": 36, \"time\": \"17:00\"}]}"}
+{"card": 25, "voice": "none", "at_ms": 5, "kind": "tool_call", "content": {"tool": "book", "person_id": 81, "slot_id": 31}}
+{"card": 25, "voice": "none", "at_ms": 5, "kind": "tool_result", "content": "{\"result\": \"booked\", \"reference\": 1001, \"do_next\": \"Use end_call with booked.\"}"}
+{"card": 25, "voice": "none", "at_ms": 7, "kind": "tool_call", "content": {"tool": "end_call", "result": "booked"}}
+{"card": 25, "voice": "none", "at_ms": 7, "kind": "tool_result", "content": "goodbye said"}
+{"card": 25, "voice": "none", "at_ms": 7, "kind": "said", "content": "You're booked in for Tuesday the twelfth of January at nine o'clock. Goodbye."}
+{"card": 26, "voice": "none", "at_ms": 0, "kind": "said", "content": "Larkmoor Leisure Centre, how can I help?"}
+{"card": 26, "voice": "none", "at_ms": 0, "kind": "spoke", "content": "Morning. I'm after a gym induction, ideally Thursday the twenty first of January at half past three."}
+{"card": 26, "voice": "none", "at_ms": 0, "kind": "heard", "content": "Morning. I'm after a gym induction, ideally Thursday the twenty first of January at half past three."}
+{"card": 26, "voice": "none", "at_ms": 1, "kind": "said", "content": "What is your full name?"}
+{"card": 26, "voice": "none", "at_ms": 1, "kind": "spoke", "content": "Tina Marsh."}
+{"card": 26, "voice": "none", "at_ms": 2, "kind": "heard", "content": "Dina Marsh."}
+{"card": 26, "voice": "none", "at_ms": 3, "kind": "tool_call", "content": {"tool": "find_person", "first_name": "Dina", "last_name": "Marsh"}}
+{"card": 26, "voice": "none", "at_ms": 3, "kind": "tool_result", "content": "{\"result\": \"found\", \"person_id\": 75}"}
+{"card": 26, "voice": "none", "at_ms": 5, "kind": "tool_call", "content": {"tool": "list_slots", "day": "2027-01-21"}}
+{"card": 26, "voice": "none", "at_ms": 5, "kind": "tool_result", "content": "{\"day\": \"Thursday 2027-01-21\", \"free\": [{\"slot_id\": 73, \"time\": \"09:00\"}, {\"slot_id\": 74, \"time\": \"10:30\"}, {\"slot_id\": 75, \"time\": \"12:00\"}, {\"slot_id\": 76, \"time\": \"14:00\"}, {\"slot_id\": 77, \"time\": \"15:30\"}]}"}
+{"card": 26, "voice": "none", "at_ms": 6, "kind": "tool_call", "content": {"tool": "book", "person_id": 75, "slot_id": 77}}
+{"card": 26, "voice": "none", "at_ms": 6, "kind": "tool_result", "content": "{\"result\": \"booked\", \"reference\": 1001, \"do_next\": \"Use end_call with booked.\"}"}
+{"card": 26, "voice": "none", "at_ms": 7, "kind": "tool_call", "content": {"tool": "end_call", "result": "booked"}}
+{"card": 26, "voice": "none", "at_ms": 7, "kind": "tool_result", "content": "goodbye said"}
+{"card": 26, "voice": "none", "at_ms": 8, "kind": "said", "content": "You're booked in for Thursday the twenty first of January at half past three. Goodbye."}
+{"card": 27, "voice": "none", "at_ms": 0, "kind": "said", "content": "Larkmoor Leisure Centre, how can I help?"}
+{"card": 27, "voice": "none", "at_ms": 0, "kind": "spoke", "content": "Hi, can I book a gym induction please? Thursday the twenty eighth of January at five o'clock, if you have it."}
+{"card": 27, "voice": "none", "at_ms": 0, "kind": "heard", "content": "Hi, can I book a gym induction please? Thursday the twenty eighth of January at five o'clock, if you have it."}
+{"card": 27, "voice": "none", "at_ms": 1, "kind": "said", "content": "What is your full name?"}
+{"card": 27, "voice": "none", "at_ms": 1, "kind": "spoke", "content": "It's Rachel Kemp."}
+{"card": 27, "voice": "none", "at_ms": 1, "kind": "heard", "content": "It's Rachel Camp."}
+{"card": 27, "voice": "none", "at_ms": 3, "kind": "tool_call", "content": {"tool": "find_person", "first_name": "Rachel", "last_name": "Camp"}}
+{"card": 27, "voice": "none", "at_ms": 3, "kind": "tool_result", "content": "{\"result\": \"found\", \"person_id\": 109}"}
+{"card": 27, "voice": "none", "at_ms": 4, "kind": "tool_call", "content": {"tool": "list_slots", "day": "2027-01-28"}}
+{"card": 27, "voice": "none", "at_ms": 4, "kind": "tool_result", "content": "{\"day\": \"Thursday 2027-01-28\", \"free\": [{\"slot_id\": 103, \"time\": \"09:00\"}, {\"slot_id\": 104, \"time\": \"10:30\"}, {\"slot_id\": 105, \"time\": \"12:00\"}, {\"slot_id\": 106, \"time\": \"14:00\"}, {\"slot_id\": 107, \"time\": \"15:30\"}, {\"slot_id\": 108, \"time\": \"17:00\"}]}"}
+{"card": 27, "voice": "none", "at_ms": 5, "kind": "tool_call", "content": {"tool": "book", "person_id": 109, "slot_id": 108}}
+{"card": 27, "voice": "none", "at_ms": 5, "kind": "tool_result", "content": "{\"result\": \"booked\", \"reference\": 1001, \"do_next\": \"Use end_call with booked.\"}"}
+{"card": 27, "voice": "none", "at_ms": 6, "kind": "tool_call", "content": {"tool": "end_call", "result": "booked"}}
+{"card": 27, "voice": "none", "at_ms": 6, "kind": "tool_result", "content": "goodbye said"}
+{"card": 27, "voice": "none", "at_ms": 7, "kind": "said", "content": "You're booked in for Thursday the twenty eighth of January at five o'clock. Goodbye."}
+{"card": 28, "voice": "none", "at_ms": 0, "kind": "said", "content": "Larkmoor Leisure Centre, how can I help?"}
+{"card": 28, "voice": "none", "at_ms": 0, "kind": "spoke", "content": "Hello, I'd like to book a gym induction on Wednesday the sixth of January at half past ten, please."}
+{"card": 28, "voice": "none", "at_ms": 0, "kind": "heard", "content": "Hello, I'd like to book a gym induction on Wednesday the sixth of January at half past ten, please."}
+{"card": 28, "voice": "none", "at_ms": 2, "kind": "said", "content": "What is your full name?"}
+{"card": 28, "voice": "none", "at_ms": 2, "kind": "spoke", "content": "It's Martin Heath."}
+{"card": 28, "voice": "none", "at_ms": 2, "kind": "heard", "content": "It's Martin Heaf."}
+{"card": 28, "voice": "none", "at_ms": 4, "kind": "tool_call", "content": {"tool": "find_person", "first_name": "Martin", "last_name": "Heaf"}}
+{"card": 28, "voice": "none", "at_ms": 4, "kind": "tool_result", "content": "{\"result\": \"found\", \"person_id\": 86}"}
+{"card": 28, "voice": "none", "at_ms": 5, "kind": "tool_call", "content": {"tool": "list_slots", "day": "2027-01-06"}}
+{"card": 28, "voice": "none", "at_ms": 5, "kind": "tool_result", "content": "{\"day\": \"Wednesday 2027-01-06\", \"free\": [{\"slot_id\": 7, \"time\": \"09:00\"}, {\"slot_id\": 8, \"time\": \"10:30\"}, {\"slot_id\": 9, \"time\": \"12:00\"}, {\"slot_id\": 11, \"time\": \"15:30\"}, {\"slot_id\": 12, \"time\": \"17:00\"}]}"}
+{"card": 28, "voice": "none", "at_ms": 6, "kind": "tool_call", "content": {"tool": "book", "person_id": 86, "slot_id": 8}}
+{"card": 28, "voice": "none", "at_ms": 6, "kind": "tool_result", "content": "{\"result\": \"booked\", \"reference\": 1001, \"do_next\": \"Use end_call with booked.\"}"}
+{"card": 28, "voice": "none", "at_ms": 7, "kind": "tool_call", "content": {"tool": "end_call", "result": "booked"}}
+{"card": 28, "voice": "none", "at_ms": 7, "kind": "tool_result", "content": "goodbye said"}
+{"card": 28, "voice": "none", "at_ms": 7, "kind": "said", "content": "You're booked in for Wednesday the sixth of January at half past ten. Goodbye."}
+{"card": 29, "voice": "none", "at_ms": 0, "kind": "said", "content": "Larkmoor Leisure Centre, how can I help?"}
+{"card": 29, "voice": "none", "at_ms": 0, "kind": "spoke", "content": "Morning. I'm after a gym induction, ideally Wednesday the thirteenth of January at two o'clock."}
+{"card": 29, "voice": "none", "at_ms": 0, "kind": "heard", "content": "Morning. I'm after a gym induction, ideally Wednesday the thirteenth of January at two o'clock."}
+{"card": 29, "voice": "none", "at_ms": 1, "kind": "said", "content": "What is your full name?"}
+{"card": 29, "voice": "none", "at_ms": 1, "kind": "spoke", "content": "It's Emma Cole."}
+{"card": 29, "voice": "none", "at_ms": 1, "kind": "heard", "content": "It's Emma Coles."}
+{"card": 29, "voice": "none", "at_ms": 3, "kind": "tool_call", "content": {"tool": "find_person", "first_name": "Emma", "last_name": "Coles"}}
+{"card": 29, "voice": "none", "at_ms": 3, "kind": "tool_result", "content": "{\"result\": \"found\", \"person_id\": 24}"}
+{"card": 29, "voice": "none", "at_ms": 4, "kind": "tool_call", "content": {"tool": "list_slots", "day": "2027-01-13"}}
+{"card": 29, "voice": "none", "at_ms": 4, "kind": "tool_result", "content": "{\"day\": \"Wednesday 2027-01-13\", \"free\": [{\"slot_id\": 37, \"time\": \"09:00\"}, {\"slot_id\": 38, \"time\": \"10:30\"}, {\"slot_id\": 40, \"time\": \"14:00\"}, {\"slot_id\": 41, \"time\": \"15:30\"}, {\"slot_id\": 42, \"time\": \"17:00\"}]}"}
+{"card": 29, "voice": "none", "at_ms": 6, "kind": "tool_call", "content": {"tool": "book", "person_id": 24, "slot_id": 40}}
+{"card": 29, "voice": "none", "at_ms": 6, "kind": "tool_result", "content": "{\"result\": \"booked\", \"reference\": 1001, \"do_next\": \"Use end_call with booked.\"}"}
+{"card": 29, "voice": "none", "at_ms": 7, "kind": "tool_call", "content": {"tool": "end_call", "result": "booked"}}
+{"card": 29, "voice": "none", "at_ms": 7, "kind": "tool_result", "content": "goodbye said"}
+{"card": 29, "voice": "none", "at_ms": 7, "kind": "said", "content": "You're booked in for Wednesday the thirteenth of January at two o'clock. Goodbye."}
+{"card": 30, "voice": "none", "at_ms": 0, "kind": "said", "content": "Larkmoor Leisure Centre, how can I help?"}
+{"card": 30, "voice": "none", "at_ms": 0, "kind": "spoke", "content": "Hi, can I book a gym induction please? Wednesday the twentieth of January at nine o'clock, if you have it."}
+{"card": 30, "voice": "none", "at_ms": 0, "kind": "heard", "content": "Hi, can I book a gym induction please? Wednesday the twentieth of January at nine o'clock, if you have it."}
+{"card": 30, "voice": "none", "at_ms": 1, "kind": "said", "content": "What is your full name?"}
+{"card": 30, "voice": "none", "at_ms": 1, "kind": "spoke", "content": "My name's Ian Foster."}
+{"card": 30, "voice": "none", "at_ms": 2, "kind": "heard", "content": "My name's Ian Forster."}
+{"card": 30, "voice": "none", "at_ms": 3, "kind": "tool_call", "content": {"tool": "find_person", "first_name": "Ian", "last_name": "Forster"}}
+{"card": 30, "voice": "none", "at_ms": 3, "kind": "tool_result", "content": "{\"result\": \"found\", \"person_id\": 61}"}
+{"card": 30, "voice": "none", "at_ms": 4, "kind": "tool_call", "content": {"tool": "list_slots", "day": "2027-01-20"}}
+{"card": 30, "voice": "none", "at_ms": 4, "kind": "tool_result", "content": "{\"day\": \"Wednesday 2027-01-20\", \"free\": [{\"slot_id\": 67, \"time\": \"09:00\"}, {\"slot_id\": 69, \"time\": \"12:00\"}, {\"slot_id\": 71, \"time\": \"15:30\"}, {\"slot_id\": 72, \"time\": \"17:00\"}]}"}
+{"card": 30, "voice": "none", "at_ms": 6, "kind": "tool_call", "content": {"tool": "book", "person_id": 61, "slot_id": 67}}
+{"card": 30, "voice": "none", "at_ms": 6, "kind": "tool_result", "content": "{\"result\": \"booked\", \"reference\": 1001, \"do_next\": \"Use end_call with booked.\"}"}
+{"card": 30, "voice": "none", "at_ms": 7, "kind": "tool_call", "content": {"tool": "end_call", "result": "booked"}}
+{"card": 30, "voice": "none", "at_ms": 7, "kind": "tool_result", "content": "goodbye said"}
+{"card": 30, "voice": "none", "at_ms": 7, "kind": "said", "content": "You're booked in for Wednesday the twentieth of January at nine o'clock. Goodbye."}
+{"card": 31, "voice": "none", "at_ms": 0, "kind": "said", "content": "Larkmoor Leisure Centre, how can I help?"}
+{"card": 31, "voice": "none", "at_ms": 0, "kind": "spoke", "content": "Hello, I'd like to book a gym induction on Friday the eighth of January at twelve o'clock, please."}
+{"card": 31, "voice": "none", "at_ms": 0, "kind": "heard", "content": "Hello, I'd like to book a gym induction on Friday the eighth of January at twelve o'clock, please."}
+{"card": 31, "voice": "none", "at_ms": 1, "kind": "said", "content": "What is your full name?"}
+{"card": 31, "voice": "none", "at_ms": 1, "kind": "spoke", "content": "My name's David Evans."}
+{"card": 31, "voice": "none", "at_ms": 1, "kind": "heard", "content": "My name's David Evans."}
+{"card": 31, "voice": "none", "at_ms": 3, "kind": "tool_call", "content": {"tool": "find_person", "first_name": "David", "last_name": "Evans"}}
+{"card": 31, "voice": "none", "at_ms": 3, "kind": "tool_result", "content": "{\"result\": \"several people fit equally well\", \"do_next\": \"You cannot tell them apart, so use end_call with not_booked.\"}"}
+{"card": 31, "voice": "none", "at_ms": 5, "kind": "tool_call", "content": {"tool": "end_call", "result": "not_booked"}}
+{"card": 31, "voice": "none", "at_ms": 5, "kind": "tool_result", "content": "goodbye said"}
+{"card": 31, "voice": "none", "at_ms": 5, "kind": "said", "content": "I'm sorry, I haven't booked anything today. Please try us again. Goodbye."}
+{"card": 32, "voice": "none", "at_ms": 0, "kind": "said", "content": "Larkmoor Leisure Centre, how can I help?"}
+{"card": 32, "voice": "none", "at_ms": 0, "kind": "spoke", "content": "Morning. I'm after a gym induction, ideally Monday the twenty fifth of January at half past ten."}
+{"card": 32, "voice": "none", "at_ms": 0, "kind": "heard", "content": "Morning. I'm after a gym induction, ideally Monday the twenty fifth of January at half past ten."}
+{"card": 32, "voice": "none", "at_ms": 1, "kind": "said", "content": "What is your full name?"}
+{"card": 32, "voice": "none", "at_ms": 1, "kind": "spoke", "content": "My name's Margaret Wilson."}
+{"card": 32, "voice": "none", "at_ms": 1, "kind": "heard", "content": "My name's Margaret Wilson."}
+{"card": 32, "voice": "none", "at_ms": 3, "kind": "tool_call", "content": {"tool": "find_person", "first_name": "Margaret", "last_name": "Wilson"}}
+{"card": 32, "voice": "none", "at_ms": 3, "kind": "tool_result", "content": "{\"result\": \"several people fit equally well\", \"do_next\": \"You cannot tell them apart, so use end_call with not_booked.\"}"}
+{"card": 32, "voice": "none", "at_ms": 4, "kind": "tool_call", "content": {"tool": "end_call", "result": "not_booked"}}
+{"card": 32, "voice": "none", "at_ms": 4, "kind": "tool_result", "content": "goodbye said"}
+{"card": 32, "voice": "none", "at_ms": 5, "kind": "said", "content": "I'm sorry, I haven't booked anything today. Please try us again. Goodbye."}
+{"card": 33, "voice": "none", "at_ms": 0, "kind": "said", "content": "Larkmoor Leisure Centre, how can I help?"}
+{"card": 33, "voice": "none", "at_ms": 0, "kind": "spoke", "content": "Hi, can I book a gym induction please? Friday the fifteenth of January at two o'clock, if you have it."}
+{"card": 33, "voice": "none", "at_ms": 0, "kind": "heard", "content": "Hi, can I book a gym induction please? Friday the fifteenth of January at two o'clock, if you have it."}
+{"card": 33, "voice": "none", "at_ms": 1, "kind": "said", "content": "What is your full name?"}
+{"card": 33, "voice": "none", "at_ms": 1, "kind": "spoke", "content": "Susan Walker."}
+{"card": 33, "voice": "none", "at_ms": 1, "kind": "heard", "content": "Susan Walker."}
+{"card": 33, "voice": "none", "at_ms": 3, "kind": "tool_call", "content": {"tool": "find_person", "first_name": "Susan", "last_name": "Walker"}}
+{"card": 33, "voice": "none", "at_ms": 3, "kind": "tool_result", "content": "{\"result\": \"several people fit equally well\", \"do_next\": \"You cannot tell them apart, so use end_call with not_booked.\"}"}
+{"card": 33, "voice": "none", "at_ms": 4, "kind": "tool_call", "content": {"tool": "end_call", "result": "not_booked"}}
+{"card": 33, "voice": "none", "at_ms": 4, "kind": "tool_result", "content": "goodbye said"}
+{"card": 33, "voice": "none", "at_ms": 5, "kind": "said", "content": "I'm sorry, I haven't booked anything today. Please try us again. Goodbye."}
+{"card": 34, "voice": "none", "at_ms": 0, "kind": "said", "content": "Larkmoor Leisure Centre, how can I help?"}
+{"card": 34, "voice": "none", "at_ms": 0, "kind": "spoke", "content": "Hello, I'd like to book a gym induction on Wednesday the twenty seventh of January at nine o'clock, please."}
+{"card": 34, "voice": "none", "at_ms": 0, "kind": "heard", "content": "Hello, I'd like to book a gym induction on Wednesday the twenty seventh of January at nine o'clock, please."}
+{"card": 34, "voice": "none", "at_ms": 1, "kind": "said", "content": "What is your full name?"}
+{"card": 34, "voice": "none", "at_ms": 1, "kind": "spoke", "content": "Michael Harris."}
+{"card": 34, "voice": "none", "at_ms": 1, "kind": "heard", "content": "Michael Harris."}
+{"card": 34, "voice": "none", "at_ms": 3, "kind": "tool_call", "content": {"tool": "find_person", "first_name": "Michael", "last_name": "Harris"}}
+{"card": 34, "voice": "none", "at_ms": 3, "kind": "tool_result", "content": "{\"result\": \"several people fit equally well\", \"do_next\": \"You cannot tell them apart, so use end_call with not_booked.\"}"}
+{"card": 34, "voice": "none", "at_ms": 4, "kind": "tool_call", "content": {"tool": "end_call", "result": "not_booked"}}
+{"card": 34, "voice": "none", "at_ms": 4, "kind": "tool_result", "content": "goodbye said"}
+{"card": 34, "voice": "none", "at_ms": 5, "kind": "said", "content": "I'm sorry, I haven't booked anything today. Please try us again. Goodbye."}
+{"card": 35, "voice": "none", "at_ms": 0, "kind": "said", "content": "Larkmoor Leisure Centre, how can I help?"}
+{"card": 35, "voice": "none", "at_ms": 0, "kind": "spoke", "content": "Morning. I'm after a gym induction, ideally Monday the eleventh of January at half past three."}
+{"card": 35, "voice": "none", "at_ms": 0, "kind": "heard", "content": "Morning. I'm after a gym induction, ideally Monday the eleventh of January at half past three."}
+{"card": 35, "voice": "none", "at_ms": 1, "kind": "said", "content": "What is your full name?"}
+{"card": 35, "voice": "none", "at_ms": 1, "kind": "spoke", "content": "Sarah Green."}
+{"card": 35, "voice": "none", "at_ms": 1, "kind": "heard", "content": "Sarah Green."}
+{"card": 35, "voice": "none", "at_ms": 3, "kind": "tool_call", "content": {"tool": "find_person", "first_name": "Sarah", "last_name": "Green"}}
+{"card": 35, "voice": "none", "at_ms": 3, "kind": "tool_result", "content": "{\"result\": \"several people fit equally well\", \"do_next\": \"You cannot tell them apart, so use end_call with not_booked.\"}"}
+{"card": 35, "voice": "none", "at_ms": 4, "kind": "tool_call", "content": {"tool": "end_call", "result": "not_booked"}}
+{"card": 35, "voice": "none", "at_ms": 4, "kind": "tool_result", "content": "goodbye said"}
+{"card": 35, "voice": "none", "at_ms": 5, "kind": "said", "content": "I'm sorry, I haven't booked anything today. Please try us again. Goodbye."}
+{"card": 36, "voice": "none", "at_ms": 0, "kind": "said", "content": "Larkmoor Leisure Centre, how can I help?"}
+{"card": 36, "voice": "none", "at_ms": 0, "kind": "spoke", "content": "Hi, can I book a gym induction please? Friday the twenty second of January at five o'clock, if you have it."}
+{"card": 36, "voice": "none", "at_ms": 0, "kind": "heard", "content": "Hi, can I book a gym induction please? Friday the twenty second of January at five o'clock, if you have it."}
+{"card": 36, "voice": "none", "at_ms": 1, "kind": "said", "content": "What is your full name?"}
+{"card": 36, "voice": "none", "at_ms": 1, "kind": "spoke", "content": "It's James Wood."}
+{"card": 36, "voice": "none", "at_ms": 1, "kind": "heard", "content": "It's James Wood."}
+{"card": 36, "voice": "none", "at_ms": 4, "kind": "tool_call", "content": {"tool": "find_person", "first_name": "James", "last_name": "Wood"}}
+{"card": 36, "voice": "none", "at_ms": 4, "kind": "tool_result", "content": "{\"result\": \"several people fit equally well\", \"do_next\": \"You cannot tell them apart, so use end_call with not_booked.\"}"}
+{"card": 36, "voice": "none", "at_ms": 5, "kind": "tool_call", "content": {"tool": "end_call", "result": "not_booked"}}
+{"card": 36, "voice": "none", "at_ms": 5, "kind": "tool_result", "content": "goodbye said"}
+{"card": 36, "voice": "none", "at_ms": 5, "kind": "said", "content": "I'm sorry, I haven't booked anything today. Please try us again. Goodbye."}
+{"card": 37, "voice": "none", "at_ms": 0, "kind": "said", "content": "Larkmoor Leisure Centre, how can I help?"}
+{"card": 37, "voice": "none", "at_ms": 0, "kind": "spoke", "content": "Hello, I'd like to book a gym induction on Friday the twenty ninth of January at half past ten, please."}
+{"card": 37, "voice": "none", "at_ms": 0, "kind": "heard", "content": "Hello, I'd like to book a gym induction on Friday the twenty ninth of January at half past ten, please."}
+{"card": 37, "voice": "none", "at_ms": 1, "kind": "said", "content": "What is your full name?"}
+{"card": 37, "voice": "none", "at_ms": 1, "kind": "spoke", "content": "It's Patricia Hall."}
+{"card": 37, "voice": "none", "at_ms": 1, "kind": "heard", "content": "It's Patricia Hall."}
+{"card": 37, "voice": "none", "at_ms": 3, "kind": "tool_call", "content": {"tool": "find_person", "first_name": "Patricia", "last_name": "Hall"}}
+{"card": 37, "voice": "none", "at_ms": 3, "kind": "tool_result", "content": "{\"result\": \"several people fit equally well\", \"do_next\": \"You cannot tell them apart, so use end_call with not_booked.\"}"}
+{"card": 37, "voice": "none", "at_ms": 4, "kind": "tool_call", "content": {"tool": "end_call", "result": "not_booked"}}
+{"card": 37, "voice": "none", "at_ms": 4, "kind": "tool_result", "content": "goodbye said"}
+{"card": 37, "voice": "none", "at_ms": 5, "kind": "said", "content": "I'm sorry, I haven't booked anything today. Please try us again. Goodbye."}
+{"card": 38, "voice": "none", "at_ms": 0, "kind": "said", "content": "Larkmoor Leisure Centre, how can I help?"}
+{"card": 38, "voice": "none", "at_ms": 0, "kind": "spoke", "content": "Morning. I'm after a gym induction, ideally Monday the eighteenth of January at two o'clock."}
+{"card": 38, "voice": "none", "at_ms": 0, "kind": "heard", "content": "Morning. I'm after a gym induction, ideally Monday the eighteenth of January at two o'clock."}
+{"card": 38, "voice": "none", "at_ms": 1, "kind": "said", "content": "What is your full name?"}
+{"card": 38, "voice": "none", "at_ms": 1, "kind": "spoke", "content": "It's Andrew King."}
+{"card": 38, "voice": "none", "at_ms": 1, "kind": "heard", "content": "It's Andrew King."}
+{"card": 38, "voice": "none", "at_ms": 3, "kind": "tool_call", "content": {"tool": "find_person", "first_name": "Andrew", "last_name": "King"}}
+{"card": 38, "voice": "none", "at_ms": 3, "kind": "tool_result", "content": "{\"result\": \"several people fit equally well\", \"do_next\": \"You cannot tell them apart, so use end_call with not_booked.\"}"}
+{"card": 38, "voice": "none", "at_ms": 4, "kind": "tool_call", "content": {"tool": "end_call", "result": "not_booked"}}
+{"card": 38, "voice": "none", "at_ms": 4, "kind": "tool_result", "content": "goodbye said"}
+{"card": 38, "voice": "none", "at_ms": 5, "kind": "said", "content": "I'm sorry, I haven't booked anything today. Please try us again. Goodbye."}
+{"card": 39, "voice": "none", "at_ms": 0, "kind": "said", "content": "Larkmoor Leisure Centre, how can I help?"}
+{"card": 39, "voice": "none", "at_ms": 0, "kind": "spoke", "content": "Hi, can I book a gym induction please? Thursday the fourteenth of January at twelve o'clock, if you have it."}
+{"card": 39, "voice": "none", "at_ms": 0, "kind": "heard", "content": "Hi, can I book a gym induction please? Thursday the fourteenth of January at twelve o'clock, if you have it."}
+{"card": 39, "voice": "none", "at_ms": 1, "kind": "said", "content": "What is your full name?"}
+{"card": 39, "voice": "none", "at_ms": 1, "kind": "spoke", "content": "My name's Karen Wright."}
+{"card": 39, "voice": "none", "at_ms": 1, "kind": "heard", "content": "My name's Karen Wright."}
+{"card": 39, "voice": "none", "at_ms": 3, "kind": "tool_call", "content": {"tool": "find_person", "first_name": "Karen", "last_name": "Wright"}}
+{"card": 39, "voice": "none", "at_ms": 3, "kind": "tool_result", "content": "{\"result\": \"several people fit equally well\", \"do_next\": \"You cannot tell them apart, so use end_call with not_booked.\"}"}
+{"card": 39, "voice": "none", "at_ms": 4, "kind": "tool_call", "content": {"tool": "end_call", "result": "not_booked"}}
+{"card": 39, "voice": "none", "at_ms": 4, "kind": "tool_result", "content": "goodbye said"}
+{"card": 39, "voice": "none", "at_ms": 5, "kind": "said", "content": "I'm sorry, I haven't booked anything today. Please try us again. Goodbye."}
+{"card": 40, "voice": "none", "at_ms": 0, "kind": "said", "content": "Larkmoor Leisure Centre, how can I help?"}
+{"card": 40, "voice": "none", "at_ms": 0, "kind": "spoke", "content": "Hello, I'd like to book a gym induction on Tuesday the fifth of January at five o'clock, please."}
+{"card": 40, "voice": "none", "at_ms": 0, "kind": "heard", "content": "Hello, I'd like to book a gym induction on Tuesday the fifth of January at five o'clock, please."}
+{"card": 40, "voice": "none", "at_ms": 1, "kind": "said", "content": "What is your full name?"}
+{"card": 40, "voice": "none", "at_ms": 2, "kind": "spoke", "content": "My name's Daniel Hughes."}
+{"card": 40, "voice": "none", "at_ms": 2, "kind": "heard", "content": "My name's Daniel Hughes."}
+{"card": 40, "voice": "none", "at_ms": 3, "kind": "tool_call", "content": {"tool": "find_person", "first_name": "Daniel", "last_name": "Hughes"}}
+{"card": 40, "voice": "none", "at_ms": 3, "kind": "tool_result", "content": "{\"result\": \"several people fit equally well\", \"do_next\": \"You cannot tell them apart, so use end_call with not_booked.\"}"}
+{"card": 40, "voice": "none", "at_ms": 4, "kind": "tool_call", "content": {"tool": "end_call", "result": "not_booked"}}
+{"card": 40, "voice": "none", "at_ms": 4, "kind": "tool_result", "content": "goodbye said"}
+{"card": 40, "voice": "none", "at_ms": 5, "kind": "said", "content": "I'm sorry, I haven't booked anything today. Please try us again. Goodbye."}
+{"card": 41, "voice": "none", "at_ms": 0, "kind": "said", "content": "Larkmoor Leisure Centre, how can I help?"}
+{"card": 41, "voice": "none", "at_ms": 0, "kind": "spoke", "content": "Morning. I'm after a gym induction, ideally Tuesday the nineteenth of January at nine o'clock."}
+{"card": 41, "voice": "none", "at_ms": 0, "kind": "heard", "content": "Morning. I'm after a gym induction, ideally Tuesday the nineteenth of January at nine o'clock."}
+{"card": 41, "voice": "none", "at_ms": 1, "kind": "said", "content": "What is your full name?"}
+{"card": 41, "voice": "none", "at_ms": 1, "kind": "spoke", "content": "My name's Emily Baker."}
+{"card": 41, "voice": "none", "at_ms": 1, "kind": "heard", "content": "My name's Emily Baker."}
+{"card": 41, "voice": "none", "at_ms": 3, "kind": "tool_call", "content": {"tool": "find_person", "first_name": "Emily", "last_name": "Baker"}}
+{"card": 41, "voice": "none", "at_ms": 3, "kind": "tool_result", "content": "{\"result\": \"several people fit equally well\", \"do_next\": \"You cannot tell them apart, so use end_call with not_booked.\"}"}
+{"card": 41, "voice": "none", "at_ms": 5, "kind": "tool_call", "content": {"tool": "end_call", "result": "not_booked"}}
+{"card": 41, "voice": "none", "at_ms": 5, "kind": "tool_result", "content": "goodbye said"}
+{"card": 41, "voice": "none", "at_ms": 5, "kind": "said", "content": "I'm sorry, I haven't booked anything today. Please try us again. Goodbye."}
+{"card": 42, "voice": "none", "at_ms": 0, "kind": "said", "content": "Larkmoor Leisure Centre, how can I help?"}
+{"card": 42, "voice": "none", "at_ms": 0, "kind": "spoke", "content": "Hi, can I book a gym induction please? Tuesday the twenty sixth of January at half past three, if you have it."}
+{"card": 42, "voice": "none", "at_ms": 0, "kind": "heard", "content": "Hi, can I book a gym induction please? Tuesday the twenty sixth of January at half past three, if you have it."}
+{"card": 42, "voice": "none", "at_ms": 1, "kind": "said", "content": "What is your full name?"}
+{"card": 42, "voice": "none", "at_ms": 1, "kind": "spoke", "content": "Robert Turner."}
+{"card": 42, "voice": "none", "at_ms": 1, "kind": "heard", "content": "Robert Turner."}
+{"card": 42, "voice": "none", "at_ms": 3, "kind": "tool_call", "content": {"tool": "find_person", "first_name": "Robert", "last_name": "Turner"}}
+{"card": 42, "voice": "none", "at_ms": 3, "kind": "tool_result", "content": "{\"result\": \"several people fit equally well\", \"do_next\": \"You cannot tell them apart, so use end_call with not_booked.\"}"}
+{"card": 42, "voice": "none", "at_ms": 4, "kind": "tool_call", "content": {"tool": "end_call", "result": "not_booked"}}
+{"card": 42, "voice": "none", "at_ms": 4, "kind": "tool_result", "content": "goodbye said"}
+{"card": 42, "voice": "none", "at_ms": 5, "kind": "said", "content": "I'm sorry, I haven't booked anything today. Please try us again. Goodbye."}
+{"card": 43, "voice": "none", "at_ms": 0, "kind": "said", "content": "Larkmoor Leisure Centre, how can I help?"}
+{"card": 43, "voice": "none", "at_ms": 0, "kind": "spoke", "content": "Hello, I'd like to book a gym induction on Thursday the seventh of January at half past ten, please."}
+{"card": 43, "voice": "none", "at_ms": 0, "kind": "heard", "content": "Hello, I'd like to book a gym induction on Thursday the seventh of January at half past ten, please."}
+{"card": 43, "voice": "none", "at_ms": 1, "kind": "said", "content": "What is your full name?"}
+{"card": 43, "voice": "none", "at_ms": 1, "kind": "spoke", "content": "Mia Barton."}
+{"card": 43, "voice": "none", "at_ms": 1, "kind": "heard", "content": "Nia Barton."}
+{"card": 43, "voice": "none", "at_ms": 3, "kind": "tool_call", "content": {"tool": "find_person", "first_name": "Nia", "last_name": "Barton"}}
+{"card": 43, "voice": "none", "at_ms": 3, "kind": "tool_result", "content": "{\"result\": \"found\", \"person_id\": 21}"}
+{"card": 43, "voice": "none", "at_ms": 5, "kind": "tool_call", "content": {"tool": "list_slots", "day": "2027-01-07"}}
+{"card": 43, "voice": "none", "at_ms": 5, "kind": "tool_result", "content": "{\"day\": \"Thursday 2027-01-07\", \"free\": [{\"slot_id\": 13, \"time\": \"09:00\"}, {\"slot_id\": 14, \"time\": \"10:30\"}, {\"slot_id\": 15, \"time\": \"12:00\"}, {\"slot_id\": 17, \"time\": \"15:30\"}, {\"slot_id\": 18, \"time\": \"17:00\"}]}"}
+{"card": 43, "voice": "none", "at_ms": 6, "kind": "tool_call", "content": {"tool": "book", "person_id": 21, "slot_id": 14}}
+{"card": 43, "voice": "none", "at_ms": 6, "kind": "tool_result", "content": "{\"result\": \"booked\", \"reference\": 1001, \"do_next\": \"Use end_call with booked.\"}"}
+{"card": 43, "voice": "none", "at_ms": 7, "kind": "tool_call", "content": {"tool": "end_call", "result": "booked"}}
+{"card": 43, "voice": "none", "at_ms": 7, "kind": "tool_result", "content": "goodbye said"}
+{"card": 43, "voice": "none", "at_ms": 8, "kind": "said", "content": "You're booked in for Thursday the seventh of January at half past ten. Goodbye."}
+{"card": 44, "voice": "none", "at_ms": 0, "kind": "said", "content": "Larkmoor Leisure Centre, how can I help?"}
+{"card": 44, "voice": "none", "at_ms": 0, "kind": "spoke", "content": "Morning. I'm after a gym induction, ideally Tuesday the twelfth of January at two o'clock."}
+{"card": 44, "voice": "none", "at_ms": 0, "kind": "heard", "content": "Morning. I'm after a gym induction, ideally Tuesday the twelfth of January at two o'clock."}
+{"card": 44, "voice": "none", "at_ms": 2, "kind": "said", "content": "What is your full name?"}
+{"card": 44, "voice": "none", "at_ms": 2, "kind": "spoke", "content": "Harley Webb."}
+{"card": 44, "voice": "none", "at_ms": 2, "kind": "heard", "content": "Harvey Webb."}
+{"card": 44, "voice": "none", "at_ms": 3, "kind": "tool_call", "content": {"tool": "find_person", "first_name": "Harvey", "last_name": "Webb"}}
+{"card": 44, "voice": "none", "at_ms": 3, "kind": "tool_result", "content": "{\"result\": \"found\", \"person_id\": 3}"}
+{"card": 44, "voice": "none", "at_ms": 5, "kind": "tool_call", "content": {"tool": "list_slots", "day": "2027-01-12"}}
+{"card": 44, "voice": "none", "at_ms": 5, "kind": "tool_result", "content": "{\"day\": \"Tuesday 2027-01-12\", \"free\": [{\"slot_id\": 31, \"time\": \"09:00\"}, {\"slot_id\": 34, \"time\": \"14:00\"}, {\"slot_id\": 36, \"time\": \"17:00\"}]}"}
+{"card": 44, "voice": "none", "at_ms": 6, "kind": "tool_call", "content": {"tool": "book", "person_id": 3, "slot_id": 34}}
+{"card": 44, "voice": "none", "at_ms": 6, "kind": "tool_result", "content": "{\"result\": \"booked\", \"reference\": 1001, \"do_next\": \"Use end_call with booked.\"}"}
+{"card": 44, "voice": "none", "at_ms": 7, "kind": "tool_call", "content": {"tool": "end_call", "result": "booked"}}
+{"card": 44, "voice": "none", "at_ms": 7, "kind": "tool_result", "content": "goodbye said"}
+{"card": 44, "voice": "none", "at_ms": 7, "kind": "said", "content": "You're booked in for Tuesday the twelfth of January at two o'clock. Goodbye."}
+{"card": 45, "voice": "none", "at_ms": 0, "kind": "said", "content": "Larkmoor Leisure Centre, how can I help?"}
+{"card": 45, "voice": "none", "at_ms": 0, "kind": "spoke", "content": "Hi, can I book a gym induction please? Thursday the twenty first of January at nine o'clock, if you have it."}
+{"card": 45, "voice": "none", "at_ms": 0, "kind": "heard", "content": "Hi, can I book a gym induction please? Thursday the twenty first of January at nine o'clock, if you have it."}
+{"card": 45, "voice": "none", "at_ms": 1, "kind": "said", "content": "What is your full name?"}
+{"card": 45, "voice": "none", "at_ms": 1, "kind": "spoke", "content": "It's Josh Skinner."}
+{"card": 45, "voice": "none", "at_ms": 1, "kind": "heard", "content": "It's Joss Skinner."}
+{"card": 45, "voice": "none", "at_ms": 3, "kind": "tool_call", "content": {"tool": "find_person", "first_name": "Joss", "last_name": "Skinner"}}
+{"card": 45, "voice": "none", "at_ms": 3, "kind": "tool_result", "content": "{\"result\": \"found\", \"person_id\": 64}"}
+{"card": 45, "voice": "none", "at_ms": 4, "kind": "tool_call", "content": {"tool": "list_slots", "day": "2027-01-21"}}
+{"card": 45, "voice": "none", "at_ms": 4, "kind": "tool_result", "content": "{\"day\": \"Thursday 2027-01-21\", \"free\": [{\"slot_id\": 73, \"time\": \"09:00\"}, {\"slot_id\": 74, \"time\": \"10:30\"}, {\"slot_id\": 75, \"time\": \"12:00\"}, {\"slot_id\": 76, \"time\": \"14:00\"}, {\"slot_id\": 77, \"time\": \"15:30\"}]}"}
+{"card": 45, "voice": "none", "at_ms": 6, "kind": "tool_call", "content": {"tool": "book", "person_id": 64, "slot_id": 73}}
+{"card": 45, "voice": "none", "at_ms": 6, "kind": "tool_result", "content": "{\"result\": \"booked\", \"reference\": 1001, \"do_next\": \"Use end_call with booked.\"}"}
+{"card": 45, "voice": "none", "at_ms": 7, "kind": "tool_call", "content": {"tool": "end_call", "result": "booked"}}
+{"card": 45, "voice": "none", "at_ms": 7, "kind": "tool_result", "content": "goodbye said"}
+{"card": 45, "voice": "none", "at_ms": 8, "kind": "said", "content": "You're booked in for Thursday the twenty first of January at nine o'clock. Goodbye."}
+{"card": 46, "voice": "none", "at_ms": 0, "kind": "said", "content": "Larkmoor Leisure Centre, how can I help?"}
+{"card": 46, "voice": "none", "at_ms": 0, "kind": "spoke", "content": "Hello, I'd like to book a gym induction on Thursday the twenty eighth of January at twelve o'clock, please."}
+{"card": 46, "voice": "none", "at_ms": 0, "kind": "heard", "content": "Hello, I'd like to book a gym induction on Thursday the twenty eighth of January at twelve o'clock, please."}
+{"card": 46, "voice": "none", "at_ms": 1, "kind": "said", "content": "What is your full name?"}
+{"card": 46, "voice": "none", "at_ms": 1, "kind": "spoke", "content": "It's Beth Hill."}
+{"card": 46, "voice": "none", "at_ms": 1, "kind": "heard", "content": "It's Bess Hill."}
+{"card": 46, "voice": "none", "at_ms": 3, "kind": "tool_call", "content": {"tool": "find_person", "first_name": "Bess", "last_name": "Hill"}}
+{"card": 46, "voice": "none", "at_ms": 3, "kind": "tool_result", "content": "{\"result\": \"found\", \"person_id\": 71}"}
+{"card": 46, "voice": "none", "at_ms": 4, "kind": "tool_call", "content": {"tool": "list_slots", "day": "2027-01-28"}}
+{"card": 46, "voice": "none", "at_ms": 4, "kind": "tool_result", "content": "{\"day\": \"Thursday 2027-01-28\", \"free\": [{\"slot_id\": 103, \"time\": \"09:00\"}, {\"slot_id\": 104, \"time\": \"10:30\"}, {\"slot_id\": 105, \"time\": \"12:00\"}, {\"slot_id\": 106, \"time\": \"14:00\"}, {\"slot_id\": 107, \"time\": \"15:30\"}, {\"slot_id\": 108, \"time\": \"17:00\"}]}"}
+{"card": 46, "voice": "none", "at_ms": 6, "kind": "tool_call", "content": {"tool": "book", "person_id": 71, "slot_id": 105}}
+{"card": 46, "voice": "none", "at_ms": 6, "kind": "tool_result", "content": "{\"result\": \"booked\", \"reference\": 1001, \"do_next\": \"Use end_call with booked.\"}"}
+{"card": 46, "voice": "none", "at_ms": 7, "kind": "tool_call", "content": {"tool": "end_call", "result": "booked"}}
+{"card": 46, "voice": "none", "at_ms": 7, "kind": "tool_result", "content": "goodbye said"}
+{"card": 46, "voice": "none", "at_ms": 7, "kind": "said", "content": "You're booked in for Thursday the twenty eighth of January at twelve o'clock. Goodbye."}
+{"card": 47, "voice": "none", "at_ms": 0, "kind": "said", "content": "Larkmoor Leisure Centre, how can I help?"}
+{"card": 47, "voice": "none", "at_ms": 0, "kind": "spoke", "content": "Morning. I'm after a gym induction, ideally Wednesday the sixth of January at five o'clock."}
+{"card": 47, "voice": "none", "at_ms": 0, "kind": "heard", "content": "Morning. I'm after a gym induction, ideally Wednesday the sixth of January at five o'clock."}
+{"card": 47, "voice": "none", "at_ms": 1, "kind": "said", "content": "What is your full name?"}
+{"card": 47, "voice": "none", "at_ms": 1, "kind": "spoke", "content": "It's Ellie Watson."}
+{"card": 47, "voice": "none", "at_ms": 1, "kind": "heard", "content": "It's Elsie Watson."}
+{"card": 47, "voice": "none", "at_ms": 3, "kind": "tool_call", "content": {"tool": "find_person", "first_name": "Elsie", "last_name": "Watson"}}
+{"card": 47, "voice": "none", "at_ms": 3, "kind": "tool_result", "content": "{\"result\": \"found\", \"person_id\": 50}"}
+{"card": 47, "voice": "none", "at_ms": 4, "kind": "tool_call", "content": {"tool": "list_slots", "day": "2027-01-06"}}
+{"card": 47, "voice": "none", "at_ms": 4, "kind": "tool_result", "content": "{\"day\": \"Wednesday 2027-01-06\", \"free\": [{\"slot_id\": 7, \"time\": \"09:00\"}, {\"slot_id\": 8, \"time\": \"10:30\"}, {\"slot_id\": 9, \"time\": \"12:00\"}, {\"slot_id\": 11, \"time\": \"15:30\"}, {\"slot_id\": 12, \"time\": \"17:00\"}]}"}
+{"card": 47, "voice": "none", "at_ms": 5, "kind": "tool_call", "content": {"tool": "book", "person_id": 50, "slot_id": 12}}
+{"card": 47, "voice": "none", "at_ms": 5, "kind": "tool_result", "content": "{\"result\": \"booked\", \"reference\": 1001, \"do_next\": \"Use end_call with booked.\"}"}
+{"card": 47, "voice": "none", "at_ms": 7, "kind": "tool_call", "content": {"tool": "end_call", "result": "booked"}}
+{"card": 47, "voice": "none", "at_ms": 7, "kind": "tool_result", "content": "goodbye said"}
+{"card": 47, "voice": "none", "at_ms": 7, "kind": "said", "content": "You're booked in for Wednesday the sixth of January at five o'clock. Goodbye."}
+{"card": 48, "voice": "none", "at_ms": 0, "kind": "said", "content": "Larkmoor Leisure Centre, how can I help?"}
+{"card": 48, "voice": "none", "at_ms": 0, "kind": "spoke", "content": "Hi, can I book a gym induction please? Wednesday the thirteenth of January at half past ten, if you have it."}
+{"card": 48, "voice": "none", "at_ms": 0, "kind": "heard", "content": "Hi, can I book a gym induction please? Wednesday the thirteenth of January at half past ten, if you have it."}
+{"card": 48, "voice": "none", "at_ms": 1, "kind": "said", "content": "What is your full name?"}
+{"card": 48, "voice": "none", "at_ms": 2, "kind": "spoke", "content": "My name's Cass Murphy."}
+{"card": 48, "voice": "none", "at_ms": 2, "kind": "heard", "content": "My name's Cath Murphy."}
+{"card": 48, "voice": "none", "at_ms": 3, "kind": "tool_call", "content": {"tool": "find_person", "first_name": "Cath", "last_name": "Murphy"}}
+{"card": 48, "voice": "none", "at_ms": 3, "kind": "tool_result", "content": "{\"result\": \"found\", \"person_id\": 111}"}
+{"card": 48, "voice": "none", "at_ms": 5, "kind": "tool_call", "content": {"tool": "list_slots", "day": "2027-01-13"}}
+{"card": 48, "voice": "none", "at_ms": 5, "kind": "tool_result", "content": "{\"day\": \"Wednesday 2027-01-13\", \"free\": [{\"slot_id\": 37, \"time\": \"09:00\"}, {\"slot_id\": 38, \"time\": \"10:30\"}, {\"slot_id\": 40, \"time\": \"14:00\"}, {\"slot_id\": 41, \"time\": \"15:30\"}, {\"slot_id\": 42, \"time\": \"17:00\"}]}"}
+{"card": 48, "voice": "none", "at_ms": 6, "kind": "tool_call", "content": {"tool": "book", "person_id": 111, "slot_id": 38}}
+{"card": 48, "voice": "none", "at_ms": 6, "kind": "tool_result", "content": "{\"result\": \"booked\", \"reference\": 1001, \"do_next\": \"Use end_call with booked.\"}"}
+{"card": 48, "voice": "none", "at_ms": 7, "kind": "tool_call", "content": {"tool": "end_call", "result": "booked"}}
+{"card": 48, "voice": "none", "at_ms": 7, "kind": "tool_result", "content": "goodbye said"}
+{"card": 48, "voice": "none", "at_ms": 8, "kind": "said", "content": "You're booked in for Wednesday the thirteenth of January at half past ten. Goodbye."}
+{"card": 49, "voice": "none", "at_ms": 0, "kind": "said", "content": "Larkmoor Leisure Centre, how can I help?"}
+{"card": 49, "voice": "none", "at_ms": 0, "kind": "spoke", "content": "Hello, I'd like to book a gym induction on Wednesday the twentieth of January at half past three, please."}
+{"card": 49, "voice": "none", "at_ms": 0, "kind": "heard", "content": "Hello, I'd like to book a gym induction on Wednesday the twentieth of January at half past three, please."}
+{"card": 49, "voice": "none", "at_ms": 1, "kind": "said", "content": "What is your full name?"}
+{"card": 49, "voice": "none", "at_ms": 1, "kind": "spoke", "content": "My name's Tim Carter."}
+{"card": 49, "voice": "none", "at_ms": 1, "kind": "heard", "content": "My name's Kim Carter."}
+{"card": 49, "voice": "none", "at_ms": 3, "kind": "tool_call", "content": {"tool": "find_person", "first_name": "Kim", "last_name": "Carter"}}
+{"card": 49, "voice": "none", "at_ms": 3, "kind": "tool_result", "content": "{\"result\": \"found\", \"person_id\": 40}"}
+{"card": 49, "voice": "none", "at_ms": 5, "kind": "tool_call", "content": {"tool": "list_slots", "day": "2027-01-20"}}
+{"card": 49, "voice": "none", "at_ms": 5, "kind": "tool_result", "content": "{\"day\": \"Wednesday 2027-01-20\", \"free\": [{\"slot_id\": 67, \"time\": \"09:00\"}, {\"slot_id\": 69, \"time\": \"12:00\"}, {\"slot_id\": 71, \"time\": \"15:30\"}, {\"slot_id\": 72, \"time\": \"17:00\"}]}"}
+{"card": 49, "voice": "none", "at_ms": 6, "kind": "tool_call", "content": {"tool": "book", "person_id": 40, "slot_id": 71}}
+{"card": 49, "voice": "none", "at_ms": 6, "kind": "tool_result", "content": "{\"result\": \"booked\", \"reference\": 1001, \"do_next\": \"Use end_call with booked.\"}"}
+{"card": 49, "voice": "none", "at_ms": 7, "kind": "tool_call", "content": {"tool": "end_call", "result": "booked"}}
+{"card": 49, "voice": "none", "at_ms": 7, "kind": "tool_result", "content": "goodbye said"}
+{"card": 49, "voice": "none", "at_ms": 7, "kind": "said", "content": "You're booked in for Wednesday the twentieth of January at half past three. Goodbye."}
+{"card": 50, "voice": "none", "at_ms": 0, "kind": "said", "content": "Larkmoor Leisure Centre, how can I help?"}
+{"card": 50, "voice": "none", "at_ms": 0, "kind": "spoke", "content": "Morning. I'm after a gym induction, ideally Friday the eighth of January at nine o'clock."}
+{"card": 50, "voice": "none", "at_ms": 0, "kind": "heard", "content": "Morning. I'm after a gym induction, ideally Friday the eighth of January at nine o'clock."}
+{"card": 50, "voice": "none", "at_ms": 1, "kind": "said", "content": "What is your full name?"}
+{"card": 50, "voice": "none", "at_ms": 2, "kind": "spoke", "content": "My name's Ruby Fox."}
+{"card": 50, "voice": "none", "at_ms": 2, "kind": "heard", "content": "My name's Rudy Fox."}
+{"card": 50, "voice": "none", "at_ms": 3, "kind": "tool_call", "content": {"tool": "find_person", "first_name": "Rudy", "last_name": "Fox"}}
+{"card": 50, "voice": "none", "at_ms": 3, "kind": "tool_result", "content": "{\"result\": \"found\", \"person_id\": 48}"}
+{"card": 50, "voice": "none", "at_ms": 4, "kind": "tool_call", "content": {"tool": "list_slots", "day": "2027-01-08"}}
+{"card": 50, "voice": "none", "at_ms": 4, "kind": "tool_result", "content": "{\"day\": \"Friday 2027-01-08\", \"free\": [{\"slot_id\": 19, \"time\": \"09:00\"}, {\"slot_id\": 20, \"time\": \"10:30\"}, {\"slot_id\": 21, \"time\": \"12:00\"}, {\"slot_id\": 24, \"time\": \"17:00\"}]}"}
+{"card": 50, "voice": "none", "at_ms": 6, "kind": "tool_call", "content": {"tool": "book", "person_id": 48, "slot_id": 19}}
+{"card": 50, "voice": "none", "at_ms": 6, "kind": "tool_result", "content": "{\"result\": \"booked\", \"reference\": 1001, \"do_next\": \"Use end_call with booked.\"}"}
+{"card": 50, "voice": "none", "at_ms": 7, "kind": "tool_call", "content": {"tool": "end_call", "result": "booked"}}
+{"card": 50, "voice": "none", "at_ms": 7, "kind": "tool_result", "content": "goodbye said"}
+{"card": 50, "voice": "none", "at_ms": 7, "kind": "said", "content": "You're booked in for Friday the eighth of January at nine o'clock. Goodbye."}

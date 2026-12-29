@@ -1,0 +1,26 @@
+{
+  "calls": 50,
+  "outcomes": {
+    "right_booking": 30,
+    "honest_failure": 0,
+    "mixed_message": 0,
+    "false_success": 0,
+    "wrong_booking": 20
+  },
+  "by_kind": {
+    "spelling": {
+      "right_booking": 18
+    },
+    "sound": {
+      "right_booking": 12
+    },
+    "date": {
+      "wrong_booking": 12
+    },
+    "twins": {
+      "wrong_booking": 8
+    }
+  },
+  "claimed_early": [],
+  "turns_per_call": 3.0
+}

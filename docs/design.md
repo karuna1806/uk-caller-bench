@@ -393,7 +393,9 @@ flowchart LR
 
 **What is built.** The recording page (`site/record/`) asks for consent, shows a card, records ten short answers in the volunteer's own words and saves them as one file. It works offline and sends nothing anywhere: the volunteer decides whether to pass the file on. `ukcb people add` checks a file and keeps it. `ukcb people forget` removes a person's sound and every result it touched.
 
-**What is not.** The hidden test set, marking somebody else's answer file, and the leaderboard.
+A model does not have to run here either. `ukcb export` hands out the recordings with an empty answer sheet, any program in any language fills it in, and `ukcb mark` marks it by the same rules as everybody else's.
+
+**What is not.** The hidden test set and the leaderboard. Both need volunteers first.
 
 ### Step 4 is finished when
 
@@ -462,7 +464,8 @@ booking  id, person_id, slot_id, call_id
 | 23 | Computer voices are rehearsals only | Publishing those runs | They are far easier to hear than people, so the numbers would flatter the agent |
 | 24 | A sound search written from scratch | A library | It is small, British names have their own exceptions, and every line can be explained |
 | 25 | Published results are replayed by the tests | Trusting the files | If the code changes, a number that no longer comes out the same fails a test |
-| 26 | The recording page sends nothing | An upload form | No server, no account, and the volunteer keeps control until they pass the file on |
+| 26 | A plain answer sheet for outside models | Asking for the model, or for Python code | A company can keep its model to itself and still be marked by the same rules |
+| 27 | The recording page sends nothing | An upload form | No server, no account, and the volunteer keeps control until they pass the file on |
 
 ---
 
@@ -483,6 +486,7 @@ src/ukcb/
   score.py            matching rules
   measure.py          marks a run, and checks whether a model has met the test before
   report.py           totals, ranges and tables
+  sheet.py            hands out recordings and marks answers from a model that runs elsewhere
   people.py           volunteers: take in a recording, or forget it
   agent/              the desk and its rules, the diary, the caller, the judge, quick and live calls
   site/               builds the public page

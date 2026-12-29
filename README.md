@@ -56,7 +56,7 @@ The public transcripts have no full stops, and on the clean recordings Whisper l
 
 ## Try it
 
-You need Python 3.12 or newer and [uv](https://docs.astral.sh/uv/). This makes the 400 calls in the picture again in a few seconds. It needs no model, no recordings and no account.
+You need Python 3.12 or newer and [uv](https://docs.astral.sh/uv/). This makes the 400 calls in the picture again in a few seconds. It needs no model, no recordings and no account, only about 450 MB of Python packages.
 
 ```bash
 uv sync --extra agent
@@ -73,6 +73,15 @@ uv sync --all-extras
 uv run ukcb fetch midlands_english_female whisper-large-v3-turbo
 uv run ukcb hear midlands_english_female --run mine-heard
 uv run ukcb score mine-heard
+```
+
+To test a model of your own, written in any language and running anywhere:
+
+```bash
+uv run ukcb export midlands_english_female --to my-test    # the sound, clean and phone, and a sheet
+# write what your model hears in the second column of my-test/answers.csv
+uv run ukcb mark my-test/answers.csv --run my-model --model "My model 2"
+uv run ukcb compare my-model pilot-midlands-female-whisper-turbo
 ```
 
 To let a real language model answer the phone, on a Mac with 24 GB of memory:

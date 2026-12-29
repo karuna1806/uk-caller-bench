@@ -4,6 +4,7 @@ them right?"""
 from __future__ import annotations
 
 import argparse
+from pathlib import Path
 
 
 def main() -> None:
@@ -88,6 +89,29 @@ def step_1(sub) -> None:
     p.add_argument("run")
     p.set_defaults(do=seen)
 
+    def export(archives, to):
+        from .sheet import export as go
+
+        go(list(ARCHIVES) if archives == ["all"] else archives, to)
+
+    p = sub.add_parser("export", help="save the recordings for a model that runs somewhere else")
+    p.add_argument("archives", nargs="+", choices=[*ARCHIVES, "all"], metavar="archive")
+    p.add_argument(
+        "--to", type=Path, required=True, help="a new folder for the sound and the sheet"
+    )
+    p.set_defaults(do=export)
+
+    def mark(sheet, run, model):
+        from .sheet import mark as go
+
+        go(sheet, run, model)
+
+    p = sub.add_parser("mark", help="mark the answers of a model that ran somewhere else")
+    p.add_argument("sheet", type=Path, help="the answers.csv that export made, filled in")
+    p.add_argument("--run", required=True, help="name of the folder in runs/")
+    p.add_argument("--model", required=True, help="the model's name and version")
+    p.set_defaults(do=mark)
+
     p = sub.add_parser("sample", help="save one clip as clean and phone audio, to listen to")
     p.add_argument("archive")
     p.add_argument("clip")
@@ -135,8 +159,6 @@ def step_2(sub) -> None:
 
 def volunteers(sub) -> None:
     def people(action, what):
-        from pathlib import Path
-
         from . import people
 
         if action == "add":

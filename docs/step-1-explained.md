@@ -47,7 +47,7 @@ There are three, from three different families, so a result is not just one comp
 | Apple Speech, en-GB | The recogniser built into macOS 26 | On the Mac, through a small Swift helper |
 | Gemma 4 12B | A language model that can also listen | Ollama |
 
-Each one is a small class with a single job: sound in, text out. Adding a fourth means writing one more.
+Each one is a small class with a single job: sound in, text out. Adding a fourth means writing one more. A model that runs somewhere else needs no code here at all: `ukcb export` saves the sound with an empty answer sheet, and `ukcb mark` marks the sheet when it comes back.
 
 Before Whisper hears anything, a fixed calculation turns the sound into a picture of which pitches are present over time (a **spectrogram**). Then the model works in two halves:
 

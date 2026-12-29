@@ -194,6 +194,8 @@ def seen_before(run: str) -> None:
 
     folder = RUNS / run
     config = read_json(folder / "config.json")
+    if config["model"] not in MODELS:
+        raise SystemExit(f"{config['model']} does not run here, so it cannot be checked.")
     clips = [c for a in config["archives"] for c in load_clips(a)][:CONTROL_CLIPS]
     voices = [CONTROL_VOICES[i % len(CONTROL_VOICES)] for i in range(len(clips))]
     with ThreadPoolExecutor(4) as pool:

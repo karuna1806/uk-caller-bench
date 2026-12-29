@@ -226,6 +226,9 @@ uv run ukcb changes mine                                         <i># before and
 uv run ukcb fetch midlands_english_female whisper-large-v3-turbo
 uv run ukcb hear midlands_english_female --run mine-heard        <i># clean, then phone</i>
 uv run ukcb score mine-heard                                     <i># every detail marked</i></code></pre>
+  <p class="under">Your own model can run anywhere, in any language. Take the sound and an empty sheet, write down what it hears, and have the answers marked by the same rules.</p>
+<pre><code>uv run ukcb export midlands_english_female --to my-test
+uv run ukcb mark my-test/answers.csv --run my-model --model "My model 2"</code></pre>
   <footer>
     <p>Recordings and sentences: <a href="https://www.openslr.org/83/">SLR83</a> by Google, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. The phone copies and sound pictures are adapted from them and shared under the same licence. The code is under the MIT licence. Lettering: <a href="OFL.txt">Hanken Grotesk</a>.</p>
     <p>The people in the diary are made up. No customer data, client names or company code are used anywhere in this project.</p>

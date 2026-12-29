@@ -1,0 +1,22 @@
+{
+  "archives": [
+    "midlands_english_female"
+  ],
+  "clips": 246,
+  "model": "whisper-large-v3-turbo",
+  "model_version": "41f01f3fe87f28c78e2fbf8b568835947dd65ed9",
+  "device": "mps",
+  "batch": 16,
+  "conditions": [
+    "clean",
+    "phone"
+  ],
+  "machine": "Darwin arm64",
+  "python": "3.12.13",
+  "packages": {
+    "torch": "2.16.0",
+    "transformers": "5.27.1",
+    "numpy": "2.6.0",
+    "scipy": "1.18.1"
+  }
+}

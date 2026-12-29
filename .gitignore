@@ -1,0 +1,6 @@
+# Audio and models are downloaded, never committed
+/data
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/

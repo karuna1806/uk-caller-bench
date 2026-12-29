@@ -1,0 +1,50 @@
+[project]
+name = "uk-caller-bench"
+version = "0.1.0"
+description = "Does a voice agent get British callers' details right over the phone?"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE", "src/ukcb/vendor/LICENSE-*", "src/ukcb/site/OFL.txt"]
+requires-python = ">=3.12"
+dependencies = [
+    "jinja2>=3.1",
+    "numpy>=2.0",
+    "regex>=2024.5",
+    "scipy>=1.14",
+    "soundfile>=0.13",
+]
+
+[project.optional-dependencies]
+# Scoring needs neither of these, so checking a result takes seconds to set up.
+models = ["torch>=2.4", "transformers>=4.50"]
+agent = ["livekit-agents==1.9.7", "livekit-plugins-openai==1.9.7"]
+
+[project.scripts]
+ukcb = "ukcb.cli:main"
+
+[dependency-groups]
+dev = [
+    "pytest>=8.2",
+    "pytest-xdist>=3.6",
+    "ruff>=0.5",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/ukcb"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-n 4 --dist worksteal"  # four at a time. Use -n 0 to run one test on its own
+
+[tool.ruff]
+extend-exclude = ["src/ukcb/vendor"]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["E501"]

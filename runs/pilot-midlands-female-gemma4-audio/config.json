@@ -1,0 +1,22 @@
+{
+  "archives": [
+    "midlands_english_female"
+  ],
+  "clips": 246,
+  "model": "gemma4-12b-audio",
+  "model_version": "4eb23ef187e2c5462566d6a1d3bbbc2f1346d0b4327cbb66d58fffbcc9b2b05c",
+  "device": "ollama",
+  "batch": 4,
+  "conditions": [
+    "clean",
+    "phone"
+  ],
+  "machine": "Darwin arm64",
+  "python": "3.12.13",
+  "packages": {
+    "torch": "2.16.0",
+    "transformers": "5.27.1",
+    "numpy": "2.6.0",
+    "scipy": "1.18.1"
+  }
+}

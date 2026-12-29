@@ -1,0 +1,22 @@
+{
+  "archives": [
+    "midlands_english_female"
+  ],
+  "clips": 246,
+  "model": "apple-speech-en-gb",
+  "model_version": "macOS 26.7.3 (25G342)",
+  "device": "on this Mac",
+  "batch": 16,
+  "conditions": [
+    "clean",
+    "phone"
+  ],
+  "machine": "Darwin arm64",
+  "python": "3.12.13",
+  "packages": {
+    "torch": "2.16.0",
+    "transformers": "5.27.1",
+    "numpy": "2.6.0",
+    "scipy": "1.18.1"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "real_recordings": {
+    "clean": {
+      "answers": 60,
+      "end_with_punctuation": 59,
+      "identical_to_transcript": 0
+    },
+    "phone": {
+      "answers": 60,
+      "end_with_punctuation": 60,
+      "identical_to_transcript": 0
+    }
+  },
+  "computer_voices": {
+    "clean": {
+      "answers": 60,
+      "end_with_punctuation": 59,
+      "identical_to_transcript": 0
+    },
+    "phone": {
+      "answers": 60,
+      "end_with_punctuation": 59,
+      "identical_to_transcript": 0
+    }
+  }
+}

@@ -1,0 +1,176 @@
+{
+  "details": {
+    "clean": {
+      "name": {
+        "total": 12,
+        "right": 8,
+        "same_sound": 4,
+        "wrong": 0,
+        "right_share": 0.6667,
+        "range_95": [
+          0.3906,
+          0.8619
+        ],
+        "speakers": 2,
+        "range_from": "answers",
+        "can_be_ranked": false
+      },
+      "place": {
+        "total": 60,
+        "right": 52,
+        "same_sound": 6,
+        "wrong": 2,
+        "right_share": 0.8667,
+        "range_95": [
+          0.7583,
+          0.9309
+        ],
+        "speakers": 2,
+        "range_from": "answers",
+        "can_be_ranked": false
+      },
+      "date": {
+        "total": 13,
+        "right": 13,
+        "same_sound": 0,
+        "wrong": 0,
+        "right_share": 1.0,
+        "range_95": [
+          0.7719,
+          1.0
+        ],
+        "speakers": 2,
+        "range_from": "answers",
+        "can_be_ranked": false
+      },
+      "all": {
+        "total": 85,
+        "right": 73,
+        "same_sound": 10,
+        "wrong": 2,
+        "right_share": 0.8588,
+        "range_95": [
+          0.7693,
+          0.9174
+        ],
+        "speakers": 2,
+        "range_from": "answers",
+        "can_be_ranked": false
+      }
+    },
+    "phone": {
+      "name": {
+        "total": 12,
+        "right": 9,
+        "same_sound": 2,
+        "wrong": 1,
+        "right_share": 0.75,
+        "range_95": [
+          0.4677,
+          0.9111
+        ],
+        "speakers": 2,
+        "range_from": "answers",
+        "can_be_ranked": false
+      },
+      "place": {
+        "total": 60,
+        "right": 50,
+        "same_sound": 8,
+        "wrong": 2,
+        "right_share": 0.8333,
+        "range_95": [
+          0.7197,
+          0.9069
+        ],
+        "speakers": 2,
+        "range_from": "answers",
+        "can_be_ranked": false
+      },
+      "date": {
+        "total": 13,
+        "right": 13,
+        "same_sound": 0,
+        "wrong": 0,
+        "right_share": 1.0,
+        "range_95": [
+          0.7719,
+          1.0
+        ],
+        "speakers": 2,
+        "range_from": "answers",
+        "can_be_ranked": false
+      },
+      "all": {
+        "total": 85,
+        "right": 72,
+        "same_sound": 10,
+        "wrong": 3,
+        "right_share": 0.8471,
+        "range_95": [
+          0.7557,
+          0.9084
+        ],
+        "speakers": 2,
+        "range_from": "answers",
+        "can_be_ranked": false
+      }
+    }
+  },
+  "regions": {
+    "clean": {
+      "Midlands": {
+        "total": 85,
+        "right": 73,
+        "same_sound": 10,
+        "wrong": 2,
+        "right_share": 0.8588,
+        "range_95": [
+          0.7693,
+          0.9174
+        ],
+        "speakers": 2,
+        "range_from": "answers",
+        "can_be_ranked": false
+      }
+    },
+    "phone": {
+      "Midlands": {
+        "total": 85,
+        "right": 72,
+        "same_sound": 10,
+        "wrong": 3,
+        "right_share": 0.8471,
+        "range_95": [
+          0.7557,
+          0.9084
+        ],
+        "speakers": 2,
+        "range_from": "answers",
+        "can_be_ranked": false
+      }
+    }
+  },
+  "word_error_rate": {
+    "clean": 0.0209,
+    "phone": 0.024
+  },
+  "changed_by_the_line": {
+    "right_in_both": 71,
+    "broken_by_phone": 2,
+    "fixed_by_phone": 1,
+    "not_right_in_either": 11
+  },
+  "style_check": {
+    "clean": {
+      "answers": 246,
+      "end_with_punctuation": 3,
+      "identical_to_transcript": 177
+    },
+    "phone": {
+      "answers": 246,
+      "end_with_punctuation": 200,
+      "identical_to_transcript": 6
+    }
+  }
+}
